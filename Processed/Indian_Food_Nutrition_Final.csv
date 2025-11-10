@@ -1,0 +1,801 @@
+Dish Name,Category,Meal Type,Region,Spice Level,Calories (kcal),Protein (g),Carbs (g),Fat (g),Fibre (g),Sugar (g),Sodium (mg),Calcium (mg),Iron (mg),Vitamin C (mg),Folate (µg),Serving Size (g),Health Tag,Goal Match,AI Meal Rating (/10)
+Tofu Masala,Beverage,Dinner,South India,Medium,412.1,66.6,96.5,27.1,4.3,4.7,116.8,393.8,9.1,56.6,22.9,439.5,Low Carb,Bulking,10.0
+Halwa Fry,Dessert,Snack,North India,Mild,285.6,14.4,27.9,14.0,13.4,13.0,384.9,287.0,2.4,23.4,156.0,259.6,High Protein,Cutting,10.0
+Upma Roll,Dessert,Breakfast,Northeast India,Medium,275.7,37.0,79.1,2.6,15.4,5.1,124.8,428.5,14.5,64.7,132.3,134.2,Keto Friendly,Fat Loss,10.0
+Biryani Platter,Snack,Dinner,North India,Medium,463.3,10.3,66.9,2.0,22.8,7.8,811.9,160.9,7.9,43.7,86.2,439.4,Keto Friendly,Muscle Gain,9.9
+Shake Wrap,Non-Veg,Lunch,East India,Mild,852.8,62.8,79.7,41.5,2.7,5.9,102.0,166.6,6.0,21.7,334.1,224.9,High Protein,Muscle Gain,10.0
+Mutton Salad,Vegan,Dinner,North India,Very Spicy,543.3,11.6,105.3,3.8,24.7,23.2,278.5,32.3,12.3,56.5,295.7,369.9,Low Fat,Bulking,7.3
+Cutlet Fry,Dessert,Dinner,Northeast India,Spicy,399.6,9.9,112.9,28.2,8.6,1.9,407.6,166.6,11.0,51.0,356.6,265.3,Low Fat,Cutting,8.6
+Veg Curry,Beverage,Lunch,East India,Mild,676.3,53.7,75.2,34.8,12.6,15.7,541.7,40.7,1.9,2.5,260.0,210.0,Vegan Clean,Cutting,10.0
+Mutton Sandwich,Vegan,Snack,East India,Medium,827.9,19.0,56.3,34.1,6.1,2.3,383.2,97.7,14.0,64.6,258.9,405.0,Balanced,Maintece,8.1
+Dosa Wrap,Beverage,Breakfast,Northeast India,Medium,265.5,62.7,72.4,36.4,22.5,9.5,176.6,125.7,6.6,65.4,346.4,102.4,Low Fat,Cutting,10.0
+Aloo Smoothie,Snack,Dinner,Northeast India,Medium,445.6,17.1,20.0,15.5,23.6,9.7,646.6,325.3,5.6,77.7,385.5,188.1,Keto Friendly,Maintece,10.0
+Fish Platter,Veg,Dinner,West India,Spicy,354.7,21.4,9.6,27.6,12.8,1.5,370.4,411.5,3.8,11.6,203.4,445.0,High Protein,Cutting,10.0
+Roll Rice,Non-Veg,Snack,West India,Very Spicy,644.3,53.8,34.7,32.9,9.5,19.0,778.6,255.0,1.6,66.8,138.5,165.3,Low Carb,Maintece,10.0
+Chole Platter,Beverage,Dinner,Northeast India,Very Spicy,580.9,48.1,7.1,23.3,6.0,19.4,250.5,320.2,6.0,74.9,67.9,219.4,Low Fat,Muscle Gain,10.0
+Sandwich Platter,Non-Veg,Snack,North India,Mild,841.3,61.7,37.2,29.9,20.5,16.7,659.1,131.6,1.7,71.8,361.7,321.6,Vegan Clean,Bulking,10.0
+Rajma Gravy,Beverage,Snack,Northeast India,Mild,392.4,51.4,117.1,40.0,19.6,19.3,146.8,97.9,13.5,48.5,18.5,135.5,High Fibre,Muscle Gain,10.0
+Smoothie Smoothie,Dessert,Dinner,Northeast India,Mild,123.9,12.9,73.6,31.3,16.5,6.7,869.0,129.6,5.1,59.7,265.1,397.2,Keto Friendly,Bulking,10.0
+Halwa Wrap,Beverage,Dinner,North India,Spicy,563.3,8.4,51.0,12.3,6.5,29.2,502.1,404.7,9.6,63.6,208.5,301.9,High Fibre,Cutting,8.5
+Paratha Masala,Beverage,Dinner,Northeast India,Medium,272.3,51.1,40.1,1.6,16.3,5.3,1131.5,430.7,13.7,29.6,21.0,424.9,Low Fat,Bulking,10.0
+Soup Roll,Dessert,Lunch,South India,Spicy,874.0,67.5,111.6,13.6,9.9,25.5,414.5,101.2,8.5,74.9,283.0,299.5,Vegan Clean,Cutting,8.9
+Halwa Roll,Veg,Dinner,West India,Mild,599.7,69.3,22.5,23.6,22.0,22.2,851.6,325.0,5.6,23.5,326.6,383.5,High Protein,Maintece,10.0
+Soup Platter,Veg,Lunch,Northeast India,Mild,832.3,36.8,67.7,36.0,16.4,21.1,965.2,403.8,5.3,30.0,51.2,302.4,High Protein,Muscle Gain,8.6
+Veg Combo,Non-Veg,Lunch,West India,Medium,483.2,38.9,40.8,26.8,1.2,1.1,996.0,181.3,2.2,41.8,311.4,175.5,Balanced,Fat Loss,10.0
+Smoothie Shake,Non-Veg,Lunch,East India,Very Spicy,186.6,5.5,71.4,24.6,16.1,21.8,1172.2,246.8,5.0,63.6,119.3,253.6,Keto Friendly,Maintece,10.0
+Khichdi Roll,Snack,Breakfast,South India,Medium,139.8,67.5,109.5,31.5,10.5,5.2,229.9,135.1,8.4,57.2,269.2,198.0,High Protein,Maintece,10.0
+Chicken Thali,Dessert,Lunch,Northeast India,Medium,695.6,39.7,81.5,19.2,6.6,10.7,921.5,36.0,2.0,3.7,30.7,399.4,High Protein,Bulking,10.0
+Rice Sabzi,Non-Veg,Lunch,Northeast India,Very Spicy,788.1,46.8,25.4,3.6,16.2,0.8,723.6,424.9,8.8,31.1,262.7,260.4,Low Carb,Muscle Gain,10.0
+Biryani Bowl,Veg,Breakfast,West India,Spicy,854.3,28.3,125.1,40.8,5.3,2.1,165.9,37.7,1.7,54.6,42.4,211.6,High Fibre,Muscle Gain,6.9
+Paratha Curry,Beverage,Breakfast,North India,Very Spicy,138.2,57.4,40.2,5.8,17.6,18.9,1059.1,338.7,12.1,22.6,83.3,362.7,Keto Friendly,Maintece,10.0
+Mutton Platter,Non-Veg,Lunch,Northeast India,Very Spicy,892.6,30.1,51.5,35.1,8.8,27.9,1037.2,210.2,11.3,60.4,54.7,415.9,Low Carb,Muscle Gain,9.3
+Mixed Veg Wrap,Snack,Lunch,North India,Very Spicy,764.6,23.8,116.9,17.8,0.8,27.2,155.0,164.1,14.3,76.0,235.8,321.1,Vegan Clean,Fat Loss,6.8
+Mutton Curry,Beverage,Breakfast,North India,Medium,348.7,24.3,89.1,34.0,19.9,23.7,154.9,237.7,1.1,44.0,185.0,410.7,Low Carb,Muscle Gain,10.0
+Kofta Sabzi,Non-Veg,Snack,North India,Medium,211.3,11.7,100.2,28.0,3.0,2.5,856.1,60.6,12.4,56.5,46.3,129.7,High Fibre,Bulking,10.0
+Cutlet Wrap,Snack,Dinner,West India,Very Spicy,411.9,27.2,106.6,42.7,24.7,22.6,482.7,65.1,11.7,44.7,178.3,417.2,Low Carb,Cutting,10.0
+Curry Bowl,Veg,Breakfast,East India,Mild,504.2,2.8,63.6,3.0,3.4,3.5,796.6,343.3,8.9,77.0,159.3,200.0,High Protein,Fat Loss,8.6
+Bhaji Roll,Dessert,Lunch,North India,Mild,294.4,67.5,6.5,43.7,1.6,26.7,656.9,447.0,1.4,44.3,388.2,283.1,Vegan Clean,Cutting,10.0
+Veg Snack,Veg,Lunch,West India,Mild,662.7,32.9,83.4,26.5,22.6,1.4,373.1,429.2,13.4,36.5,253.8,197.1,Low Fat,Cutting,9.1
+Sambar Snack,Veg,Breakfast,West India,Spicy,481.7,26.0,78.0,4.0,24.4,29.6,852.9,255.2,4.9,65.1,278.6,156.9,Balanced,Cutting,10.0
+Kheer Platter,Vegan,Snack,South India,Spicy,761.6,66.6,95.7,27.8,10.7,28.0,1046.0,49.0,0.7,30.1,327.1,445.5,High Fibre,Maintece,10.0
+Veg Masala,Snack,Breakfast,North India,Medium,583.4,27.9,126.2,38.0,21.0,14.1,527.0,144.8,1.1,69.2,328.0,449.9,Low Fat,Maintece,9.9
+Chole Salad,Veg,Lunch,East India,Spicy,553.2,54.3,123.1,38.3,6.6,13.5,198.5,430.7,9.2,18.3,273.6,316.3,Low Carb,Muscle Gain,10.0
+Halwa Soup,Dessert,Breakfast,Northeast India,Spicy,208.6,47.7,70.0,34.9,13.2,25.6,684.7,265.6,13.2,32.3,66.6,110.1,Keto Friendly,Bulking,10.0
+Chole Wrap,Veg,Breakfast,Northeast India,Medium,603.8,49.9,31.6,6.6,0.9,10.5,728.4,194.7,6.7,72.3,149.1,279.9,Balanced,Maintece,10.0
+Smoothie Bowl,Beverage,Dinner,South India,Spicy,429.3,44.3,112.8,42.8,4.1,27.8,615.9,138.5,7.0,78.4,204.7,215.1,Low Fat,Muscle Gain,10.0
+Roti Curry,Veg,Snack,East India,Mild,307.3,7.2,21.1,6.2,4.2,4.2,787.0,106.4,5.4,71.7,197.5,333.6,High Protein,Maintece,10.0
+Tofu Fry,Beverage,Lunch,Northeast India,Mild,743.5,44.7,15.2,39.4,23.1,1.8,368.4,368.6,11.3,14.8,95.6,229.7,Vegan Clean,Maintece,10.0
+Sambar Combo,Non-Veg,Snack,South India,Mild,602.2,27.1,62.8,33.8,1.4,7.6,870.4,406.0,7.8,42.6,56.3,256.6,Balanced,Maintece,10.0
+Egg Salad,Non-Veg,Lunch,North India,Spicy,309.1,20.3,52.2,1.4,8.4,6.3,426.6,80.3,13.4,47.5,276.5,376.2,Vegan Clean,Fat Loss,10.0
+Biryani Snack,Beverage,Lunch,South India,Medium,187.8,38.5,78.4,33.7,11.1,3.8,376.3,182.5,9.8,45.7,152.1,445.3,Vegan Clean,Cutting,10.0
+Biryani Masala,Non-Veg,Dinner,West India,Medium,305.0,8.9,24.1,11.4,4.4,5.6,377.9,102.8,13.5,6.4,216.9,243.6,Balanced,Cutting,10.0
+Salad Soup,Non-Veg,Lunch,North India,Medium,265.9,24.0,58.2,23.1,6.4,3.4,752.2,151.2,8.8,12.3,200.2,286.4,High Fibre,Maintece,10.0
+Rice Fry,Vegan,Dinner,Northeast India,Very Spicy,382.6,11.1,12.9,44.6,8.4,24.3,342.8,316.2,11.5,47.7,196.6,244.1,Keto Friendly,Fat Loss,10.0
+Shake Masala,Veg,Dinner,South India,Spicy,845.0,58.5,125.6,6.0,18.4,28.2,258.4,57.9,11.2,46.0,339.1,148.9,High Protein,Bulking,9.3
+Idli Wrap,Veg,Snack,North India,Medium,355.1,52.8,67.8,10.8,22.5,11.5,675.1,410.7,9.5,9.4,376.8,319.7,Balanced,Muscle Gain,10.0
+Veg Rice,Dessert,Dinner,North India,Spicy,228.6,56.0,82.5,24.2,22.4,23.7,224.4,160.9,4.0,59.5,27.9,299.5,Low Fat,Maintece,10.0
+Biryani Rice,Snack,Dinner,Northeast India,Medium,803.9,25.3,107.7,5.4,21.2,3.8,506.9,364.9,2.5,18.3,293.1,352.0,Low Carb,Muscle Gain,7.1
+Cutlet Gravy,Dessert,Dinner,West India,Mild,661.3,38.9,36.5,15.9,4.9,27.3,720.9,198.4,7.1,75.8,74.0,305.2,Balanced,Maintece,10.0
+Dosa Shake,Dessert,Dinner,West India,Very Spicy,596.9,3.2,114.0,42.0,14.3,20.9,1110.9,327.0,2.5,46.1,248.6,248.4,High Fibre,Cutting,7.3
+Sabzi Sabzi,Beverage,Lunch,North India,Spicy,848.8,64.9,61.4,5.5,24.6,25.2,193.4,416.8,13.1,41.5,242.6,239.7,Low Fat,Fat Loss,10.0
+Shake Fry,Non-Veg,Dinner,South India,Medium,381.5,56.6,5.6,15.3,10.3,16.1,1107.8,175.5,5.4,59.0,189.1,178.6,Low Carb,Bulking,10.0
+Egg Platter,Snack,Breakfast,West India,Very Spicy,229.9,14.0,67.3,19.1,22.9,10.9,717.7,295.6,0.5,53.1,83.5,436.4,Keto Friendly,Fat Loss,10.0
+Idli Sandwich,Snack,Snack,South India,Medium,443.4,7.8,129.6,22.8,15.1,2.0,912.5,118.2,13.5,16.4,88.4,112.8,Keto Friendly,Bulking,8.6
+Mutton Shake,Non-Veg,Lunch,Northeast India,Very Spicy,560.6,6.5,101.9,20.7,13.3,13.2,510.9,265.0,2.6,14.6,346.8,431.1,High Protein,Fat Loss,7.3
+Poha Meal,Snack,Lunch,West India,Spicy,331.2,45.8,56.1,1.6,4.3,21.5,807.8,41.4,3.6,18.5,273.7,106.9,Vegan Clean,Muscle Gain,10.0
+Porridge Roll,Snack,Snack,South India,Very Spicy,743.9,14.1,86.6,11.1,2.9,7.3,880.6,389.4,12.5,31.8,272.2,171.7,High Fibre,Maintece,6.3
+Poha Wrap,Dessert,Snack,South India,Spicy,819.1,2.9,15.7,9.8,1.2,5.4,720.5,207.0,13.4,65.4,146.6,190.8,High Fibre,Bulking,5.8
+Curry Platter,Vegan,Dinner,East India,Mild,580.4,20.2,83.0,18.7,14.0,13.1,388.6,428.4,11.5,11.2,349.4,270.6,Low Carb,Cutting,9.9
+Upma Sandwich,Beverage,Lunch,South India,Mild,743.9,30.9,7.8,12.5,13.8,19.0,346.6,88.5,12.6,78.8,217.4,160.1,High Fibre,Muscle Gain,10.0
+Shake Combo,Snack,Snack,North India,Medium,134.3,64.2,19.7,26.2,7.2,16.6,799.1,378.5,3.3,0.9,67.7,415.0,Vegan Clean,Muscle Gain,10.0
+Cutlet Thali,Beverage,Breakfast,Northeast India,Very Spicy,586.0,42.8,88.1,8.3,22.9,12.6,490.6,247.9,1.0,13.3,299.1,129.0,High Fibre,Bulking,10.0
+Rice Shake,Snack,Breakfast,West India,Spicy,324.6,42.5,11.4,22.6,15.1,10.0,936.5,74.8,1.4,58.3,205.8,340.9,Keto Friendly,Muscle Gain,10.0
+Chole Smoothie,Non-Veg,Breakfast,East India,Very Spicy,542.7,61.4,96.5,36.4,16.6,20.8,1026.6,134.9,7.5,17.7,395.3,430.4,Balanced,Cutting,10.0
+Paratha Rice,Vegan,Snack,East India,Very Spicy,670.3,64.9,27.6,25.8,22.9,1.0,852.0,154.9,13.9,77.7,378.5,266.0,Balanced,Bulking,10.0
+Bhaji Masala,Beverage,Breakfast,East India,Medium,778.7,23.7,108.6,2.1,15.1,6.9,188.7,62.3,10.5,27.2,294.0,122.9,Keto Friendly,Bulking,6.5
+Egg Masala,Non-Veg,Lunch,North India,Medium,540.8,55.8,44.8,28.4,22.2,18.5,317.9,40.2,13.1,1.7,351.8,285.1,Low Carb,Cutting,10.0
+Bhaji Meal,Dessert,Lunch,West India,Spicy,743.1,69.9,48.8,34.6,10.3,14.4,771.6,396.9,14.8,61.5,175.8,247.5,Vegan Clean,Maintece,10.0
+Aloo Snack,Dessert,Breakfast,South India,Spicy,306.2,9.5,49.3,13.3,7.8,7.0,98.4,37.5,14.8,34.2,163.0,337.9,High Protein,Fat Loss,10.0
+Chicken Soup,Dessert,Snack,West India,Medium,861.0,55.5,16.2,19.1,22.0,28.3,587.5,287.6,2.8,79.3,104.2,430.0,High Protein,Fat Loss,10.0
+Paneer Shake,Snack,Breakfast,West India,Spicy,327.2,10.8,116.1,43.0,21.6,24.3,803.5,261.4,1.6,32.7,158.5,190.9,Keto Friendly,Muscle Gain,10.0
+Rajma Shake,Non-Veg,Dinner,Northeast India,Very Spicy,506.8,7.5,32.5,30.9,2.4,25.5,619.4,231.8,9.0,66.0,148.9,337.3,High Fibre,Muscle Gain,9.8
+Sambar Wrap,Vegan,Lunch,North India,Spicy,328.3,61.7,104.7,29.8,21.3,26.0,864.6,381.5,10.6,54.4,253.2,363.5,High Fibre,Cutting,10.0
+Paratha Thali,Dessert,Snack,East India,Mild,807.1,61.3,8.7,37.2,3.7,10.1,905.0,97.5,12.3,66.6,210.4,102.2,High Fibre,Maintece,10.0
+Mixed Veg Sabzi,Non-Veg,Dinner,East India,Spicy,601.2,68.7,84.0,12.1,16.0,16.2,946.8,74.9,11.5,43.3,385.8,219.7,Balanced,Fat Loss,10.0
+Rice Combo,Veg,Lunch,North India,Medium,847.0,9.0,122.2,31.1,2.2,9.0,864.4,58.3,8.9,27.7,254.1,116.0,Keto Friendly,Muscle Gain,5.5
+Kofta Combo,Non-Veg,Snack,West India,Very Spicy,879.3,67.9,98.7,6.3,19.1,0.7,75.4,165.9,7.5,61.6,278.1,256.1,Vegan Clean,Bulking,10.0
+Dal Soup,Non-Veg,Snack,South India,Spicy,897.8,31.0,61.4,7.8,20.0,20.8,303.9,64.6,10.3,52.4,120.2,432.8,Keto Friendly,Fat Loss,7.8
+Sandwich Sabzi,Dessert,Dinner,West India,Spicy,457.2,66.2,57.5,28.9,10.2,8.2,1181.6,201.9,13.4,18.4,97.0,110.9,Balanced,Muscle Gain,10.0
+Rice Soup,Vegan,Lunch,North India,Medium,407.5,60.8,64.2,43.6,5.0,26.1,943.1,353.8,12.7,60.9,256.1,145.9,Balanced,Bulking,10.0
+Halwa Gravy,Non-Veg,Lunch,West India,Spicy,838.3,43.9,104.6,21.9,3.4,3.8,838.4,210.7,3.2,39.3,39.7,303.7,Keto Friendly,Fat Loss,7.8
+Lassi Snack,Vegan,Breakfast,South India,Spicy,742.1,23.1,61.9,1.0,2.3,11.8,601.9,282.0,4.6,55.6,346.1,372.9,Low Carb,Maintece,7.8
+Mixed Veg Soup,Veg,Lunch,East India,Mild,494.8,9.1,35.3,44.4,4.0,15.0,760.9,325.0,8.5,0.8,140.7,281.2,High Protein,Fat Loss,9.2
+Curry Tadka,Beverage,Snack,North India,Mild,393.5,4.3,14.8,18.2,3.8,17.0,842.9,366.2,3.2,13.4,55.3,322.8,Low Fat,Maintece,10.0
+Bhaji Sabzi,Snack,Dinner,South India,Mild,144.6,65.7,11.5,24.6,17.9,26.1,871.2,366.7,5.3,65.2,45.8,413.2,Balanced,Muscle Gain,10.0
+Roll Soup,Veg,Lunch,North India,Very Spicy,262.1,55.7,87.3,22.7,14.1,21.6,312.7,448.5,14.6,52.0,91.8,338.1,Low Fat,Fat Loss,10.0
+Porridge Platter,Dessert,Snack,West India,Very Spicy,143.9,19.5,62.8,39.1,18.3,22.3,539.3,175.3,5.8,79.0,30.4,403.5,Balanced,Fat Loss,10.0
+Pulao Soup,Dessert,Breakfast,Northeast India,Mild,462.1,51.3,65.8,39.4,22.6,12.7,368.4,278.8,13.7,16.9,254.8,321.0,Vegan Clean,Cutting,10.0
+Veg Gravy,Veg,Snack,West India,Very Spicy,400.2,42.3,25.4,17.9,24.3,7.7,805.2,166.6,11.7,10.5,388.4,258.8,Balanced,Bulking,10.0
+Upma Soup,Beverage,Dinner,West India,Mild,177.3,13.5,70.0,15.5,20.8,12.9,336.0,289.2,10.7,13.4,79.5,112.8,Keto Friendly,Cutting,10.0
+Roti Thali,Beverage,Lunch,West India,Mild,637.8,34.3,110.5,36.4,14.8,26.0,286.7,77.0,4.3,4.6,219.5,427.8,Low Fat,Cutting,8.3
+Rajma Wrap,Non-Veg,Breakfast,North India,Medium,215.2,32.7,121.7,14.6,12.9,1.2,220.6,444.4,14.5,0.4,381.4,323.7,Vegan Clean,Maintece,10.0
+Smoothie Thali,Vegan,Snack,North India,Very Spicy,474.7,37.1,66.1,30.2,3.9,0.9,404.1,326.0,3.3,53.9,388.4,132.9,Keto Friendly,Maintece,10.0
+Tikka Wrap,Dessert,Snack,West India,Mild,466.1,61.0,27.1,31.3,21.0,28.3,835.7,238.8,9.4,69.5,234.7,110.6,Low Fat,Bulking,10.0
+Pulao Rice,Dessert,Dinner,North India,Mild,657.8,48.0,32.0,29.8,10.1,19.5,172.6,306.3,15.0,3.9,391.2,242.4,Low Carb,Fat Loss,10.0
+Sambar Masala,Beverage,Dinner,Northeast India,Mild,730.3,40.6,97.3,39.6,10.4,9.8,817.7,369.3,11.5,63.8,182.7,386.2,Vegan Clean,Cutting,8.6
+Kofta Fry,Snack,Dinner,West India,Spicy,641.2,44.1,62.9,17.4,21.7,15.6,601.1,40.8,5.3,30.4,168.5,303.1,Balanced,Bulking,10.0
+Aloo Rice,Snack,Snack,East India,Very Spicy,594.2,54.0,106.6,32.5,23.9,0.5,275.1,33.2,9.8,71.8,108.7,424.5,Vegan Clean,Fat Loss,10.0
+Egg Smoothie,Veg,Dinner,East India,Spicy,848.9,25.9,17.7,22.1,6.8,8.5,403.4,367.3,8.2,24.9,250.0,350.7,High Protein,Muscle Gain,10.0
+Sabzi Masala,Beverage,Snack,West India,Mild,442.6,10.3,27.6,30.8,4.9,15.8,865.4,74.9,8.6,20.5,385.7,269.2,Low Carb,Fat Loss,10.0
+Sandwich Snack,Snack,Snack,North India,Medium,549.2,5.0,84.1,42.8,15.2,24.6,1066.8,125.8,3.4,48.9,173.2,394.0,Balanced,Fat Loss,8.4
+Chole Soup,Snack,Snack,North India,Mild,395.7,18.1,102.6,12.7,20.7,12.7,817.7,70.1,9.5,36.1,240.8,158.8,Keto Friendly,Fat Loss,10.0
+Poha Gravy,Vegan,Breakfast,Northeast India,Very Spicy,793.0,16.7,17.0,1.6,16.2,18.2,678.7,127.4,6.0,47.6,206.3,445.7,High Protein,Cutting,10.0
+Tofu Smoothie,Veg,Lunch,West India,Spicy,662.2,29.5,58.5,32.4,17.5,29.7,197.7,73.7,10.9,46.3,120.6,127.8,Low Fat,Maintece,10.0
+Biryani Sabzi,Snack,Lunch,West India,Medium,817.5,15.0,45.4,10.6,9.2,2.1,646.9,58.4,12.1,18.7,222.9,408.0,High Fibre,Cutting,7.9
+Smoothie Roll,Beverage,Lunch,North India,Spicy,535.7,24.1,46.6,30.3,24.9,19.9,691.5,336.9,7.1,4.8,231.5,435.2,Vegan Clean,Muscle Gain,10.0
+Shake Roll,Vegan,Breakfast,East India,Spicy,658.2,15.7,72.0,4.8,11.5,22.7,449.7,309.3,12.0,74.2,105.3,239.8,Vegan Clean,Fat Loss,7.4
+Sambar Sabzi,Non-Veg,Snack,Northeast India,Very Spicy,894.1,65.0,72.5,38.0,13.3,18.7,152.5,347.2,2.2,66.1,316.1,348.1,Balanced,Maintece,10.0
+Chutney Combo,Snack,Snack,East India,Medium,356.4,19.9,50.0,4.4,23.5,16.6,401.4,196.7,6.9,48.0,213.5,421.8,Keto Friendly,Cutting,10.0
+Roll Sandwich,Non-Veg,Snack,North India,Spicy,893.9,59.9,31.1,41.9,3.4,24.5,487.7,398.7,13.1,64.5,319.2,206.6,Keto Friendly,Muscle Gain,10.0
+Cutlet Sandwich,Beverage,Lunch,West India,Mild,434.3,13.8,91.9,15.9,24.4,19.2,995.9,85.7,13.0,73.8,202.5,312.2,Low Carb,Fat Loss,10.0
+Sambar Rice,Veg,Snack,North India,Very Spicy,256.4,36.2,54.8,7.0,9.5,2.0,79.7,86.8,14.5,44.0,386.8,251.4,High Protein,Cutting,10.0
+Biryani Tadka,Veg,Snack,East India,Spicy,514.8,31.9,18.2,29.0,5.8,18.6,797.7,93.9,1.2,62.5,192.0,120.4,Low Fat,Muscle Gain,10.0
+Dal Rice,Beverage,Snack,East India,Very Spicy,165.1,49.3,128.0,11.1,4.0,3.6,398.8,72.4,10.5,5.0,211.1,448.8,Vegan Clean,Fat Loss,10.0
+Egg Snack,Veg,Lunch,East India,Medium,599.9,22.8,83.0,24.0,10.9,3.9,1069.6,218.9,3.2,29.4,174.4,389.6,Keto Friendly,Bulking,9.7
+Pulao Meal,Beverage,Breakfast,West India,Medium,720.1,2.8,57.0,21.9,1.0,7.8,924.3,87.6,8.2,17.2,19.7,184.4,Keto Friendly,Maintece,6.7
+Chicken Curry,Vegan,Breakfast,East India,Spicy,745.2,67.3,66.0,5.4,13.9,13.6,1021.0,71.2,7.5,12.0,140.0,358.1,Balanced,Muscle Gain,10.0
+Rajma Platter,Dessert,Snack,Northeast India,Medium,413.2,28.8,62.4,35.4,22.4,28.7,954.9,162.5,10.4,35.0,113.0,394.3,Low Carb,Cutting,10.0
+Dal Snack,Snack,Lunch,West India,Medium,823.4,33.4,84.7,29.8,22.4,19.1,756.0,58.0,7.9,12.0,298.9,279.3,Low Carb,Muscle Gain,8.5
+Roti Smoothie,Vegan,Breakfast,West India,Spicy,152.5,7.8,94.5,3.7,2.2,0.4,1150.0,339.8,5.5,23.7,149.6,371.1,Keto Friendly,Fat Loss,10.0
+Aloo Fry,Snack,Dinner,Northeast India,Spicy,264.5,13.8,17.3,29.9,19.2,8.0,74.1,64.5,14.5,23.6,311.2,318.6,Keto Friendly,Muscle Gain,10.0
+Rice Masala,Dessert,Breakfast,Northeast India,Very Spicy,214.8,15.4,115.9,29.2,7.5,24.5,1040.6,385.5,13.8,20.2,305.7,261.2,Vegan Clean,Maintece,10.0
+Upma Snack,Vegan,Lunch,South India,Spicy,688.2,54.8,87.0,8.4,13.9,29.5,1128.0,48.1,2.7,10.5,294.5,386.2,Keto Friendly,Cutting,10.0
+Sandwich Roll,Dessert,Dinner,South India,Spicy,397.2,55.3,74.3,0.7,19.1,1.1,907.6,115.0,14.4,29.4,140.9,152.1,Vegan Clean,Muscle Gain,10.0
+Curry Rice,Veg,Snack,North India,Medium,803.8,69.8,51.0,20.5,18.2,26.6,732.0,194.4,6.4,55.6,16.2,316.9,Vegan Clean,Cutting,10.0
+Tikka Combo,Vegan,Breakfast,West India,Mild,739.5,8.3,78.5,21.9,16.2,1.9,717.0,265.8,8.5,48.3,275.4,381.7,Balanced,Fat Loss,5.7
+Veg Smoothie,Beverage,Dinner,West India,Mild,419.4,40.9,78.5,8.7,9.4,10.0,80.1,40.2,12.5,21.8,214.5,204.6,Low Carb,Bulking,10.0
+Egg Soup,Snack,Breakfast,North India,Medium,322.3,31.2,114.1,38.0,5.1,24.1,576.9,232.8,2.3,6.4,295.3,273.8,Low Fat,Cutting,10.0
+Cutlet Smoothie,Vegan,Snack,Northeast India,Medium,689.0,54.1,24.9,27.7,3.8,22.5,805.5,431.8,1.3,4.6,123.6,191.6,High Fibre,Bulking,10.0
+Kofta Snack,Snack,Dinner,North India,Spicy,826.9,19.0,39.0,34.3,11.5,23.3,125.2,234.8,0.8,5.0,364.0,148.7,Low Carb,Muscle Gain,9.0
+Khichdi Platter,Vegan,Breakfast,East India,Spicy,440.7,25.6,117.5,1.5,16.8,28.9,694.2,423.5,1.1,33.5,115.2,355.8,High Protein,Muscle Gain,10.0
+Rice Bowl,Veg,Snack,North India,Medium,320.1,46.5,29.8,25.7,11.9,29.2,749.8,176.8,2.0,12.1,101.7,187.8,Keto Friendly,Fat Loss,10.0
+Dosa Thali,Non-Veg,Lunch,East India,Medium,783.0,47.5,62.8,18.8,16.4,16.4,121.6,245.3,12.2,36.7,35.0,375.2,Vegan Clean,Fat Loss,10.0
+Paneer Wrap,Non-Veg,Lunch,Northeast India,Spicy,321.7,13.2,46.3,34.2,13.2,6.1,1059.5,399.4,13.1,19.1,188.7,444.7,Vegan Clean,Cutting,10.0
+Chicken Gravy,Vegan,Breakfast,South India,Very Spicy,528.2,21.5,104.1,26.2,16.0,23.9,505.4,414.3,8.1,12.6,282.9,377.6,Low Fat,Bulking,8.9
+Veg Sabzi,Snack,Dinner,Northeast India,Mild,788.6,63.6,39.6,44.3,3.9,6.1,261.9,405.5,9.9,12.2,184.5,315.4,High Fibre,Fat Loss,10.0
+Tikka Shake,Beverage,Breakfast,West India,Very Spicy,556.6,37.9,94.9,40.1,2.4,21.9,265.5,390.4,12.3,43.3,288.4,210.0,High Protein,Bulking,10.0
+Kheer Snack,Non-Veg,Breakfast,South India,Spicy,760.9,33.2,49.7,22.5,20.8,10.1,249.8,329.0,12.4,8.1,107.4,149.7,Low Fat,Fat Loss,10.0
+Chutney Rice,Snack,Dinner,West India,Very Spicy,471.3,52.9,86.4,28.1,9.1,25.2,592.0,441.2,9.6,10.1,275.3,213.8,High Protein,Bulking,10.0
+Chutney Bowl,Snack,Snack,South India,Very Spicy,174.3,13.9,112.0,10.6,21.0,8.4,789.3,321.5,7.8,24.4,96.9,111.6,Balanced,Muscle Gain,10.0
+Sandwich Tadka,Beverage,Snack,North India,Mild,794.4,39.2,52.6,44.0,3.2,12.7,98.3,340.8,13.8,22.4,345.5,202.3,Vegan Clean,Bulking,10.0
+Dal Shake,Veg,Dinner,South India,Mild,708.1,56.7,7.3,43.3,18.3,9.1,1003.8,148.2,13.1,9.0,285.9,289.2,Low Fat,Fat Loss,10.0
+Fish Soup,Dessert,Dinner,East India,Mild,816.0,14.6,14.9,11.2,20.0,1.0,720.2,448.1,12.9,41.7,39.5,391.0,Low Fat,Fat Loss,10.0
+Dosa Tadka,Beverage,Snack,South India,Mild,209.6,8.4,118.7,30.3,20.8,26.4,707.5,247.3,6.6,25.4,182.3,370.9,Balanced,Fat Loss,10.0
+Sandwich Meal,Vegan,Lunch,West India,Mild,816.2,32.1,80.9,28.6,15.0,21.1,323.0,245.2,1.8,30.8,202.8,328.3,Low Fat,Maintece,9.2
+Rajma Thali,Beverage,Snack,North India,Medium,496.0,15.3,81.3,13.0,5.6,15.5,56.3,33.2,3.5,2.9,56.6,218.6,Keto Friendly,Bulking,10.0
+Dal Roll,Non-Veg,Snack,West India,Very Spicy,566.2,36.9,41.7,42.0,10.2,2.6,759.6,77.8,5.4,40.6,351.6,272.7,Balanced,Cutting,10.0
+Sandwich Soup,Beverage,Dinner,Northeast India,Mild,894.4,10.9,39.3,18.1,10.8,12.3,1093.8,329.9,9.2,24.7,332.2,434.3,High Protein,Cutting,6.9
+Tofu Salad,Snack,Breakfast,East India,Very Spicy,801.5,51.2,20.1,40.7,2.1,16.0,213.5,34.9,6.5,23.6,202.1,302.0,Low Fat,Maintece,10.0
+Mixed Veg Tadka,Snack,Lunch,Northeast India,Spicy,455.8,11.7,116.3,15.9,4.3,0.8,792.7,297.5,5.3,5.7,172.7,208.9,High Protein,Muscle Gain,9.3
+Egg Shake,Veg,Snack,North India,Spicy,592.5,26.8,32.2,44.5,11.6,20.6,211.6,233.9,0.7,40.4,386.1,234.5,Low Fat,Muscle Gain,10.0
+Kheer Gravy,Dessert,Snack,East India,Mild,764.8,68.9,41.1,43.3,10.0,11.6,441.4,257.4,2.6,44.3,223.6,366.7,High Fibre,Bulking,10.0
+Poha Shake,Dessert,Snack,Northeast India,Mild,463.5,22.6,37.4,9.2,1.9,10.3,360.8,435.9,8.5,27.8,238.5,148.7,High Fibre,Maintece,10.0
+Shake Platter,Vegan,Lunch,North India,Mild,608.5,35.2,55.2,44.7,22.1,18.7,704.8,290.7,3.3,31.6,30.2,266.4,Low Fat,Fat Loss,10.0
+Idli Salad,Vegan,Lunch,South India,Mild,297.6,67.6,118.7,32.6,13.6,26.1,200.3,362.0,2.1,63.5,121.2,407.0,Low Carb,Maintece,10.0
+Idli Gravy,Dessert,Lunch,North India,Medium,236.1,33.5,127.6,22.0,21.7,17.7,481.6,150.0,3.3,60.9,163.8,278.9,Vegan Clean,Muscle Gain,10.0
+Rajma Smoothie,Veg,Snack,West India,Spicy,816.6,6.2,115.4,20.5,13.0,18.8,1115.3,38.0,7.3,55.0,293.2,342.4,Vegan Clean,Maintece,4.1
+Sambar Curry,Vegan,Breakfast,East India,Very Spicy,353.5,26.4,105.6,12.9,5.7,28.7,60.2,449.1,10.2,66.3,128.4,105.0,High Fibre,Bulking,10.0
+Fish Salad,Vegan,Breakfast,North India,Very Spicy,770.6,52.4,22.9,34.0,19.3,19.8,931.0,385.3,9.3,7.1,202.7,127.2,High Fibre,Fat Loss,10.0
+Chutney Curry,Snack,Lunch,East India,Very Spicy,437.5,6.5,48.6,5.4,20.3,28.4,133.2,431.1,8.0,24.0,44.6,275.2,Low Fat,Cutting,10.0
+Fish Smoothie,Veg,Dinner,North India,Medium,671.5,5.4,14.1,18.4,7.7,7.0,373.2,367.5,14.0,32.4,363.9,212.5,High Protein,Cutting,9.3
+Khichdi Smoothie,Dessert,Lunch,East India,Spicy,296.3,45.6,127.4,27.4,9.3,19.4,191.4,403.2,7.7,35.9,240.6,318.7,Balanced,Muscle Gain,10.0
+Chutney Sandwich,Vegan,Dinner,Northeast India,Medium,611.1,5.7,98.6,14.6,0.5,15.3,103.9,146.0,10.7,5.0,338.1,101.3,Balanced,Bulking,6.5
+Sambar Tadka,Vegan,Dinner,West India,Medium,697.9,23.5,17.7,16.5,7.1,25.3,410.4,361.4,13.4,34.7,365.3,232.1,Low Fat,Bulking,10.0
+Soup Combo,Snack,Dinner,South India,Mild,189.6,48.7,66.7,17.8,16.0,21.1,55.0,100.1,10.8,53.3,386.9,366.4,Keto Friendly,Muscle Gain,10.0
+Sabzi Salad,Veg,Dinner,East India,Medium,668.0,22.3,18.2,35.3,16.3,1.4,464.1,431.9,7.7,34.6,191.2,173.1,Low Carb,Maintece,10.0
+Kofta Bowl,Non-Veg,Lunch,South India,Mild,408.5,5.6,100.9,19.0,20.6,25.5,293.8,306.1,7.2,70.4,98.1,337.2,Balanced,Bulking,9.2
+Sabzi Combo,Beverage,Breakfast,East India,Medium,350.3,11.3,86.5,33.4,8.2,19.3,504.4,329.5,3.2,71.2,125.7,228.7,Low Fat,Muscle Gain,9.4
+Poha Smoothie,Dessert,Dinner,West India,Medium,584.2,2.7,63.0,43.4,13.2,20.3,408.6,355.1,11.7,41.7,390.8,143.9,Low Fat,Cutting,6.1
+Soup Sabzi,Non-Veg,Dinner,Northeast India,Very Spicy,720.7,56.9,20.0,12.3,0.9,8.8,939.1,247.5,5.4,29.7,15.5,204.9,High Fibre,Maintece,10.0
+Cutlet Roll,Dessert,Snack,South India,Medium,879.9,59.6,7.9,40.5,19.7,23.4,576.7,197.2,4.8,5.3,102.9,186.3,Vegan Clean,Fat Loss,10.0
+Tofu Soup,Veg,Lunch,East India,Very Spicy,229.8,44.3,102.7,26.2,4.1,24.3,781.3,193.0,10.2,20.8,147.9,421.1,Low Fat,Cutting,10.0
+Pulao Fry,Non-Veg,Snack,East India,Mild,486.6,62.5,93.5,3.3,4.1,0.2,775.6,218.0,2.3,76.6,218.9,184.7,High Fibre,Bulking,10.0
+Tikka Roll,Vegan,Lunch,West India,Mild,650.1,7.2,39.3,36.4,11.8,16.4,547.7,48.4,2.7,35.6,95.5,117.5,Balanced,Cutting,8.5
+Chicken Rice,Veg,Dinner,South India,Medium,885.3,55.9,111.7,11.3,24.0,5.9,1144.1,447.8,10.8,78.5,234.3,190.8,High Protein,Maintece,8.5
+Bhaji Tadka,Beverage,Snack,West India,Mild,583.0,7.0,82.8,44.2,5.2,23.8,1094.1,426.4,14.4,41.7,391.3,365.1,High Protein,Bulking,6.8
+Roti Bowl,Non-Veg,Snack,North India,Spicy,492.0,50.8,35.9,29.0,16.8,4.9,699.8,354.1,7.6,1.0,18.5,225.0,Low Carb,Maintece,10.0
+Tofu Curry,Non-Veg,Snack,Northeast India,Very Spicy,298.4,45.1,32.8,14.8,21.3,21.9,159.7,210.1,0.7,38.5,270.0,141.5,High Protein,Bulking,10.0
+Curry Shake,Veg,Dinner,South India,Very Spicy,315.8,40.4,49.8,29.7,6.4,5.7,1106.0,72.8,7.7,17.7,30.0,112.6,Low Carb,Bulking,10.0
+Lassi Salad,Veg,Breakfast,West India,Very Spicy,796.1,21.2,123.8,26.4,11.2,17.4,644.2,348.7,4.5,28.2,359.2,431.3,High Protein,Muscle Gain,7.0
+Sandwich Wrap,Beverage,Breakfast,East India,Mild,447.2,55.1,64.5,22.6,5.5,17.7,264.1,169.3,12.9,16.6,42.4,124.2,Balanced,Cutting,10.0
+Mutton Thali,Beverage,Dinner,South India,Mild,515.4,29.8,106.4,37.7,8.6,20.8,936.8,305.0,2.5,70.1,222.6,198.9,Balanced,Fat Loss,10.0
+Shake Gravy,Beverage,Snack,West India,Medium,149.3,10.7,100.7,0.5,10.7,15.7,112.8,438.7,3.6,24.3,132.0,180.6,Vegan Clean,Cutting,10.0
+Egg Rice,Vegan,Snack,Northeast India,Very Spicy,823.5,56.9,128.1,34.1,10.1,17.7,810.2,63.0,8.3,56.7,79.4,373.2,Balanced,Bulking,8.8
+Idli Soup,Vegan,Breakfast,East India,Spicy,862.7,4.9,38.2,27.3,7.8,21.4,922.9,73.1,7.9,40.7,157.2,426.5,High Protein,Maintece,5.8
+Pulao Sandwich,Beverage,Snack,West India,Spicy,663.8,50.6,62.7,41.5,17.5,21.9,1040.9,145.1,12.2,15.6,148.0,217.5,Low Carb,Muscle Gain,10.0
+Kofta Salad,Dessert,Dinner,North India,Very Spicy,788.1,49.7,95.9,25.5,23.7,14.9,487.6,98.5,11.9,58.8,163.0,108.8,High Protein,Muscle Gain,10.0
+Smoothie Gravy,Dessert,Dinner,East India,Mild,128.9,49.9,126.3,20.0,6.3,21.1,989.7,259.5,14.5,4.1,209.3,351.5,High Protein,Maintece,10.0
+Curry Soup,Snack,Snack,South India,Very Spicy,259.8,56.4,74.1,18.1,3.7,26.0,230.9,160.1,4.6,69.7,274.0,378.8,Balanced,Muscle Gain,10.0
+Khichdi Curry,Non-Veg,Breakfast,South India,Spicy,613.2,15.5,57.3,33.9,3.0,8.3,367.8,211.4,14.7,5.4,214.7,162.8,Balanced,Muscle Gain,10.0
+Roll Curry,Dessert,Lunch,West India,Spicy,208.4,29.4,97.2,31.9,10.9,10.4,507.3,141.0,3.3,38.6,118.4,200.6,Balanced,Muscle Gain,10.0
+Veg Thali,Non-Veg,Dinner,West India,Spicy,875.5,43.0,14.6,3.9,23.8,8.9,155.9,281.6,9.5,51.9,117.9,105.3,Keto Friendly,Maintece,10.0
+Roti Wrap,Beverage,Snack,South India,Spicy,808.7,15.8,78.4,31.7,17.2,12.2,67.7,274.8,4.0,36.0,383.7,239.7,Keto Friendly,Muscle Gain,7.1
+Idli Meal,Non-Veg,Breakfast,West India,Medium,267.1,47.7,127.1,5.0,0.7,13.0,156.5,344.3,13.7,34.7,114.6,252.0,Keto Friendly,Muscle Gain,10.0
+Mixed Veg Salad,Dessert,Lunch,North India,Medium,331.2,18.8,12.8,20.9,18.5,18.2,823.8,64.1,14.3,67.1,325.0,388.0,Vegan Clean,Cutting,10.0
+Poha Sabzi,Veg,Dinner,Northeast India,Spicy,544.5,15.6,82.1,33.6,18.6,15.6,128.7,185.9,13.8,46.8,222.3,194.1,High Fibre,Fat Loss,8.7
+Chole Snack,Veg,Breakfast,East India,Very Spicy,818.4,47.3,103.4,20.7,15.9,7.5,861.3,209.6,6.8,51.9,375.5,122.4,Keto Friendly,Muscle Gain,9.5
+Lassi Shake,Snack,Breakfast,South India,Spicy,348.1,32.2,7.7,13.9,12.8,1.7,614.8,419.4,1.8,61.2,172.7,329.3,Keto Friendly,Bulking,10.0
+Pulao Roll,Veg,Breakfast,Northeast India,Medium,537.7,26.3,49.2,37.4,19.8,9.2,1100.9,430.2,5.1,28.4,209.7,429.4,Balanced,Cutting,10.0
+Smoothie Rice,Dessert,Breakfast,North India,Mild,868.7,43.9,74.6,19.0,11.0,16.2,850.9,324.9,2.8,40.0,173.6,404.7,High Protein,Fat Loss,9.9
+Fish Gravy,Snack,Snack,West India,Very Spicy,777.8,35.0,46.7,35.7,11.6,5.5,1033.2,400.7,7.2,6.1,164.3,381.2,Low Carb,Maintece,10.0
+Smoothie Tadka,Vegan,Dinner,East India,Very Spicy,278.7,6.6,114.7,17.8,13.8,29.0,126.5,302.3,1.4,30.0,324.5,251.7,Low Carb,Maintece,10.0
+Kofta Roll,Snack,Snack,East India,Very Spicy,571.5,45.0,24.6,21.6,18.1,8.1,282.6,161.8,3.9,17.2,178.6,417.7,High Protein,Bulking,10.0
+Curry Sabzi,Dessert,Snack,East India,Mild,330.2,15.0,91.8,10.2,15.1,7.9,811.3,372.3,11.7,60.9,87.3,130.9,Vegan Clean,Bulking,10.0
+Pulao Tadka,Vegan,Dinner,West India,Spicy,407.3,31.4,8.9,12.1,1.3,26.4,329.9,264.1,0.9,53.3,139.4,414.3,High Protein,Muscle Gain,10.0
+Fish Thali,Dessert,Lunch,East India,Spicy,373.7,63.3,129.5,37.2,21.2,7.5,713.2,58.2,1.7,79.9,140.8,361.9,High Protein,Muscle Gain,10.0
+Sabzi Smoothie,Dessert,Dinner,Northeast India,Mild,789.3,69.8,35.2,2.3,10.6,3.9,75.8,181.4,11.8,45.3,135.4,329.0,Low Carb,Bulking,10.0
+Tikka Salad,Vegan,Dinner,South India,Medium,131.2,54.0,83.0,34.4,1.5,25.1,762.5,266.6,9.5,69.2,241.0,303.3,Low Fat,Fat Loss,10.0
+Halwa Sabzi,Beverage,Dinner,West India,Mild,727.7,43.5,92.5,37.8,20.2,28.8,666.3,235.2,6.2,12.3,235.5,197.0,Balanced,Maintece,10.0
+Tofu Shake,Dessert,Dinner,North India,Very Spicy,574.9,42.3,49.4,2.8,1.3,12.7,147.3,284.9,13.3,70.6,268.7,173.9,Balanced,Fat Loss,10.0
+Roll Platter,Beverage,Breakfast,Northeast India,Very Spicy,811.2,15.4,97.2,13.3,20.2,29.9,84.5,406.9,9.5,77.9,194.0,396.6,Low Carb,Fat Loss,5.1
+Porridge Sandwich,Non-Veg,Lunch,North India,Mild,381.5,6.6,126.9,36.9,21.4,28.1,147.9,192.0,1.3,16.9,103.3,264.2,Low Carb,Bulking,8.7
+Khichdi Rice,Snack,Lunch,West India,Medium,198.8,13.4,23.4,43.8,19.1,29.0,555.7,146.9,12.0,26.1,130.3,181.4,High Fibre,Fat Loss,10.0
+Porridge Sabzi,Beverage,Breakfast,South India,Medium,320.0,26.2,89.2,3.3,5.7,24.3,219.0,173.9,13.0,12.4,46.9,269.6,Low Fat,Maintece,10.0
+Halwa Salad,Beverage,Dinner,Northeast India,Very Spicy,164.4,30.5,62.3,32.8,14.6,20.0,943.6,392.1,4.9,43.0,338.4,446.3,Low Carb,Cutting,10.0
+Kofta Rice,Snack,Dinner,Northeast India,Spicy,218.3,15.4,123.9,8.3,14.4,17.4,613.1,300.8,3.7,44.2,158.3,331.6,Balanced,Bulking,10.0
+Roll Combo,Snack,Snack,East India,Medium,565.3,14.6,39.8,10.2,5.0,24.8,378.6,419.4,14.6,45.7,70.1,231.1,Balanced,Bulking,10.0
+Curry Fry,Vegan,Snack,East India,Very Spicy,406.6,7.9,74.6,38.1,20.0,5.3,823.7,122.6,3.5,69.9,111.1,192.1,Low Carb,Cutting,8.5
+Poha Platter,Veg,Lunch,South India,Mild,305.8,63.8,63.5,21.3,19.1,4.6,610.4,210.6,9.1,80.0,311.2,239.3,High Protein,Muscle Gain,10.0
+Shake Sabzi,Veg,Lunch,North India,Medium,253.2,4.1,30.6,15.6,13.0,18.5,1097.2,244.1,7.7,4.0,28.4,292.9,High Fibre,Muscle Gain,10.0
+Bhaji Bowl,Vegan,Dinner,East India,Mild,774.6,12.9,8.1,20.5,6.3,1.5,883.3,76.9,9.2,22.5,81.8,232.9,Vegan Clean,Bulking,10.0
+Egg Sandwich,Snack,Lunch,East India,Mild,724.7,17.9,48.1,1.8,24.1,20.0,1123.2,141.5,9.3,54.3,137.3,396.8,High Protein,Maintece,9.8
+Roll Snack,Veg,Dinner,East India,Very Spicy,810.2,52.3,39.7,13.0,24.1,0.3,873.5,326.6,9.5,79.2,135.1,219.0,Keto Friendly,Fat Loss,10.0
+Lassi Sabzi,Non-Veg,Snack,East India,Medium,465.4,19.8,47.9,37.6,23.4,5.6,478.4,420.0,1.2,7.4,77.7,308.3,Vegan Clean,Bulking,10.0
+Curry Thali,Beverage,Lunch,South India,Very Spicy,125.4,16.4,87.9,18.8,10.4,26.5,1079.9,411.9,4.9,55.3,119.6,166.7,Vegan Clean,Muscle Gain,10.0
+Sabzi Rice,Veg,Snack,North India,Medium,386.8,31.2,108.9,5.8,18.5,15.9,381.1,237.0,4.7,47.7,182.0,157.5,Low Carb,Muscle Gain,10.0
+Shake Soup,Dessert,Breakfast,East India,Spicy,764.7,56.5,18.1,26.2,11.9,3.6,1177.7,120.2,1.3,47.6,299.5,111.4,Keto Friendly,Cutting,10.0
+Fish Meal,Snack,Dinner,South India,Very Spicy,535.2,9.0,26.6,25.8,7.8,28.1,991.6,443.1,4.1,77.6,181.0,221.6,Keto Friendly,Fat Loss,9.5
+Soup Meal,Beverage,Dinner,East India,Medium,161.2,49.1,62.2,10.6,15.5,7.6,714.3,180.9,12.4,65.7,198.8,222.8,Low Carb,Cutting,10.0
+Dosa Platter,Beverage,Breakfast,Northeast India,Very Spicy,356.6,65.4,19.8,42.1,17.3,15.9,87.6,229.8,6.3,12.9,267.7,439.9,Low Fat,Maintece,10.0
+Biryani Smoothie,Dessert,Breakfast,Northeast India,Very Spicy,615.6,44.8,55.4,34.0,13.5,20.3,542.7,337.2,12.4,11.7,335.7,289.1,Keto Friendly,Maintece,10.0
+Chicken Sandwich,Vegan,Breakfast,South India,Mild,456.4,27.8,119.4,11.7,21.2,14.5,641.2,159.6,8.7,26.0,30.1,195.2,High Protein,Muscle Gain,9.3
+Salad Fry,Dessert,Breakfast,North India,Very Spicy,883.1,67.7,54.4,32.9,9.0,20.1,976.2,427.6,6.2,62.7,117.4,446.6,High Protein,Maintece,10.0
+Biryani Gravy,Non-Veg,Snack,East India,Very Spicy,590.8,46.8,91.0,5.9,23.5,5.4,766.2,123.5,4.8,43.7,175.6,156.1,High Fibre,Muscle Gain,10.0
+Halwa Shake,Dessert,Snack,South India,Medium,734.2,22.8,10.0,26.7,10.2,29.2,675.8,145.6,10.7,21.7,363.1,231.2,High Fibre,Maintece,10.0
+Poha Bowl,Veg,Breakfast,Northeast India,Mild,284.7,53.2,11.4,22.4,11.3,10.0,503.8,252.6,2.7,45.8,325.1,366.1,High Fibre,Fat Loss,10.0
+Dosa Curry,Non-Veg,Dinner,South India,Spicy,818.6,22.2,33.7,18.8,6.4,20.2,1000.0,312.7,12.4,31.8,75.2,358.3,Low Fat,Fat Loss,10.0
+Rice Curry,Dessert,Lunch,West India,Very Spicy,603.1,30.0,58.4,15.2,14.3,25.5,281.8,422.5,10.4,65.9,229.1,372.8,High Protein,Maintece,10.0
+Mixed Veg Combo,Snack,Lunch,South India,Spicy,780.6,24.1,89.6,26.9,15.3,20.5,711.7,210.2,4.4,61.5,102.1,342.3,Vegan Clean,Cutting,6.8
+Idli Curry,Vegan,Snack,Northeast India,Mild,814.5,41.2,75.5,22.8,2.2,2.7,741.0,173.2,13.8,32.5,70.2,350.2,Vegan Clean,Bulking,9.3
+Idli Thali,Beverage,Lunch,West India,Medium,529.9,49.5,117.5,35.8,17.1,20.4,1137.8,154.2,0.3,21.8,98.9,331.6,Vegan Clean,Maintece,10.0
+Soup Masala,Non-Veg,Lunch,North India,Very Spicy,582.9,3.1,96.1,14.9,16.8,16.7,444.1,86.5,1.7,66.5,368.6,327.4,Low Carb,Fat Loss,6.2
+Dosa Sandwich,Non-Veg,Dinner,East India,Very Spicy,433.6,51.6,102.5,5.8,0.5,21.4,460.1,136.9,0.5,43.2,342.7,435.2,High Fibre,Fat Loss,10.0
+Bhaji Rice,Non-Veg,Dinner,East India,Very Spicy,534.9,61.4,129.4,26.4,20.4,9.8,401.6,199.1,10.2,54.6,136.4,146.6,High Protein,Fat Loss,10.0
+Upma Tadka,Veg,Dinner,Northeast India,Very Spicy,220.1,41.3,91.7,31.7,19.0,26.2,625.0,336.7,9.4,14.9,24.9,199.6,Balanced,Cutting,10.0
+Idli Rice,Non-Veg,Snack,Northeast India,Medium,601.3,59.8,29.5,6.1,24.1,3.2,600.3,275.9,8.3,6.9,37.0,136.9,High Fibre,Fat Loss,10.0
+Aloo Tadka,Beverage,Snack,South India,Mild,689.6,26.8,85.1,21.2,5.2,21.1,689.9,180.6,13.7,1.7,136.6,119.9,Low Fat,Bulking,9.2
+Paneer Bowl,Dessert,Snack,East India,Mild,168.4,25.1,68.2,7.7,16.6,29.9,569.5,179.0,6.2,9.2,355.1,245.2,Low Fat,Fat Loss,10.0
+Lassi Wrap,Dessert,Dinner,North India,Very Spicy,383.7,10.6,54.0,7.7,18.5,6.3,117.4,262.0,9.0,69.8,237.1,220.9,Vegan Clean,Cutting,10.0
+Mutton Meal,Dessert,Lunch,South India,Medium,541.4,7.4,75.7,40.9,10.2,8.9,215.0,93.6,6.7,47.7,46.0,428.8,Low Fat,Fat Loss,8.6
+Roti Salad,Vegan,Snack,North India,Spicy,577.6,58.3,15.0,21.7,15.9,24.9,951.0,146.4,14.1,9.9,351.9,439.8,High Fibre,Muscle Gain,10.0
+Dal Sandwich,Snack,Snack,Northeast India,Very Spicy,755.2,21.1,21.5,20.1,16.3,11.4,112.8,281.8,13.6,30.7,98.3,254.9,High Protein,Bulking,10.0
+Upma Bowl,Beverage,Snack,East India,Mild,592.0,17.0,83.2,25.9,5.0,1.8,745.0,350.8,8.0,18.1,271.6,128.0,High Protein,Maintece,8.5
+Halwa Thali,Beverage,Breakfast,South India,Spicy,247.4,14.5,30.3,17.7,1.8,11.9,638.5,233.0,5.9,67.1,71.0,277.0,High Protein,Cutting,10.0
+Poha Thali,Snack,Dinner,West India,Medium,857.9,59.3,42.1,3.9,4.7,3.8,191.8,247.8,3.9,28.7,396.0,339.5,Vegan Clean,Bulking,10.0
+Shake Snack,Dessert,Snack,East India,Mild,196.8,67.1,79.9,32.9,8.2,11.8,322.5,70.7,2.9,63.8,275.9,291.4,Keto Friendly,Maintece,10.0
+Khichdi Sabzi,Non-Veg,Dinner,Northeast India,Very Spicy,839.5,6.9,40.1,16.1,19.7,29.8,326.8,397.2,12.5,18.0,168.7,243.4,High Fibre,Cutting,6.7
+Sambar Sandwich,Veg,Dinner,South India,Mild,261.1,56.3,46.8,33.0,10.8,17.4,1007.5,367.7,13.0,4.8,281.4,149.0,High Protein,Maintece,10.0
+Rajma Sandwich,Beverage,Lunch,West India,Spicy,547.9,29.4,70.0,44.8,3.8,20.3,505.4,85.9,2.6,75.9,353.6,417.5,Balanced,Bulking,10.0
+Dal Masala,Vegan,Snack,East India,Spicy,282.5,26.2,88.7,22.0,10.8,10.7,732.8,271.7,2.7,37.7,228.1,299.6,High Protein,Cutting,10.0
+Dal Gravy,Snack,Snack,Northeast India,Very Spicy,699.0,3.7,49.4,35.2,14.3,7.8,849.2,268.3,12.0,58.8,249.9,270.9,High Protein,Bulking,5.5
+Dal Salad,Dessert,Breakfast,Northeast India,Spicy,323.8,30.5,79.9,23.4,7.6,0.2,620.7,150.0,11.1,1.9,240.2,429.5,Vegan Clean,Muscle Gain,10.0
+Paneer Soup,Snack,Snack,North India,Medium,487.9,8.2,83.2,25.0,10.5,15.6,1081.1,112.4,0.6,68.9,237.2,411.7,Low Fat,Fat Loss,8.8
+Aloo Sandwich,Non-Veg,Lunch,East India,Spicy,751.9,31.2,98.7,41.1,14.5,5.4,359.1,113.4,3.9,24.5,228.7,305.8,Balanced,Muscle Gain,8.0
+Rajma Fry,Non-Veg,Snack,East India,Very Spicy,600.0,7.5,16.0,8.1,13.2,6.4,375.8,198.1,12.2,1.1,265.0,334.1,Balanced,Muscle Gain,10.0
+Veg Salad,Vegan,Lunch,West India,Medium,847.5,3.4,24.2,39.9,11.7,16.9,812.5,315.2,14.0,79.8,292.3,200.5,High Fibre,Bulking,6.1
+Roll Bowl,Dessert,Lunch,Northeast India,Mild,367.2,57.0,114.4,14.0,21.5,25.7,929.3,91.6,10.4,75.6,277.8,216.1,Keto Friendly,Muscle Gain,10.0
+Dosa Smoothie,Vegan,Breakfast,West India,Very Spicy,623.7,36.7,20.0,14.4,20.2,25.8,207.9,430.0,5.1,53.0,304.5,384.2,Low Carb,Maintece,10.0
+Smoothie Sabzi,Dessert,Snack,Northeast India,Very Spicy,419.0,13.4,109.6,24.9,5.1,21.6,637.8,283.8,7.1,66.3,334.4,348.3,Low Fat,Bulking,8.7
+Sandwich Combo,Dessert,Breakfast,North India,Medium,774.3,47.6,92.1,16.7,22.0,21.8,179.5,201.3,13.3,3.8,385.1,337.7,Keto Friendly,Maintece,10.0
+Mutton Wrap,Non-Veg,Lunch,West India,Spicy,526.0,32.0,115.0,23.0,12.9,4.2,1180.2,135.0,1.4,53.1,244.2,245.3,High Fibre,Muscle Gain,9.8
+Sambar Roll,Non-Veg,Dinner,North India,Very Spicy,732.3,15.3,107.5,29.4,10.8,13.7,345.1,345.9,7.8,25.7,244.5,448.5,High Protein,Maintece,6.5
+Biryani Fry,Veg,Lunch,East India,Spicy,838.1,25.5,11.8,9.6,10.8,6.6,50.3,414.3,12.7,59.4,79.6,142.1,Balanced,Muscle Gain,10.0
+Dosa Roll,Snack,Dinner,West India,Mild,684.7,65.2,58.8,5.8,13.1,10.5,481.0,291.0,10.9,8.8,28.7,448.0,High Fibre,Muscle Gain,10.0
+Kheer Fry,Vegan,Breakfast,North India,Mild,162.0,14.9,9.9,17.9,20.2,10.2,560.8,313.7,7.8,68.9,348.4,103.5,Vegan Clean,Maintece,10.0
+Mutton Gravy,Beverage,Lunch,Northeast India,Medium,479.4,69.2,65.4,44.4,19.0,7.5,669.2,446.7,12.9,7.8,287.0,221.0,Low Fat,Cutting,10.0
+Mixed Veg Shake,Snack,Breakfast,Northeast India,Medium,445.6,27.6,114.5,40.8,12.6,9.9,172.8,430.4,1.2,23.8,129.8,212.1,High Fibre,Fat Loss,9.8
+Roll Meal,Dessert,Lunch,East India,Spicy,251.7,60.1,6.7,23.3,19.4,28.0,1095.6,374.2,13.4,15.9,124.4,201.1,Low Carb,Muscle Gain,10.0
+Tofu Wrap,Beverage,Snack,Northeast India,Spicy,426.8,39.0,25.0,31.3,4.6,9.3,628.8,364.5,11.2,51.6,75.0,291.5,Low Fat,Muscle Gain,10.0
+Porridge Gravy,Beverage,Dinner,Northeast India,Mild,204.8,68.7,52.7,35.0,8.9,18.8,270.8,91.3,14.1,73.4,356.7,318.9,Keto Friendly,Cutting,10.0
+Kheer Meal,Non-Veg,Dinner,North India,Medium,173.8,24.8,44.2,28.8,9.2,4.5,735.9,372.0,5.9,10.6,90.7,183.1,Balanced,Cutting,10.0
+Sabzi Sandwich,Snack,Lunch,Northeast India,Very Spicy,621.4,42.9,92.0,16.6,20.7,6.1,589.4,366.4,2.9,8.8,355.2,220.0,High Fibre,Cutting,10.0
+Chole Gravy,Vegan,Snack,Northeast India,Mild,497.4,10.4,43.5,41.7,4.5,29.0,286.7,341.5,8.3,70.8,228.3,287.1,Vegan Clean,Maintece,9.3
+Paneer Sabzi,Non-Veg,Lunch,West India,Very Spicy,249.7,64.3,46.0,17.1,19.1,10.2,1144.9,339.9,9.1,70.5,34.1,190.0,High Fibre,Muscle Gain,10.0
+Curry Curry,Vegan,Lunch,Northeast India,Spicy,386.6,31.5,111.1,16.7,20.0,28.2,766.7,341.5,12.1,67.6,167.1,117.9,Low Carb,Muscle Gain,10.0
+Roll Sabzi,Dessert,Breakfast,Northeast India,Mild,645.5,32.6,98.6,16.4,16.1,5.6,911.8,259.2,3.3,23.4,303.2,268.9,Balanced,Fat Loss,8.8
+Poha Soup,Veg,Snack,East India,Spicy,150.6,68.5,35.3,30.0,21.1,16.5,226.1,335.8,9.1,58.5,311.4,441.4,Vegan Clean,Bulking,10.0
+Khichdi Meal,Non-Veg,Lunch,Northeast India,Spicy,386.5,46.1,13.6,40.4,3.4,9.8,988.1,280.9,6.1,37.9,344.0,219.0,Vegan Clean,Fat Loss,10.0
+Pulao Gravy,Dessert,Lunch,South India,Medium,188.7,54.8,110.9,8.6,11.0,5.0,862.6,254.8,9.6,15.7,96.5,114.5,Vegan Clean,Bulking,10.0
+Roll Salad,Dessert,Dinner,Northeast India,Medium,556.6,60.3,88.4,19.9,23.9,21.6,1119.7,251.6,4.1,4.2,294.5,142.5,Balanced,Maintece,10.0
+Chole Tadka,Non-Veg,Lunch,East India,Medium,606.2,43.0,66.2,24.0,8.7,15.6,277.2,368.2,3.0,6.8,183.0,330.4,Vegan Clean,Muscle Gain,10.0
+Kofta Tadka,Dessert,Dinner,West India,Very Spicy,335.9,40.0,48.4,42.0,23.1,15.1,427.1,339.6,0.8,38.0,144.5,422.2,High Fibre,Bulking,10.0
+Halwa Sandwich,Non-Veg,Snack,South India,Very Spicy,778.3,19.8,57.7,2.3,11.5,17.3,706.5,169.6,4.9,8.5,156.2,134.8,Balanced,Maintece,8.6
+Fish Curry,Veg,Snack,North India,Mild,163.9,35.0,119.1,27.7,13.9,7.5,444.8,387.9,8.5,41.2,53.3,105.6,Vegan Clean,Cutting,10.0
+Aloo Wrap,Veg,Dinner,East India,Mild,606.3,10.9,43.7,9.5,22.8,22.8,827.9,156.4,3.0,60.5,197.6,179.0,Balanced,Cutting,9.1
+Fish Sandwich,Beverage,Dinner,South India,Very Spicy,151.5,24.2,63.6,7.1,24.6,6.3,199.9,115.5,11.6,34.0,232.7,107.4,Keto Friendly,Bulking,10.0
+Mutton Masala,Non-Veg,Snack,North India,Medium,467.7,57.5,115.7,4.4,13.7,27.4,496.2,378.4,2.3,74.8,304.3,429.5,Low Fat,Cutting,10.0
+Lassi Smoothie,Veg,Breakfast,East India,Mild,403.5,65.8,39.4,15.3,17.7,23.0,1118.8,116.0,12.0,59.1,39.6,235.5,Vegan Clean,Muscle Gain,10.0
+Chole Sabzi,Veg,Lunch,West India,Mild,357.5,68.8,85.3,32.4,24.4,11.3,972.1,212.5,13.1,14.5,379.9,176.6,Keto Friendly,Bulking,10.0
+Mutton Rice,Vegan,Dinner,South India,Very Spicy,709.8,28.8,81.0,20.3,18.7,6.8,117.2,156.0,7.3,13.4,151.6,240.0,Vegan Clean,Cutting,8.0
+Tofu Thali,Beverage,Snack,East India,Very Spicy,663.8,7.7,112.9,21.9,2.2,16.5,529.7,398.7,3.3,66.1,229.7,119.1,Balanced,Cutting,7.5
+Soup Bowl,Dessert,Lunch,West India,Spicy,853.1,25.3,128.5,22.1,4.9,26.7,579.4,328.1,14.8,4.0,52.2,352.2,Keto Friendly,Bulking,5.5
+Veg Roll,Veg,Dinner,East India,Medium,457.6,38.4,64.6,17.8,22.2,26.8,436.2,288.3,13.9,77.0,210.9,258.5,High Fibre,Fat Loss,10.0
+Biryani Salad,Dessert,Lunch,West India,Mild,867.9,11.7,77.5,13.1,7.3,12.1,1198.6,53.1,8.8,6.6,74.5,253.8,High Protein,Fat Loss,5.3
+Sabzi Soup,Beverage,Snack,West India,Very Spicy,245.9,67.3,72.2,1.1,6.8,13.5,846.8,337.9,14.9,23.0,222.2,286.7,High Protein,Fat Loss,10.0
+Halwa Snack,Non-Veg,Dinner,North India,Spicy,251.9,68.5,111.7,22.7,15.3,6.8,675.4,321.9,7.9,79.2,250.4,229.8,High Protein,Fat Loss,10.0
+Poha Curry,Non-Veg,Breakfast,West India,Mild,323.5,2.6,86.0,23.2,11.4,29.0,706.9,392.6,2.3,45.5,349.2,304.1,High Fibre,Fat Loss,10.0
+Smoothie Curry,Vegan,Lunch,North India,Mild,410.2,8.3,62.2,18.1,21.7,7.3,1161.7,432.4,3.9,27.8,359.8,438.3,Keto Friendly,Cutting,9.6
+Paneer Gravy,Snack,Dinner,Northeast India,Spicy,370.4,37.8,91.0,12.7,18.5,1.5,106.7,192.2,5.5,25.3,204.0,212.3,Low Carb,Maintece,10.0
+Rice Roll,Veg,Dinner,Northeast India,Mild,585.0,52.3,31.4,38.0,1.2,25.3,579.4,121.4,2.3,76.3,43.0,169.7,High Fibre,Muscle Gain,10.0
+Roti Meal,Dessert,Breakfast,South India,Mild,744.1,18.4,13.5,14.6,7.0,15.2,944.4,390.5,12.7,28.8,279.6,209.5,High Protein,Bulking,10.0
+Chutney Shake,Non-Veg,Dinner,South India,Very Spicy,295.6,47.0,81.2,41.2,4.3,22.6,703.5,145.4,7.3,26.7,238.0,411.2,Keto Friendly,Maintece,10.0
+Lassi Curry,Snack,Breakfast,West India,Spicy,796.8,50.1,18.3,35.0,20.3,23.0,181.1,300.4,12.6,46.2,263.9,260.4,Vegan Clean,Maintece,10.0
+Idli Combo,Non-Veg,Lunch,North India,Very Spicy,420.3,66.1,81.3,37.7,17.9,3.4,896.3,145.5,9.7,27.3,399.1,192.2,High Protein,Cutting,10.0
+Paratha Fry,Dessert,Breakfast,Northeast India,Medium,631.3,4.7,79.7,39.2,22.3,13.5,578.2,62.3,10.2,65.7,109.2,247.5,Keto Friendly,Muscle Gain,7.4
+Roti Rice,Snack,Dinner,East India,Very Spicy,191.3,53.5,77.8,8.8,5.1,5.5,115.6,276.9,12.7,1.4,33.9,300.5,Balanced,Cutting,10.0
+Veg Bowl,Non-Veg,Breakfast,South India,Mild,374.9,25.8,79.5,12.7,1.2,22.1,769.5,273.9,11.2,54.0,94.3,223.4,Low Carb,Muscle Gain,10.0
+Khichdi Soup,Snack,Dinner,North India,Mild,163.8,52.8,111.4,13.2,16.2,9.4,1151.7,44.0,8.8,13.3,289.2,161.6,Low Carb,Maintece,10.0
+Salad Sandwich,Dessert,Breakfast,East India,Spicy,708.8,23.0,61.0,18.5,24.6,8.8,389.0,178.9,8.6,20.2,367.4,193.0,Vegan Clean,Cutting,9.9
+Sandwich Fry,Dessert,Dinner,North India,Mild,539.1,48.0,90.3,28.5,7.0,1.2,573.9,404.2,8.7,66.6,396.8,157.3,High Protein,Cutting,10.0
+Khichdi Tadka,Veg,Dinner,North India,Mild,645.9,68.6,128.2,31.1,6.5,24.0,173.1,357.9,13.7,30.6,257.8,250.5,High Fibre,Bulking,10.0
+Aloo Thali,Snack,Snack,West India,Mild,362.1,53.8,122.0,42.4,4.8,26.2,898.0,136.2,1.3,21.4,366.2,321.6,High Fibre,Muscle Gain,10.0
+Bhaji Curry,Veg,Dinner,West India,Medium,872.2,13.1,42.4,5.0,7.2,24.5,485.1,67.1,5.3,78.5,257.4,245.7,High Fibre,Cutting,6.1
+Lassi Platter,Beverage,Breakfast,West India,Spicy,889.2,57.8,40.2,3.6,1.9,3.6,717.9,420.1,7.6,67.4,186.7,348.0,High Fibre,Fat Loss,10.0
+Mixed Veg Platter,Dessert,Dinner,East India,Mild,796.3,47.5,61.0,22.2,5.5,18.8,462.6,448.2,7.4,38.9,232.9,420.9,Keto Friendly,Maintece,10.0
+Roll Thali,Non-Veg,Lunch,West India,Spicy,471.9,50.9,78.3,22.4,5.2,13.9,332.7,414.2,5.2,76.2,220.2,321.0,Low Carb,Muscle Gain,10.0
+Egg Fry,Veg,Lunch,Northeast India,Medium,220.9,27.6,17.4,28.2,11.4,23.3,303.5,99.1,6.3,74.1,288.5,246.6,High Protein,Fat Loss,10.0
+Kheer Curry,Veg,Lunch,Northeast India,Medium,599.3,62.7,14.8,15.2,6.6,29.6,497.8,337.7,10.4,17.0,107.0,198.4,Vegan Clean,Bulking,10.0
+Kheer Tadka,Non-Veg,Snack,West India,Spicy,155.0,44.3,43.6,16.9,19.4,24.3,510.4,427.8,6.3,61.7,201.3,414.1,Low Carb,Fat Loss,10.0
+Porridge Salad,Non-Veg,Lunch,West India,Spicy,188.2,65.7,108.2,35.7,5.4,24.2,1027.7,151.4,14.3,4.0,72.7,288.2,Keto Friendly,Maintece,10.0
+Egg Gravy,Dessert,Dinner,Northeast India,Medium,509.2,6.9,90.6,22.9,19.2,14.6,221.8,302.3,2.8,69.8,251.0,155.0,Keto Friendly,Fat Loss,9.1
+Mutton Sabzi,Non-Veg,Dinner,North India,Medium,524.3,7.0,83.4,11.8,20.2,24.5,1175.8,240.8,7.0,60.3,66.0,291.4,Balanced,Maintece,8.2
+Poha Fry,Vegan,Dinner,North India,Mild,735.4,17.9,84.9,11.0,18.0,26.2,195.8,394.0,9.0,10.2,179.6,156.3,High Protein,Muscle Gain,7.6
+Khichdi Shake,Non-Veg,Snack,West India,Very Spicy,711.9,9.2,68.3,36.8,23.4,15.4,1142.8,255.0,6.1,67.9,204.8,265.2,Balanced,Fat Loss,6.7
+Cutlet Meal,Snack,Lunch,South India,Very Spicy,780.5,58.6,55.4,15.3,12.6,17.2,324.1,363.5,7.5,26.7,56.1,183.6,High Protein,Bulking,10.0
+Curry Masala,Vegan,Dinner,North India,Mild,358.0,13.5,62.6,14.2,1.4,9.7,675.7,261.7,5.5,35.8,386.7,232.1,Balanced,Cutting,10.0
+Aloo Curry,Veg,Dinner,South India,Medium,881.7,27.6,120.4,24.7,7.1,21.1,807.7,445.4,4.2,53.8,35.0,139.8,High Fibre,Fat Loss,5.0
+Tikka Thali,Dessert,Snack,South India,Mild,440.2,65.5,84.7,36.2,11.9,10.8,174.7,397.9,11.8,13.4,212.2,270.6,Balanced,Bulking,10.0
+Aloo Soup,Veg,Snack,North India,Spicy,314.2,27.3,36.8,22.3,10.5,29.6,114.3,89.7,1.1,50.1,36.0,392.8,Vegan Clean,Muscle Gain,10.0
+Cutlet Salad,Non-Veg,Snack,North India,Spicy,225.8,11.9,92.2,29.1,19.7,28.1,845.7,95.5,3.9,67.4,95.6,125.4,High Fibre,Muscle Gain,10.0
+Roti Platter,Vegan,Breakfast,South India,Mild,434.0,64.6,86.3,4.5,23.7,7.8,437.8,198.9,1.1,39.7,62.5,240.3,High Protein,Maintece,10.0
+Mixed Veg Gravy,Non-Veg,Lunch,South India,Mild,134.1,29.2,73.7,28.1,16.8,25.1,297.8,80.6,12.8,12.5,390.3,394.9,High Fibre,Bulking,10.0
+Pulao Bowl,Beverage,Lunch,Northeast India,Spicy,885.5,8.6,42.9,28.9,9.1,27.9,125.5,260.8,9.0,52.2,113.4,227.6,Balanced,Bulking,6.3
+Tikka Curry,Snack,Dinner,South India,Mild,445.8,7.0,39.2,44.1,15.1,21.3,58.5,247.6,0.9,45.5,369.5,438.9,Keto Friendly,Muscle Gain,9.9
+Rice Salad,Veg,Dinner,East India,Spicy,477.4,66.3,89.2,3.4,11.9,7.2,590.3,221.3,8.9,28.5,78.2,276.3,Balanced,Muscle Gain,10.0
+Smoothie Fry,Non-Veg,Snack,South India,Very Spicy,312.4,33.3,83.6,25.3,18.7,8.4,699.7,67.0,6.4,60.0,282.0,446.7,Keto Friendly,Muscle Gain,10.0
+Tikka Tadka,Dessert,Breakfast,South India,Medium,853.7,5.2,49.0,38.6,10.2,6.0,538.5,191.9,13.8,61.0,209.5,445.9,Vegan Clean,Cutting,4.9
+Roti Fry,Vegan,Breakfast,West India,Mild,655.2,66.5,38.5,36.6,1.9,16.1,131.1,422.3,11.6,52.6,332.2,326.6,Low Carb,Fat Loss,10.0
+Smoothie Masala,Non-Veg,Dinner,Northeast India,Spicy,276.9,7.4,64.3,0.9,2.6,24.2,937.2,414.4,12.9,54.7,35.1,374.0,Keto Friendly,Maintece,10.0
+Smoothie Soup,Vegan,Breakfast,West India,Mild,593.4,14.8,105.6,43.5,7.1,14.8,149.0,264.8,7.7,11.6,185.2,216.9,Balanced,Maintece,8.0
+Kheer Wrap,Vegan,Dinner,South India,Medium,576.8,2.6,100.1,32.2,9.5,1.6,918.2,431.2,3.8,25.9,85.8,301.9,Low Fat,Cutting,6.3
+Fish Snack,Snack,Dinner,South India,Mild,397.8,49.4,75.0,17.7,10.8,16.9,56.7,63.0,13.3,6.2,287.1,422.0,Keto Friendly,Muscle Gain,10.0
+Curry Wrap,Snack,Snack,West India,Mild,409.0,40.7,115.2,42.4,18.6,2.6,819.5,202.3,7.2,3.9,88.6,376.7,Low Fat,Fat Loss,10.0
+Roti Combo,Non-Veg,Dinner,North India,Medium,409.6,36.1,95.7,5.5,10.5,14.6,672.0,373.7,2.8,64.6,281.8,294.6,Balanced,Cutting,10.0
+Soup Shake,Vegan,Dinner,East India,Spicy,441.4,11.4,88.2,23.8,16.2,10.1,1092.9,276.7,1.6,36.0,306.2,377.9,High Fibre,Bulking,9.4
+Shake Shake,Dessert,Snack,South India,Spicy,221.6,25.5,106.0,11.5,2.0,4.0,1037.6,296.2,4.0,44.4,218.1,329.4,Vegan Clean,Cutting,10.0
+Dal Sabzi,Vegan,Lunch,East India,Mild,794.2,23.0,91.8,1.2,9.6,10.6,675.0,60.5,11.9,17.4,275.7,381.1,High Protein,Muscle Gain,7.2
+Pulao Shake,Snack,Snack,West India,Very Spicy,635.9,63.4,17.3,10.8,17.9,24.7,1035.6,204.3,1.6,35.0,103.8,201.9,High Protein,Bulking,10.0
+Halwa Bowl,Beverage,Dinner,North India,Spicy,178.9,58.3,58.5,27.0,2.7,10.1,153.2,433.8,12.2,36.8,101.1,426.7,Vegan Clean,Fat Loss,10.0
+Idli Masala,Beverage,Breakfast,South India,Medium,245.6,40.3,123.0,0.7,6.3,28.2,246.7,77.6,8.7,68.9,198.7,448.1,Keto Friendly,Maintece,10.0
+Soup Tadka,Veg,Snack,Northeast India,Spicy,177.8,69.5,56.0,13.3,14.2,9.1,149.4,30.6,6.9,66.9,235.3,449.7,Low Carb,Bulking,10.0
+Chutney Wrap,Snack,Lunch,South India,Mild,752.7,15.4,31.7,30.6,10.4,27.9,152.4,244.8,13.8,72.3,75.3,228.3,Balanced,Muscle Gain,9.9
+Mutton Roll,Vegan,Lunch,West India,Mild,244.3,67.8,119.3,7.9,3.5,2.6,1095.9,111.3,6.4,35.9,245.6,125.1,Low Fat,Fat Loss,10.0
+Roti Roll,Non-Veg,Dinner,West India,Spicy,535.2,22.6,54.1,8.5,14.7,28.7,628.5,64.8,9.4,27.2,344.5,252.1,Low Carb,Bulking,10.0
+Chutney Sabzi,Non-Veg,Snack,East India,Medium,269.1,54.3,38.2,34.6,5.5,9.7,585.3,426.1,14.0,16.5,152.9,152.3,High Protein,Bulking,10.0
+Dal Meal,Dessert,Snack,South India,Mild,479.3,63.3,121.3,17.6,12.5,26.9,977.7,31.5,5.0,33.7,103.4,169.9,Vegan Clean,Fat Loss,10.0
+Veg Meal,Vegan,Lunch,West India,Spicy,621.8,19.9,11.5,10.8,20.1,25.5,605.5,204.7,14.7,16.0,97.9,202.2,Balanced,Muscle Gain,10.0
+Shake Salad,Snack,Dinner,North India,Spicy,644.9,5.2,75.8,34.5,3.8,6.9,1064.9,38.5,11.4,37.9,187.0,102.5,Vegan Clean,Maintece,7.4
+Mixed Veg Meal,Snack,Snack,West India,Spicy,400.7,38.8,89.7,31.8,23.9,15.9,509.7,430.6,9.7,23.9,63.7,394.9,Vegan Clean,Muscle Gain,10.0
+Bhaji Shake,Beverage,Lunch,North India,Medium,635.2,34.0,29.9,27.3,2.0,12.4,678.6,213.1,11.3,66.2,311.9,113.6,Keto Friendly,Bulking,10.0
+Aloo Meal,Snack,Snack,Northeast India,Very Spicy,538.6,65.6,109.4,38.0,7.9,12.9,591.3,96.1,0.8,75.8,107.7,184.0,Low Carb,Fat Loss,10.0
+Bhaji Salad,Beverage,Snack,South India,Mild,577.7,32.3,109.5,12.3,11.5,16.1,813.2,359.3,6.1,51.7,73.0,426.4,High Protein,Cutting,9.4
+Dal Smoothie,Snack,Snack,North India,Very Spicy,606.1,7.1,68.0,8.6,14.6,19.1,690.2,340.1,5.2,61.2,181.6,269.5,High Fibre,Maintece,7.8
+Tofu Sabzi,Beverage,Breakfast,North India,Very Spicy,134.3,46.5,82.3,14.3,2.6,2.7,1111.7,319.5,2.2,28.5,243.1,392.5,High Fibre,Bulking,10.0
+Upma Masala,Vegan,Dinner,East India,Spicy,608.5,47.5,20.8,42.6,3.7,23.2,354.5,422.1,10.9,60.3,99.3,255.1,Keto Friendly,Bulking,10.0
+Idli Bowl,Veg,Snack,South India,Very Spicy,665.5,50.4,11.5,38.8,11.7,7.9,328.0,232.9,13.3,30.3,303.6,133.9,Vegan Clean,Cutting,10.0
+Shake Meal,Snack,Breakfast,Northeast India,Mild,893.5,54.4,31.3,22.8,6.2,12.3,947.1,353.9,3.7,73.8,243.1,233.0,Vegan Clean,Muscle Gain,10.0
+Kheer Combo,Beverage,Lunch,South India,Medium,370.1,39.6,11.3,2.5,18.1,13.3,344.7,110.0,10.1,0.0,325.3,127.7,Low Fat,Maintece,10.0
+Salad Tadka,Beverage,Lunch,Northeast India,Spicy,421.3,35.0,49.4,14.8,24.1,19.2,76.9,210.7,13.2,24.1,51.4,365.4,Keto Friendly,Bulking,10.0
+Salad Combo,Snack,Snack,Northeast India,Spicy,564.8,5.6,22.6,28.2,5.6,15.1,676.6,149.1,14.2,67.4,293.1,127.3,Vegan Clean,Muscle Gain,8.4
+Paneer Roll,Veg,Breakfast,West India,Medium,504.4,12.9,127.3,7.6,12.4,10.9,785.3,84.2,6.6,22.0,356.8,114.2,High Protein,Bulking,9.3
+Chutney Platter,Beverage,Snack,South India,Spicy,854.9,37.3,49.0,10.9,1.7,8.1,802.4,254.1,14.2,31.7,282.1,271.3,Keto Friendly,Bulking,10.0
+Idli Snack,Snack,Lunch,East India,Medium,273.7,61.5,93.1,20.7,13.7,25.5,602.2,186.7,7.6,46.3,87.8,415.3,Vegan Clean,Cutting,10.0
+Curry Smoothie,Non-Veg,Breakfast,South India,Medium,613.9,8.8,80.5,5.9,2.4,15.8,513.2,277.3,1.6,34.5,82.3,445.5,Keto Friendly,Fat Loss,7.6
+Tofu Sandwich,Veg,Snack,East India,Spicy,656.2,24.1,16.8,43.9,7.5,12.7,797.3,40.4,12.2,42.9,122.1,121.6,Low Carb,Cutting,10.0
+Kheer Roll,Veg,Breakfast,South India,Mild,769.7,10.5,21.2,25.3,23.7,12.4,426.0,284.8,14.0,67.0,398.3,107.9,Keto Friendly,Bulking,8.8
+Dosa Bowl,Beverage,Snack,North India,Medium,595.4,57.8,40.7,11.1,19.8,1.7,474.8,242.4,8.5,58.3,151.6,314.4,Low Fat,Muscle Gain,10.0
+Veg Tadka,Veg,Snack,East India,Mild,547.1,45.6,37.4,4.3,3.4,6.7,625.2,383.0,10.6,63.1,150.1,241.6,High Protein,Bulking,10.0
+Tofu Combo,Veg,Breakfast,Northeast India,Mild,837.5,5.8,107.6,2.2,9.5,16.3,220.3,343.5,0.4,13.5,238.6,350.0,Keto Friendly,Bulking,5.5
+Salad Roll,Veg,Dinner,East India,Mild,670.3,47.7,54.3,0.6,3.4,16.0,826.4,205.3,11.0,41.7,43.6,167.2,Balanced,Muscle Gain,10.0
+Chole Sandwich,Dessert,Dinner,South India,Spicy,642.8,14.8,83.1,15.5,5.7,9.4,255.7,408.8,6.1,19.6,187.6,212.2,Keto Friendly,Maintece,8.3
+Paneer Combo,Dessert,Lunch,North India,Mild,877.6,31.8,112.6,25.7,4.4,20.7,640.4,303.3,13.4,35.2,362.0,362.7,High Protein,Fat Loss,6.5
+Smoothie Sandwich,Dessert,Breakfast,East India,Medium,590.5,24.1,127.9,30.2,1.6,9.8,766.8,53.7,0.7,36.0,143.1,253.4,Keto Friendly,Maintece,8.0
+Paratha Combo,Veg,Dinner,North India,Spicy,720.4,40.2,115.4,24.0,13.2,17.3,911.7,435.2,1.4,4.3,376.0,285.5,High Protein,Cutting,9.0
+Porridge Fry,Non-Veg,Dinner,West India,Very Spicy,443.3,48.9,48.0,12.8,24.9,22.5,791.4,179.2,1.0,2.5,228.4,366.7,Balanced,Fat Loss,10.0
+Soup Thali,Non-Veg,Dinner,East India,Very Spicy,775.8,4.3,50.8,11.0,11.5,2.2,1147.3,123.8,13.9,34.1,394.4,293.9,Low Carb,Bulking,6.4
+Bhaji Smoothie,Snack,Dinner,East India,Very Spicy,614.4,64.2,31.1,30.1,2.4,18.1,238.5,339.1,4.7,37.1,245.8,159.9,Low Fat,Bulking,10.0
+Mixed Veg Snack,Veg,Dinner,South India,Medium,356.1,47.0,24.8,31.1,3.6,12.8,334.3,344.3,4.2,70.5,358.4,168.8,Balanced,Bulking,10.0
+Sandwich Sandwich,Non-Veg,Dinner,South India,Very Spicy,840.9,3.7,77.7,24.9,5.9,12.9,800.1,335.4,0.3,74.9,78.3,181.8,Low Fat,Fat Loss,4.1
+Salad Curry,Non-Veg,Snack,South India,Mild,856.4,24.8,75.1,4.7,5.4,12.4,287.1,398.2,2.6,36.5,248.2,342.2,Balanced,Maintece,7.0
+Upma Curry,Beverage,Lunch,Northeast India,Spicy,797.9,40.6,59.9,3.5,11.9,24.6,756.7,379.5,7.6,9.5,20.3,206.1,High Fibre,Muscle Gain,10.0
+Upma Fry,Dessert,Dinner,South India,Medium,154.4,69.5,21.3,35.9,10.2,14.8,1062.7,203.4,8.2,3.9,15.9,185.7,Low Carb,Cutting,10.0
+Egg Thali,Non-Veg,Breakfast,South India,Spicy,642.1,58.5,23.8,2.2,22.0,9.4,198.3,226.8,9.1,2.5,120.8,111.5,Low Carb,Fat Loss,10.0
+Tikka Snack,Dessert,Breakfast,East India,Mild,818.2,68.8,84.6,7.7,22.7,15.5,226.8,417.1,11.4,58.5,288.0,170.1,Low Carb,Muscle Gain,10.0
+Sambar Gravy,Dessert,Dinner,South India,Spicy,333.1,16.2,61.9,40.9,3.1,21.6,840.4,70.2,13.9,45.5,155.0,364.8,High Fibre,Fat Loss,10.0
+Sambar Fry,Non-Veg,Snack,West India,Medium,660.9,4.7,109.9,20.4,16.1,6.6,828.6,354.3,7.3,49.4,190.7,412.9,High Protein,Bulking,6.3
+Idli Roll,Dessert,Snack,South India,Mild,776.6,56.5,56.3,10.7,10.4,24.8,311.8,250.3,12.1,28.3,262.3,186.0,Low Carb,Muscle Gain,10.0
+Porridge Snack,Veg,Breakfast,North India,Very Spicy,739.6,8.7,38.9,38.6,9.0,29.2,1176.7,142.7,0.9,56.4,188.6,135.3,Keto Friendly,Cutting,7.7
+Smoothie Combo,Veg,Snack,Northeast India,Very Spicy,144.3,61.2,22.3,6.2,4.8,28.8,847.1,366.6,6.1,26.9,105.3,268.2,Balanced,Bulking,10.0
+Curry Snack,Dessert,Snack,East India,Medium,861.5,51.6,11.5,39.8,21.6,13.3,723.7,440.0,8.1,72.4,47.0,166.9,High Protein,Bulking,10.0
+Roll Roll,Veg,Breakfast,West India,Medium,576.1,57.5,128.5,17.8,1.7,24.0,745.0,113.4,7.6,59.4,311.6,274.9,Keto Friendly,Maintece,10.0
+Pulao Thali,Vegan,Dinner,West India,Medium,120.2,10.6,121.7,39.1,6.2,23.4,749.9,437.8,5.8,54.5,39.5,238.7,High Fibre,Fat Loss,10.0
+Khichdi Gravy,Veg,Lunch,Northeast India,Very Spicy,413.5,26.7,11.5,31.0,11.2,5.8,988.4,367.1,7.4,23.9,260.7,200.9,Vegan Clean,Maintece,10.0
+Chutney Snack,Beverage,Breakfast,South India,Very Spicy,689.8,4.7,16.8,0.8,4.2,2.1,1195.2,151.3,2.5,19.3,375.4,282.1,Keto Friendly,Bulking,8.0
+Dal Tadka,Snack,Snack,North India,Mild,801.2,28.9,46.9,9.7,9.8,9.5,828.9,151.6,8.8,5.3,88.6,242.6,Balanced,Cutting,10.0
+Lassi Soup,Non-Veg,Breakfast,Northeast India,Medium,529.6,15.8,61.5,36.0,15.0,2.9,680.2,325.2,12.0,50.3,73.8,348.6,Low Fat,Cutting,10.0
+Dal Combo,Vegan,Dinner,East India,Spicy,597.0,49.3,47.8,5.3,2.2,17.7,648.8,341.7,7.8,33.8,168.3,109.3,Low Carb,Fat Loss,10.0
+Idli Smoothie,Snack,Breakfast,East India,Medium,881.3,61.4,46.2,26.7,21.3,13.2,70.7,61.3,7.8,77.6,281.9,124.8,High Fibre,Fat Loss,10.0
+Mutton Combo,Veg,Dinner,East India,Mild,721.6,59.2,82.2,29.2,1.2,24.9,956.5,138.8,10.7,17.2,30.5,170.4,Vegan Clean,Fat Loss,10.0
+Poha Rice,Snack,Snack,Northeast India,Mild,222.1,49.3,30.8,20.1,2.1,24.8,194.8,409.3,13.0,37.2,301.6,316.8,High Fibre,Bulking,10.0
+Lassi Combo,Veg,Dinner,South India,Spicy,752.7,4.2,63.5,29.3,20.8,1.5,1030.3,260.3,3.2,25.4,123.5,285.8,High Protein,Muscle Gain,4.7
+Roll Wrap,Non-Veg,Lunch,West India,Medium,429.6,52.6,77.6,17.8,4.7,6.8,711.8,207.8,7.9,13.7,270.2,398.4,Low Carb,Cutting,10.0
+Egg Sabzi,Vegan,Dinner,West India,Spicy,884.9,25.8,61.5,6.4,1.7,23.3,706.3,349.5,2.5,45.7,112.7,179.8,High Fibre,Cutting,6.8
+Sabzi Wrap,Snack,Lunch,Northeast India,Medium,221.7,23.0,19.6,44.4,8.1,3.9,278.9,276.8,1.2,69.0,385.2,186.4,High Protein,Fat Loss,10.0
+Pulao Sabzi,Dessert,Breakfast,Northeast India,Spicy,137.3,45.6,56.7,12.5,5.6,19.6,528.6,105.5,10.4,45.2,345.6,141.1,High Fibre,Cutting,10.0
+Paratha Meal,Beverage,Snack,East India,Mild,645.3,9.8,91.9,20.1,23.7,4.2,789.3,190.4,14.4,26.4,385.4,415.5,High Protein,Cutting,6.6
+Kofta Shake,Non-Veg,Snack,East India,Spicy,261.4,57.1,21.9,21.4,23.5,5.6,1174.7,447.6,8.5,13.6,136.7,248.6,Vegan Clean,Muscle Gain,10.0
+Rice Smoothie,Non-Veg,Lunch,Northeast India,Medium,338.9,68.1,24.2,33.1,0.5,17.9,1103.3,150.9,3.0,52.1,289.4,340.8,Vegan Clean,Bulking,10.0
+Rice Platter,Dessert,Snack,West India,Medium,316.7,67.0,120.4,20.9,21.2,13.6,538.0,95.8,6.6,43.0,23.7,255.4,Low Carb,Cutting,10.0
+Halwa Rice,Snack,Dinner,East India,Mild,645.9,56.7,87.4,18.2,13.1,24.1,479.7,193.0,1.7,73.2,50.0,326.9,High Fibre,Bulking,10.0
+Salad Snack,Non-Veg,Lunch,East India,Spicy,330.6,54.3,115.6,10.4,11.9,14.1,1054.6,350.4,7.8,53.7,341.2,103.3,Balanced,Fat Loss,10.0
+Kofta Smoothie,Veg,Snack,Northeast India,Spicy,827.6,52.3,72.9,24.1,9.0,15.6,803.7,205.7,10.8,68.9,74.6,258.0,High Fibre,Cutting,10.0
+Upma Rice,Vegan,Dinner,East India,Very Spicy,245.7,69.7,27.5,22.9,21.3,0.6,745.2,146.4,13.0,22.7,279.4,336.0,Balanced,Muscle Gain,10.0
+Sandwich Thali,Dessert,Snack,West India,Medium,147.1,29.8,41.1,36.5,20.1,13.7,747.5,283.8,12.5,34.0,121.0,192.8,Low Carb,Bulking,10.0
+Lassi Fry,Veg,Dinner,Northeast India,Medium,226.0,35.8,31.8,3.2,8.5,4.3,866.4,254.2,2.4,0.7,326.1,161.7,High Protein,Muscle Gain,10.0
+Aloo Masala,Veg,Dinner,East India,Very Spicy,579.8,34.0,76.7,41.8,20.8,9.7,322.8,140.3,7.7,59.5,208.7,123.7,High Fibre,Fat Loss,10.0
+Paneer Masala,Dessert,Lunch,East India,Spicy,198.8,43.5,29.6,11.7,4.8,28.7,1032.8,126.8,5.1,16.8,204.4,106.9,High Fibre,Fat Loss,10.0
+Smoothie Platter,Veg,Dinner,South India,Very Spicy,218.6,68.2,33.8,34.9,8.8,4.3,1036.6,159.7,10.0,45.3,196.6,273.5,Low Fat,Muscle Gain,10.0
+Tikka Platter,Non-Veg,Snack,West India,Medium,188.5,47.4,117.0,3.1,3.9,21.5,552.9,199.5,2.3,40.5,63.7,266.8,Balanced,Bulking,10.0
+Pulao Platter,Dessert,Dinner,East India,Spicy,321.4,34.7,129.0,31.1,21.1,12.4,933.0,47.0,2.1,16.2,169.8,396.0,High Fibre,Cutting,10.0
+Rice Snack,Snack,Lunch,East India,Mild,376.6,28.6,37.8,15.8,10.6,21.6,638.3,426.3,0.9,40.2,239.9,422.1,Low Carb,Bulking,10.0
+Halwa Masala,Non-Veg,Breakfast,East India,Spicy,567.3,60.0,35.2,39.5,1.0,22.0,1123.1,306.0,6.8,3.6,369.2,264.6,Low Carb,Muscle Gain,10.0
+Paneer Platter,Veg,Lunch,North India,Very Spicy,658.1,34.8,20.5,10.0,2.1,17.2,765.3,242.4,12.3,68.9,252.0,104.5,Low Carb,Maintece,10.0
+Biryani Soup,Snack,Dinner,West India,Mild,446.0,40.5,86.1,16.1,23.0,4.0,822.2,31.8,13.9,9.0,51.5,216.6,Balanced,Bulking,10.0
+Rajma Curry,Vegan,Snack,North India,Very Spicy,287.2,41.8,60.4,2.0,8.3,24.3,843.2,334.4,10.6,24.9,53.4,195.4,Low Carb,Cutting,10.0
+Roti Sandwich,Veg,Breakfast,South India,Very Spicy,884.8,35.6,6.2,6.7,8.4,17.4,136.4,426.2,5.7,73.0,315.5,364.4,Vegan Clean,Muscle Gain,10.0
+Soup Rice,Non-Veg,Breakfast,Northeast India,Mild,466.2,40.8,70.9,2.2,15.6,24.8,231.1,279.6,9.0,13.1,62.5,443.0,Balanced,Muscle Gain,10.0
+Kheer Masala,Non-Veg,Dinner,Northeast India,Mild,356.7,60.7,102.7,41.9,6.5,17.3,365.7,376.1,0.4,45.2,145.6,212.9,High Fibre,Cutting,10.0
+Paneer Curry,Dessert,Snack,Northeast India,Medium,784.2,43.4,111.6,12.3,13.2,13.5,63.4,263.9,10.0,47.4,298.5,300.0,Balanced,Bulking,7.6
+Chicken Snack,Vegan,Lunch,East India,Mild,785.1,54.7,54.1,22.9,11.9,7.6,630.8,42.8,2.2,70.9,304.4,248.0,Keto Friendly,Fat Loss,10.0
+Cutlet Bowl,Dessert,Snack,Northeast India,Medium,408.6,52.4,103.0,34.5,18.2,6.1,438.7,227.3,5.2,60.4,141.8,148.4,Low Fat,Maintece,10.0
+Kheer Shake,Beverage,Dinner,North India,Mild,884.3,17.4,81.5,19.8,2.2,14.6,857.5,245.6,13.1,23.1,48.2,427.8,Low Fat,Bulking,5.5
+Egg Tadka,Non-Veg,Breakfast,South India,Mild,569.6,55.9,45.5,32.4,3.8,8.7,216.4,370.7,3.6,57.4,378.2,284.7,High Fibre,Cutting,10.0
+Lassi Meal,Veg,Lunch,Northeast India,Very Spicy,760.0,60.1,26.5,12.6,7.5,8.1,1033.7,43.4,1.4,21.9,92.0,181.2,Low Carb,Cutting,10.0
+Khichdi Sandwich,Veg,Breakfast,East India,Mild,669.1,35.5,119.4,22.3,11.5,6.0,403.8,47.8,9.6,19.9,132.1,369.8,Low Fat,Cutting,8.4
+Chutney Roll,Dessert,Lunch,North India,Mild,345.6,23.1,70.2,30.0,9.8,21.6,436.6,151.9,8.3,1.9,45.7,246.3,High Fibre,Maintece,10.0
+Rajma Tadka,Vegan,Dinner,Northeast India,Medium,682.8,8.0,110.8,33.1,15.5,24.6,514.7,123.0,7.8,43.9,222.3,297.8,Low Carb,Maintece,7.3
+Soup Fry,Dessert,Snack,Northeast India,Medium,823.8,61.5,105.2,42.5,2.9,8.0,619.3,385.5,7.7,59.8,68.5,188.3,Keto Friendly,Bulking,10.0
+Kheer Sabzi,Non-Veg,Snack,Northeast India,Mild,248.5,25.9,38.1,16.1,17.9,11.0,688.6,72.0,12.1,29.6,264.7,353.9,Low Fat,Maintece,10.0
+Biryani Meal,Non-Veg,Breakfast,West India,Mild,421.5,16.4,84.1,43.9,8.1,13.8,825.1,257.4,12.7,60.9,37.4,449.4,Balanced,Fat Loss,10.0
+Tikka Smoothie,Dessert,Breakfast,South India,Very Spicy,525.7,58.5,57.4,9.1,7.5,15.2,661.0,368.3,11.9,46.5,315.6,167.1,Balanced,Muscle Gain,10.0
+Idli Sabzi,Snack,Lunch,Northeast India,Medium,137.6,48.7,41.8,25.4,7.9,5.0,518.2,127.6,8.2,15.9,210.7,155.1,Low Carb,Bulking,10.0
+Salad Bowl,Vegan,Dinner,Northeast India,Mild,726.2,21.4,110.5,19.7,20.8,24.7,267.2,324.5,4.6,23.8,129.1,353.9,Vegan Clean,Maintece,6.6
+Aloo Salad,Dessert,Snack,Northeast India,Medium,120.7,50.6,26.4,5.1,6.3,11.4,597.3,48.7,14.6,57.3,139.4,211.5,High Fibre,Bulking,10.0
+Poha Snack,Non-Veg,Dinner,North India,Spicy,754.3,66.9,120.7,41.0,13.0,10.8,584.8,319.8,13.3,16.6,368.5,385.3,Keto Friendly,Bulking,10.0
+Soup Smoothie,Snack,Breakfast,East India,Medium,806.6,21.0,18.2,5.5,7.6,18.4,975.0,407.7,9.5,0.5,86.7,134.9,Keto Friendly,Fat Loss,10.0
+Sabzi Meal,Vegan,Snack,Northeast India,Mild,391.4,33.9,46.8,5.3,4.1,1.0,590.8,430.9,2.0,75.7,297.3,323.1,Low Carb,Cutting,10.0
+Chole Shake,Non-Veg,Lunch,East India,Mild,730.3,38.1,78.7,9.4,7.5,4.9,336.7,124.5,7.9,45.0,378.8,168.4,Low Fat,Fat Loss,10.0
+Tofu Gravy,Vegan,Lunch,North India,Spicy,757.5,40.1,36.9,12.2,1.5,9.2,906.3,50.0,3.5,56.5,316.3,259.4,High Fibre,Muscle Gain,10.0
+Mixed Veg Masala,Dessert,Dinner,Northeast India,Medium,471.5,21.4,42.3,17.5,21.0,29.0,554.5,195.2,12.7,34.2,227.5,180.8,Low Fat,Cutting,10.0
+Idli Platter,Veg,Snack,North India,Spicy,227.9,67.7,107.6,9.6,5.1,3.8,209.1,344.2,7.2,62.6,302.3,311.6,High Fibre,Cutting,10.0
+Paratha Platter,Snack,Snack,North India,Very Spicy,389.2,9.2,66.5,34.7,5.9,8.1,329.1,446.5,3.2,46.0,371.2,151.4,Keto Friendly,Maintece,10.0
+Kheer Smoothie,Veg,Lunch,West India,Medium,721.5,47.0,56.2,40.3,4.5,29.9,186.7,36.3,13.4,19.6,295.9,383.9,High Fibre,Bulking,10.0
+Cutlet Curry,Non-Veg,Dinner,Northeast India,Medium,274.0,63.9,26.8,13.2,13.2,7.9,291.3,281.6,1.6,4.7,158.3,352.2,Low Carb,Cutting,10.0
+Mixed Veg Curry,Snack,Dinner,East India,Very Spicy,449.8,40.5,50.7,42.2,1.8,20.2,1075.0,367.6,3.0,23.7,291.1,129.5,Balanced,Cutting,10.0
+Tofu Tadka,Non-Veg,Breakfast,Northeast India,Spicy,680.7,51.6,17.5,32.4,17.2,24.9,97.8,39.7,5.8,11.9,230.0,421.1,High Protein,Muscle Gain,10.0
+Sandwich Curry,Veg,Dinner,East India,Spicy,798.9,40.0,45.6,13.6,1.3,24.5,567.9,166.6,7.2,65.5,63.0,400.2,High Fibre,Bulking,10.0
+Pulao Combo,Veg,Dinner,West India,Medium,858.4,29.0,32.1,17.1,8.7,5.3,748.4,230.2,13.0,2.6,262.9,367.0,High Protein,Maintece,10.0
+Kofta Gravy,Dessert,Lunch,East India,Medium,888.5,57.1,62.5,40.7,10.5,15.7,598.7,218.0,11.7,42.1,136.9,190.4,High Protein,Bulking,10.0
+Chicken Smoothie,Beverage,Breakfast,South India,Very Spicy,574.9,17.6,23.5,29.6,17.2,22.6,629.1,405.5,14.1,64.6,259.7,206.3,High Fibre,Bulking,10.0
+Tofu Rice,Vegan,Snack,Northeast India,Mild,601.7,68.7,47.2,31.8,6.0,7.8,638.7,164.2,2.8,21.0,28.8,346.5,Vegan Clean,Cutting,10.0
+Fish Roll,Vegan,Dinner,Northeast India,Mild,144.8,33.9,120.6,18.2,15.8,23.4,951.5,248.1,12.9,31.3,357.1,184.1,Low Carb,Fat Loss,10.0
+Idli Fry,Snack,Breakfast,West India,Medium,280.0,55.6,25.9,1.8,15.9,29.3,430.9,79.8,8.7,72.5,316.9,317.9,Low Carb,Maintece,10.0
+Chole Bowl,Beverage,Breakfast,West India,Very Spicy,377.9,60.5,64.2,36.1,14.7,23.2,432.6,379.2,4.3,43.7,97.4,266.4,Keto Friendly,Fat Loss,10.0
+Egg Meal,Dessert,Dinner,North India,Spicy,511.1,61.4,15.5,30.8,17.2,20.1,1133.7,375.7,0.9,37.7,168.2,208.6,Keto Friendly,Cutting,10.0
+Kheer Bowl,Non-Veg,Dinner,East India,Spicy,419.7,31.4,127.4,4.4,23.1,14.4,767.3,378.7,5.6,34.4,172.7,231.2,Vegan Clean,Muscle Gain,10.0
+Rice Tadka,Beverage,Dinner,Northeast India,Medium,361.4,68.4,40.2,42.9,1.8,21.3,661.9,230.7,3.6,56.4,88.5,293.5,Low Carb,Bulking,10.0
+Soup Snack,Vegan,Snack,North India,Medium,865.4,3.9,30.0,11.3,10.6,7.0,615.1,396.4,10.8,46.4,49.3,342.9,High Protein,Muscle Gain,4.4
+Mutton Smoothie,Vegan,Snack,West India,Medium,898.1,35.6,27.3,23.3,20.4,23.3,956.9,327.4,4.0,69.0,359.0,168.0,Low Carb,Cutting,10.0
+Porridge Wrap,Vegan,Snack,South India,Spicy,881.0,61.0,116.7,39.9,13.8,19.4,677.2,51.5,11.3,40.4,264.4,275.9,Vegan Clean,Maintece,8.9
+Paratha Sabzi,Veg,Breakfast,West India,Mild,254.0,21.0,24.9,9.2,24.3,4.6,359.7,278.0,9.3,12.3,320.6,374.8,Balanced,Muscle Gain,10.0
+Paratha Gravy,Vegan,Dinner,Northeast India,Medium,345.2,65.8,108.2,31.6,2.5,12.5,693.2,108.7,6.9,48.1,141.0,373.3,Low Fat,Bulking,10.0
+Tikka Meal,Vegan,Breakfast,East India,Very Spicy,372.4,59.0,17.9,37.8,4.2,2.5,788.0,228.2,13.6,29.1,125.6,275.3,High Fibre,Fat Loss,10.0
+Mixed Veg Fry,Beverage,Snack,North India,Very Spicy,407.7,30.8,50.1,36.0,13.3,17.2,1031.0,368.5,2.2,57.1,182.6,203.1,Balanced,Fat Loss,10.0
+Roll Smoothie,Non-Veg,Lunch,East India,Spicy,544.5,52.3,93.2,24.3,17.1,26.2,547.1,203.4,11.5,46.6,42.3,412.2,Low Fat,Maintece,10.0
+Pulao Salad,Veg,Breakfast,Northeast India,Very Spicy,703.7,53.6,124.1,2.9,15.1,12.8,430.2,67.9,8.6,38.3,55.3,314.4,Vegan Clean,Cutting,10.0
+Chicken Platter,Snack,Snack,East India,Very Spicy,201.8,60.4,43.7,43.7,3.4,28.7,154.7,127.0,1.0,56.4,342.4,251.9,High Fibre,Muscle Gain,10.0
+Curry Gravy,Veg,Dinner,Northeast India,Spicy,853.3,53.8,126.6,2.2,7.5,5.9,62.8,131.8,10.3,18.5,211.0,410.7,High Protein,Muscle Gain,8.6
+Rice Wrap,Vegan,Breakfast,North India,Medium,592.8,39.9,86.4,7.4,16.3,5.5,913.1,172.4,10.7,3.8,172.0,346.8,Low Fat,Cutting,10.0
+Khichdi Salad,Non-Veg,Dinner,South India,Very Spicy,740.3,44.9,78.4,16.2,12.3,17.9,593.3,323.3,6.7,16.2,97.4,102.0,Low Carb,Fat Loss,10.0
+Biryani Sandwich,Non-Veg,Snack,South India,Medium,733.6,25.0,107.4,6.3,4.7,10.2,519.8,176.5,11.5,7.8,150.2,393.0,Low Fat,Maintece,6.6
+Fish Wrap,Veg,Breakfast,South India,Very Spicy,855.0,69.1,16.1,13.5,9.6,23.3,735.3,300.6,11.4,9.4,335.8,347.0,High Fibre,Muscle Gain,10.0
+Rajma Roll,Snack,Breakfast,East India,Very Spicy,528.9,17.6,20.2,16.7,6.8,15.2,1161.4,271.5,13.4,52.1,198.0,399.1,High Fibre,Maintece,10.0
+Rice Meal,Vegan,Snack,West India,Medium,554.3,50.2,21.8,36.7,15.3,28.5,440.5,75.4,7.7,6.9,388.3,113.5,Keto Friendly,Fat Loss,10.0
+Salad Platter,Beverage,Dinner,East India,Medium,597.5,12.4,13.3,10.1,3.6,9.4,641.5,277.3,11.9,52.5,249.4,244.1,High Protein,Bulking,10.0
+Roti Soup,Snack,Breakfast,West India,Spicy,724.6,31.4,29.0,40.7,5.4,0.8,73.3,291.4,10.0,24.9,138.2,218.8,Vegan Clean,Muscle Gain,10.0
+Shake Curry,Vegan,Dinner,South India,Very Spicy,785.3,23.4,70.5,22.1,9.2,26.7,240.8,92.8,8.8,52.6,89.9,236.8,High Protein,Muscle Gain,8.8
+Veg Fry,Dessert,Dinner,West India,Mild,320.6,40.4,71.6,6.6,15.0,9.4,110.2,428.4,9.7,70.2,275.3,224.9,High Fibre,Cutting,10.0
+Halwa Platter,Veg,Snack,West India,Mild,318.6,64.8,101.9,26.1,17.5,27.7,869.3,184.7,10.8,3.2,163.8,242.2,Low Fat,Fat Loss,10.0
+Salad Rice,Beverage,Dinner,West India,Mild,138.0,11.1,86.8,36.2,24.7,10.4,739.3,423.6,2.8,57.4,305.7,131.1,Keto Friendly,Bulking,10.0
+Bhaji Snack,Veg,Lunch,South India,Mild,769.0,23.1,122.9,8.5,16.7,20.2,340.0,166.4,12.6,60.9,141.7,286.9,Low Carb,Bulking,5.8
+Tikka Rice,Veg,Lunch,East India,Medium,604.9,10.7,38.1,37.7,8.5,14.6,1132.3,125.4,6.0,48.5,305.8,415.6,Vegan Clean,Bulking,10.0
+Chole Meal,Beverage,Snack,South India,Mild,206.3,44.7,28.3,23.2,13.5,26.3,581.9,147.4,3.7,69.9,80.8,249.1,High Fibre,Bulking,10.0
+Sabzi Platter,Snack,Lunch,East India,Mild,204.4,36.6,63.1,42.8,23.6,23.4,742.4,221.1,5.5,75.8,247.1,302.7,Low Carb,Bulking,10.0
+Rajma Sabzi,Snack,Lunch,South India,Mild,156.4,66.3,44.2,20.2,3.3,25.1,81.8,380.3,2.4,70.9,296.0,157.6,High Protein,Maintece,10.0
+Fish Combo,Non-Veg,Lunch,North India,Very Spicy,792.9,28.7,5.5,12.7,15.1,24.0,203.4,76.4,13.9,60.1,242.1,369.2,Low Fat,Bulking,10.0
+Veg Platter,Beverage,Snack,Northeast India,Spicy,711.6,27.3,35.5,32.9,10.8,29.4,451.9,417.1,14.0,19.3,322.3,251.6,High Fibre,Cutting,10.0
+Rajma Bowl,Dessert,Snack,South India,Very Spicy,473.0,61.9,57.6,37.9,15.0,5.8,718.3,242.5,6.2,9.6,175.4,125.5,Balanced,Cutting,10.0
+Paratha Bowl,Beverage,Dinner,East India,Medium,444.4,22.8,120.7,17.2,19.1,15.9,859.7,139.2,14.1,42.4,335.1,227.8,Balanced,Cutting,9.1
+Paratha Shake,Non-Veg,Dinner,South India,Spicy,351.1,39.1,33.0,20.3,12.4,24.9,1080.4,204.1,0.6,68.9,82.1,317.7,Low Fat,Cutting,10.0
+Roll Masala,Snack,Breakfast,North India,Very Spicy,444.2,55.5,73.3,24.8,1.8,12.0,361.3,449.7,4.8,70.8,275.3,219.3,Keto Friendly,Fat Loss,10.0
+Tikka Gravy,Vegan,Snack,North India,Mild,760.9,10.3,111.1,18.9,6.7,26.1,546.8,369.5,4.2,0.3,205.8,135.1,High Fibre,Maintece,6.3
+Porridge Rice,Beverage,Breakfast,Northeast India,Spicy,677.8,45.5,88.0,18.9,1.6,23.5,830.5,228.6,13.5,26.9,128.3,405.5,High Protein,Bulking,10.0
+Sabzi Shake,Vegan,Breakfast,North India,Spicy,417.3,43.7,83.0,21.9,10.3,29.6,994.3,212.7,11.0,21.6,53.6,223.4,Balanced,Muscle Gain,10.0
+Kofta Thali,Beverage,Snack,West India,Spicy,270.2,52.7,20.9,5.1,17.9,6.3,402.8,229.6,6.9,56.7,255.0,325.5,Low Fat,Cutting,10.0
+Soup Gravy,Vegan,Lunch,West India,Spicy,348.2,23.9,59.7,14.2,24.6,24.4,239.4,32.3,0.9,19.5,59.0,286.7,Balanced,Bulking,10.0
+Rajma Salad,Vegan,Snack,South India,Medium,694.7,16.7,54.9,23.1,20.4,25.2,1096.2,243.9,10.5,8.9,232.6,187.0,Keto Friendly,Fat Loss,8.4
+Kheer Thali,Non-Veg,Snack,East India,Spicy,789.2,48.1,42.0,25.5,18.0,21.8,816.5,395.7,13.1,46.3,180.5,324.5,Low Carb,Cutting,10.0
+Bhaji Soup,Dessert,Lunch,Northeast India,Very Spicy,474.2,56.5,101.5,41.4,13.6,3.0,727.0,356.9,1.7,13.8,19.7,307.8,Balanced,Bulking,10.0
+Upma Smoothie,Vegan,Breakfast,East India,Mild,534.9,26.3,104.0,34.2,22.8,0.4,980.5,424.2,11.9,10.4,46.3,107.3,Low Fat,Cutting,9.9
+Khichdi Fry,Dessert,Snack,South India,Very Spicy,252.4,2.0,94.8,5.4,6.5,8.9,694.4,197.1,10.2,4.5,62.7,274.7,Balanced,Fat Loss,9.9
+Khichdi Combo,Veg,Lunch,West India,Very Spicy,300.1,8.7,127.4,13.7,21.8,0.1,74.2,225.7,3.8,55.2,232.7,127.1,Vegan Clean,Muscle Gain,9.5
+Cutlet Soup,Dessert,Snack,North India,Spicy,335.0,13.9,101.8,42.6,3.0,4.7,1154.0,45.9,14.7,0.4,351.4,207.6,Vegan Clean,Fat Loss,10.0
+Kofta Platter,Veg,Breakfast,East India,Very Spicy,167.1,52.9,75.6,20.4,8.1,15.1,439.5,347.9,8.3,70.1,224.3,183.4,High Protein,Fat Loss,10.0
+Rajma Rice,Snack,Lunch,East India,Medium,845.8,31.1,46.4,44.0,21.7,9.7,583.3,204.3,2.5,76.6,170.7,406.4,High Protein,Maintece,10.0
+Sandwich Shake,Beverage,Dinner,North India,Spicy,547.3,3.6,100.5,26.4,15.8,1.6,292.7,61.2,4.5,50.2,233.0,314.3,Balanced,Fat Loss,7.5
+Kheer Soup,Vegan,Dinner,North India,Spicy,741.8,22.5,110.9,34.3,7.8,12.8,263.8,76.6,10.9,21.4,330.7,448.5,Vegan Clean,Cutting,6.2
+Paneer Tadka,Dessert,Dinner,East India,Very Spicy,489.0,56.5,103.6,34.3,9.1,13.6,734.2,439.1,5.1,73.9,118.7,446.2,High Fibre,Maintece,10.0
+Chole Masala,Snack,Dinner,East India,Spicy,349.7,2.9,14.7,17.9,4.3,11.3,772.4,259.8,3.7,27.5,251.4,401.3,Low Carb,Muscle Gain,10.0
+Chole Fry,Snack,Breakfast,North India,Mild,362.7,32.6,105.7,7.7,7.7,20.4,412.8,362.9,2.2,61.0,41.3,104.4,Vegan Clean,Muscle Gain,10.0
+Pulao Curry,Non-Veg,Breakfast,North India,Mild,573.4,25.9,34.1,28.0,13.0,29.7,1180.7,296.7,6.8,39.3,277.8,135.6,High Fibre,Bulking,10.0
+Cutlet Shake,Non-Veg,Lunch,West India,Mild,194.6,28.0,123.0,26.7,8.9,18.8,1097.0,145.1,7.7,76.7,81.4,351.9,Vegan Clean,Maintece,10.0
+Paratha Snack,Beverage,Dinner,West India,Medium,510.4,55.9,23.8,29.9,8.4,10.2,811.2,226.1,12.2,12.5,319.1,122.5,Low Fat,Muscle Gain,10.0
+Kofta Meal,Snack,Snack,Northeast India,Mild,159.2,43.4,24.1,37.5,9.2,8.4,1017.0,51.1,6.1,29.6,124.6,419.1,High Protein,Cutting,10.0
+Tikka Sandwich,Beverage,Breakfast,South India,Mild,169.9,50.6,70.9,40.6,8.2,17.2,625.9,235.6,7.0,16.5,305.9,258.0,Balanced,Cutting,10.0
+Shake Bowl,Dessert,Snack,North India,Medium,323.4,48.4,122.6,30.0,21.8,24.8,464.1,282.1,2.6,42.8,103.7,360.3,Vegan Clean,Muscle Gain,10.0
+Kofta Wrap,Beverage,Dinner,West India,Spicy,440.8,20.3,129.8,3.7,1.6,6.5,1166.7,441.3,9.9,70.4,97.4,440.2,High Fibre,Fat Loss,8.9
+Tikka Sabzi,Dessert,Dinner,South India,Very Spicy,198.9,9.6,76.6,35.3,9.5,29.3,549.6,93.2,7.1,54.3,335.4,260.6,High Protein,Bulking,10.0
+Roti Sabzi,Snack,Lunch,South India,Mild,328.5,45.9,128.2,2.7,22.2,16.9,339.9,431.1,7.4,26.5,84.9,185.6,High Protein,Bulking,10.0
+Rajma Soup,Dessert,Breakfast,North India,Very Spicy,354.4,12.2,33.3,21.4,10.9,8.7,248.1,350.1,14.9,62.2,128.9,185.7,Vegan Clean,Muscle Gain,10.0
+Halwa Combo,Veg,Breakfast,West India,Mild,767.5,60.0,32.5,3.4,18.6,6.3,502.5,56.9,3.6,63.4,324.7,172.5,High Fibre,Muscle Gain,10.0
+Kheer Sandwich,Snack,Snack,North India,Mild,224.7,7.0,129.0,29.7,13.8,23.0,1016.1,368.8,0.5,14.9,267.1,231.5,Low Carb,Fat Loss,10.0
+Aloo Roll,Veg,Snack,East India,Very Spicy,161.9,23.3,23.7,26.3,16.7,21.6,343.5,67.5,1.5,34.1,379.2,176.2,Low Fat,Muscle Gain,10.0
+Salad Salad,Snack,Dinner,North India,Medium,752.9,9.5,20.2,27.0,8.9,1.0,672.9,192.9,1.8,64.2,367.3,364.8,Low Carb,Cutting,10.0
+Chicken Combo,Vegan,Breakfast,West India,Very Spicy,462.0,39.6,74.7,12.8,12.2,14.1,496.7,374.7,6.9,48.3,359.8,403.2,Low Fat,Fat Loss,10.0
+Biryani Wrap,Veg,Snack,Northeast India,Mild,330.6,4.4,37.6,12.9,22.8,19.5,144.0,86.9,2.6,50.4,298.1,400.9,Balanced,Muscle Gain,10.0
+Sandwich Smoothie,Non-Veg,Lunch,South India,Spicy,639.8,41.6,66.0,8.8,22.4,7.5,155.0,345.0,2.9,29.8,25.9,148.0,Vegan Clean,Muscle Gain,10.0
+Shake Thali,Beverage,Snack,South India,Very Spicy,607.1,33.8,32.2,15.4,24.0,15.6,510.8,249.0,11.8,27.2,83.8,304.7,Low Carb,Cutting,10.0
+Fish Sabzi,Dessert,Dinner,North India,Spicy,501.1,9.7,15.5,15.6,8.1,28.6,951.2,307.2,7.9,13.4,391.7,231.3,Low Fat,Muscle Gain,10.0
+Bhaji Platter,Vegan,Lunch,East India,Very Spicy,505.2,61.4,115.9,1.0,22.2,8.1,94.8,386.1,13.0,47.7,236.2,384.6,Keto Friendly,Maintece,10.0
+Cutlet Masala,Snack,Dinner,East India,Mild,679.8,39.9,12.1,8.1,7.5,8.5,824.4,37.7,11.4,21.2,134.4,284.8,Vegan Clean,Cutting,10.0
+Mixed Veg Smoothie,Beverage,Lunch,North India,Very Spicy,880.0,3.2,123.5,16.9,0.7,20.7,1177.6,435.6,2.7,14.5,232.7,323.1,Low Carb,Maintece,4.4
+Porridge Shake,Dessert,Dinner,South India,Mild,774.7,66.2,39.1,8.0,12.4,21.1,311.3,31.7,5.3,77.5,282.6,240.5,Balanced,Cutting,10.0
+Dosa Snack,Non-Veg,Dinner,South India,Very Spicy,543.1,67.2,30.8,29.6,1.6,2.0,684.6,74.1,0.6,13.7,232.5,346.2,Low Carb,Muscle Gain,10.0
+Rajma Masala,Vegan,Dinner,South India,Very Spicy,641.2,14.4,81.7,18.8,16.5,29.9,1128.5,31.8,13.3,5.3,381.9,198.6,Low Carb,Maintece,7.6
+Sambar Smoothie,Veg,Breakfast,West India,Medium,191.5,9.6,95.8,42.5,15.5,21.5,926.3,140.4,1.0,0.1,150.0,184.5,Vegan Clean,Maintece,10.0
+Tikka Bowl,Beverage,Snack,West India,Spicy,260.0,10.5,119.4,6.7,13.7,17.8,675.0,71.6,5.0,4.1,167.3,166.0,High Protein,Bulking,10.0
+Dosa Soup,Non-Veg,Lunch,Northeast India,Spicy,192.4,37.1,31.7,24.4,21.0,18.5,778.9,257.2,13.9,74.6,212.4,207.0,Low Fat,Fat Loss,10.0
+Paratha Wrap,Dessert,Breakfast,East India,Mild,323.5,61.0,85.5,1.4,18.3,1.1,1197.0,396.5,4.7,20.6,161.9,224.7,Keto Friendly,Fat Loss,10.0
+Roti Gravy,Non-Veg,Snack,North India,Mild,169.8,24.5,33.9,40.1,1.8,5.3,681.0,232.0,1.0,0.6,395.4,330.6,Vegan Clean,Cutting,10.0
+Sabzi Bowl,Snack,Snack,West India,Very Spicy,376.3,9.3,121.9,13.4,13.3,11.7,1153.9,170.7,11.7,68.4,182.7,232.4,Balanced,Fat Loss,10.0
+Dal Curry,Dessert,Dinner,West India,Medium,769.6,3.3,19.0,44.6,7.4,29.3,259.9,181.7,11.4,52.6,238.7,285.5,Keto Friendly,Cutting,7.1
+Aloo Sabzi,Snack,Snack,Northeast India,Very Spicy,848.1,37.8,72.2,35.2,8.2,14.5,1164.0,312.3,2.6,10.7,93.6,368.3,Balanced,Fat Loss,8.8
+Sabzi Thali,Beverage,Snack,South India,Mild,411.1,62.4,61.6,14.5,23.6,25.5,1020.2,245.2,11.9,14.3,235.7,444.3,Low Fat,Bulking,10.0
+Kofta Soup,Non-Veg,Lunch,Northeast India,Mild,582.1,53.6,28.8,25.8,20.4,23.0,973.4,399.3,14.1,32.4,234.0,376.7,High Protein,Maintece,10.0
+Egg Roll,Veg,Lunch,North India,Medium,656.3,69.5,54.5,28.3,24.1,24.9,583.1,339.7,2.2,41.0,122.4,156.4,Balanced,Cutting,10.0
+Shake Tadka,Veg,Lunch,West India,Very Spicy,528.9,29.8,43.7,13.7,8.0,26.5,882.4,311.3,12.0,20.6,252.9,261.0,Vegan Clean,Bulking,10.0
+Aloo Shake,Veg,Snack,North India,Medium,231.7,39.9,28.1,2.2,1.4,24.9,730.2,180.4,13.4,5.6,392.4,315.7,Low Fat,Bulking,10.0
+Salad Masala,Vegan,Lunch,West India,Very Spicy,821.0,69.8,99.2,43.7,19.8,28.9,863.4,63.5,6.2,51.7,150.0,195.7,Keto Friendly,Cutting,10.0
+Chicken Masala,Dessert,Dinner,South India,Spicy,189.8,46.3,65.9,35.7,22.9,11.7,735.9,240.3,14.7,66.5,366.0,189.0,Keto Friendly,Muscle Gain,10.0
+Salad Meal,Veg,Breakfast,West India,Spicy,132.2,6.4,17.5,19.1,20.5,26.6,331.5,271.2,11.6,23.1,172.5,283.4,Low Fat,Bulking,10.0
+Dal Fry,Veg,Snack,South India,Very Spicy,559.1,14.7,105.1,43.8,5.8,5.6,573.2,344.1,4.4,1.6,223.4,434.8,Low Carb,Muscle Gain,8.1
+Chutney Salad,Veg,Snack,North India,Mild,518.8,45.3,87.5,13.4,3.9,4.7,785.3,396.6,6.3,13.6,306.3,391.4,Balanced,Fat Loss,10.0
+Soup Soup,Snack,Breakfast,South India,Medium,723.9,4.1,89.1,36.8,23.3,26.3,417.3,276.3,1.4,20.6,51.3,210.3,Vegan Clean,Fat Loss,6.5
+Biryani Curry,Vegan,Dinner,South India,Medium,390.8,40.2,59.2,20.9,24.3,8.9,771.4,206.4,1.2,39.1,328.1,134.6,Vegan Clean,Muscle Gain,10.0
+Paneer Meal,Dessert,Dinner,North India,Mild,239.8,54.0,95.5,25.6,12.0,26.6,931.7,371.0,12.3,51.4,191.3,402.6,High Fibre,Muscle Gain,10.0
+Halwa Curry,Beverage,Snack,East India,Mild,451.8,69.7,17.2,38.6,12.3,24.8,989.7,414.7,4.7,76.0,73.4,128.7,Vegan Clean,Cutting,10.0
+Dal Bowl,Dessert,Breakfast,Northeast India,Medium,270.5,15.9,28.4,22.3,20.0,17.1,1077.2,297.3,10.4,53.4,188.0,341.3,Vegan Clean,Muscle Gain,10.0
+Lassi Rice,Snack,Dinner,North India,Mild,440.5,27.3,42.1,7.3,3.9,4.0,181.2,131.0,4.8,76.9,237.7,445.7,High Protein,Fat Loss,10.0
+Soup Sandwich,Veg,Dinner,South India,Very Spicy,481.0,69.3,101.2,43.3,19.6,26.2,862.5,349.4,8.0,73.9,332.6,395.4,Balanced,Maintece,10.0
+Chutney Thali,Beverage,Breakfast,South India,Medium,604.3,67.9,29.7,42.8,13.7,20.2,164.4,189.8,11.6,56.6,30.5,291.3,Balanced,Fat Loss,10.0
+Poha Combo,Snack,Snack,North India,Mild,768.3,25.7,55.0,40.3,12.7,16.3,1150.0,402.4,2.8,37.9,388.9,230.3,Vegan Clean,Muscle Gain,9.1
+Porridge Soup,Beverage,Lunch,North India,Mild,272.1,9.8,97.5,34.8,24.2,23.2,329.9,46.8,14.8,27.2,135.1,417.1,High Fibre,Maintece,10.0
+Smoothie Wrap,Beverage,Snack,East India,Medium,287.6,62.5,129.2,4.4,21.6,11.7,652.7,414.2,14.6,21.0,96.9,128.2,Low Fat,Fat Loss,10.0
+Chole Combo,Vegan,Snack,South India,Spicy,424.7,54.1,60.7,15.9,11.6,22.5,1087.6,50.9,8.0,2.6,195.3,409.8,Keto Friendly,Maintece,10.0
+Smoothie Salad,Snack,Lunch,North India,Mild,682.8,6.2,63.5,37.3,11.6,4.5,1182.8,403.5,11.6,32.9,85.8,429.5,High Fibre,Maintece,6.7
+Egg Wrap,Snack,Lunch,North India,Medium,892.9,12.6,36.7,4.5,7.2,23.0,1030.9,357.1,9.6,41.1,287.9,236.8,Vegan Clean,Muscle Gain,7.6
+Fish Rice,Dessert,Lunch,North India,Very Spicy,748.6,31.1,19.2,19.8,11.7,16.5,171.4,446.4,3.9,15.9,217.8,288.0,Vegan Clean,Bulking,10.0
+Khichdi Thali,Veg,Breakfast,North India,Mild,722.1,37.1,81.2,32.7,1.1,17.1,1066.8,37.3,6.3,74.1,151.0,260.6,High Fibre,Maintece,10.0
+Sambar Bowl,Dessert,Lunch,Northeast India,Spicy,453.6,49.7,59.3,19.1,19.1,5.2,439.4,124.2,5.6,18.4,238.1,379.4,Balanced,Muscle Gain,10.0
+Fish Tadka,Vegan,Snack,Northeast India,Spicy,777.0,21.4,76.9,6.0,17.4,22.0,99.3,313.8,6.4,9.9,176.7,168.0,Balanced,Fat Loss,7.3
+Halwa Tadka,Non-Veg,Snack,East India,Spicy,419.8,52.2,101.8,27.5,1.1,27.9,839.2,44.4,12.3,16.0,238.0,263.3,Balanced,Maintece,10.0
+Fish Shake,Vegan,Lunch,South India,Medium,126.0,30.8,22.2,7.6,2.4,6.2,872.8,369.7,7.0,40.5,27.6,124.3,Vegan Clean,Bulking,10.0
+Bhaji Wrap,Dessert,Snack,Northeast India,Mild,585.6,40.7,9.5,23.4,15.4,5.7,364.3,298.9,7.2,68.6,146.8,193.3,Low Carb,Cutting,10.0
+Roll Gravy,Vegan,Dinner,Northeast India,Mild,899.6,50.3,100.2,42.3,3.3,21.1,1028.4,430.8,3.4,40.3,277.0,186.6,Low Carb,Bulking,8.7
+Upma Meal,Veg,Breakfast,East India,Mild,828.4,38.4,112.2,3.1,13.4,16.2,1039.8,71.0,3.8,32.5,348.3,428.6,Low Fat,Cutting,8.6
+Upma Platter,Beverage,Lunch,West India,Medium,567.6,33.7,84.6,13.8,5.0,18.5,318.9,63.6,0.3,48.7,154.4,363.3,Low Fat,Fat Loss,10.0
+Chutney Smoothie,Beverage,Snack,East India,Mild,499.1,29.7,86.3,16.3,24.1,28.1,1025.2,416.5,6.9,42.9,300.7,343.7,Balanced,Cutting,10.0
+Roll Tadka,Vegan,Breakfast,West India,Spicy,493.5,17.5,52.7,29.6,2.4,18.1,1120.9,387.2,1.3,79.5,284.0,156.8,Balanced,Cutting,9.8
+Biryani Shake,Beverage,Snack,Northeast India,Spicy,253.6,59.0,7.7,10.9,19.1,17.6,950.1,343.4,1.0,71.4,102.4,293.7,Balanced,Fat Loss,10.0
+Paratha Sandwich,Beverage,Lunch,Northeast India,Mild,437.9,3.8,12.3,38.6,24.0,20.7,469.0,424.2,10.0,67.5,309.9,232.7,High Fibre,Bulking,10.0
+Chutney Meal,Vegan,Breakfast,North India,Spicy,403.9,59.7,71.9,6.3,20.0,21.3,656.6,246.1,1.6,52.5,365.8,132.6,High Fibre,Muscle Gain,10.0
+Cutlet Rice,Beverage,Snack,South India,Very Spicy,137.4,57.0,66.4,14.2,3.0,1.9,451.2,368.0,13.8,71.7,369.2,417.7,High Protein,Bulking,10.0
+Aloo Gravy,Veg,Breakfast,South India,Spicy,429.3,9.6,9.0,29.7,15.5,21.3,809.4,78.0,4.6,10.4,339.5,361.4,High Protein,Fat Loss,10.0
+Mixed Veg Bowl,Beverage,Breakfast,Northeast India,Medium,395.2,61.3,43.6,24.8,17.7,30.0,550.6,209.8,12.7,64.4,296.5,262.1,High Fibre,Bulking,10.0
+Chicken Shake,Veg,Breakfast,East India,Medium,723.9,18.3,96.1,11.7,10.2,29.5,331.5,188.1,4.7,8.8,203.6,232.5,Keto Friendly,Bulking,7.5
+Paneer Sandwich,Beverage,Dinner,North India,Very Spicy,284.6,31.4,57.3,2.5,14.9,16.5,139.8,426.1,1.8,68.4,15.1,408.8,Low Carb,Muscle Gain,10.0
+Bhaji Fry,Vegan,Breakfast,Northeast India,Very Spicy,638.7,20.1,19.6,1.2,3.1,8.8,684.6,56.9,2.3,14.5,258.3,315.5,High Fibre,Fat Loss,10.0
+Sabzi Snack,Beverage,Snack,South India,Very Spicy,805.9,12.5,112.7,15.2,9.5,1.2,425.9,403.1,0.7,32.5,27.1,229.8,High Protein,Muscle Gain,4.9
+Paratha Soup,Snack,Dinner,West India,Very Spicy,210.3,24.8,44.9,7.2,20.4,22.8,607.1,255.9,1.2,44.4,319.7,300.8,High Protein,Maintece,10.0
+Aloo Bowl,Snack,Dinner,East India,Very Spicy,142.8,68.3,32.8,21.5,2.0,15.7,486.9,48.8,5.2,31.3,396.1,172.8,Keto Friendly,Maintece,10.0
+Chicken Tadka,Vegan,Snack,South India,Spicy,803.0,33.3,31.3,39.0,10.7,22.5,680.2,190.4,12.2,46.8,165.4,138.4,Low Carb,Fat Loss,10.0
+Tikka Soup,Veg,Lunch,West India,Mild,806.2,68.6,66.7,17.9,12.1,25.6,792.3,48.8,8.3,1.4,314.7,214.9,High Protein,Bulking,10.0
+Biryani Roll,Snack,Dinner,West India,Medium,743.0,5.2,24.8,18.2,6.1,10.1,1197.9,376.7,13.3,75.0,146.3,204.0,Low Carb,Maintece,6.6
+Dosa Gravy,Non-Veg,Breakfast,South India,Medium,164.4,16.0,64.6,19.7,16.2,28.3,179.3,219.8,3.1,71.5,386.4,267.5,Balanced,Muscle Gain,10.0
+Khichdi Snack,Veg,Lunch,North India,Spicy,732.5,49.4,49.3,40.0,24.4,16.7,700.6,155.0,8.9,35.2,131.3,123.5,High Protein,Muscle Gain,10.0
+Lassi Masala,Snack,Dinner,West India,Very Spicy,653.3,23.2,118.7,30.4,16.3,16.8,102.6,421.4,9.5,79.5,221.9,348.5,Vegan Clean,Maintece,7.0
+Paneer Smoothie,Beverage,Snack,South India,Mild,155.7,66.3,23.0,40.7,2.5,24.7,224.8,46.0,10.9,22.4,290.1,294.3,Low Fat,Bulking,10.0
+Idli Tadka,Dessert,Breakfast,South India,Very Spicy,133.5,23.8,29.5,36.7,21.2,7.8,424.5,129.2,13.7,40.2,267.6,245.4,Vegan Clean,Bulking,10.0
+Sambar Platter,Veg,Snack,North India,Very Spicy,389.1,47.6,37.2,11.4,18.0,15.6,835.8,143.2,9.1,35.5,244.8,201.8,Balanced,Cutting,10.0
+Tikka Fry,Dessert,Dinner,East India,Medium,215.6,22.1,115.8,13.9,18.0,18.4,541.3,130.4,5.7,47.4,150.0,175.2,Keto Friendly,Fat Loss,10.0
+Mutton Tadka,Snack,Snack,South India,Mild,191.3,12.9,52.9,7.4,24.1,28.4,436.5,298.7,8.1,65.2,256.6,100.1,High Protein,Maintece,10.0
+Bhaji Gravy,Veg,Breakfast,Northeast India,Spicy,702.5,36.7,117.9,40.9,13.3,18.2,1196.0,155.5,5.1,14.6,359.9,360.6,Low Fat,Muscle Gain,7.8
+Veg Wrap,Beverage,Lunch,East India,Medium,508.8,35.6,78.6,16.6,15.5,26.3,1148.8,275.1,0.9,77.5,286.8,217.6,High Fibre,Cutting,10.0
+Sandwich Rice,Vegan,Lunch,South India,Spicy,279.1,10.2,68.9,4.0,14.9,0.9,172.7,261.0,9.0,2.3,235.8,393.5,High Protein,Bulking,10.0
+Cutlet Platter,Snack,Breakfast,North India,Medium,222.3,42.3,89.0,2.2,21.5,27.2,1028.0,376.3,11.3,50.7,276.3,382.2,Low Fat,Maintece,10.0
+Smoothie Meal,Veg,Lunch,East India,Very Spicy,363.4,20.3,58.9,17.4,16.0,24.4,391.7,119.8,10.1,53.6,361.9,105.6,Low Carb,Maintece,10.0
+Sabzi Tadka,Beverage,Lunch,South India,Very Spicy,557.0,19.3,33.8,27.7,13.3,0.2,1004.6,325.7,10.0,5.5,154.4,427.4,Low Fat,Maintece,10.0
+Sabzi Curry,Snack,Snack,North India,Spicy,680.6,7.8,76.7,25.9,22.9,15.8,207.6,270.6,1.6,16.3,27.0,279.7,High Protein,Fat Loss,5.9
+Lassi Roll,Non-Veg,Snack,North India,Very Spicy,200.4,63.5,76.1,35.2,20.0,7.7,658.6,433.4,1.6,54.6,385.5,205.2,High Protein,Cutting,10.0
+Salad Shake,Veg,Dinner,South India,Mild,531.4,13.5,105.1,22.1,14.6,4.4,423.3,202.2,12.2,61.6,100.8,315.7,Low Carb,Maintece,7.9
+Pulao Snack,Beverage,Breakfast,West India,Very Spicy,439.2,69.4,5.1,9.3,5.1,21.5,455.4,222.0,2.5,32.4,54.7,286.6,Balanced,Maintece,10.0
+Idli Shake,Dessert,Dinner,Northeast India,Spicy,438.3,68.8,52.4,28.9,4.4,29.4,859.6,346.4,1.3,61.1,313.3,335.1,Balanced,Muscle Gain,10.0
+Cutlet Combo,Snack,Snack,Northeast India,Spicy,228.9,36.9,45.1,19.3,24.6,4.7,671.9,71.5,5.0,42.2,379.5,236.9,Low Carb,Cutting,10.0
+Paratha Roll,Beverage,Dinner,East India,Medium,490.5,28.4,47.8,1.5,9.3,26.7,844.0,91.1,9.0,71.4,284.5,152.0,Balanced,Maintece,10.0
+Halwa Meal,Veg,Dinner,Northeast India,Spicy,432.6,7.1,73.2,30.3,23.6,22.2,672.3,421.7,7.3,44.9,244.5,243.5,Balanced,Bulking,9.8
+Paneer Salad,Non-Veg,Dinner,South India,Spicy,783.1,66.5,50.2,23.6,19.6,16.9,1192.5,221.4,10.8,63.4,205.2,399.9,High Protein,Fat Loss,10.0
+Sambar Meal,Beverage,Snack,East India,Medium,441.1,9.3,54.2,33.2,23.1,7.6,458.5,94.7,10.5,76.8,261.8,316.0,Vegan Clean,Muscle Gain,9.9
+Upma Shake,Vegan,Lunch,West India,Mild,141.6,5.9,13.4,33.0,12.8,11.1,171.5,337.5,5.0,21.2,266.1,295.7,High Fibre,Cutting,10.0
+Chicken Meal,Veg,Breakfast,South India,Medium,527.7,25.5,18.1,43.1,21.4,2.4,877.8,176.0,14.9,24.2,106.9,298.8,Vegan Clean,Bulking,10.0
+Pulao Wrap,Non-Veg,Breakfast,East India,Medium,805.8,13.0,13.0,12.5,15.4,3.7,592.3,293.5,12.8,18.4,329.7,182.2,Low Carb,Muscle Gain,10.0
+Lassi Thali,Beverage,Lunch,North India,Medium,348.1,12.3,104.0,3.3,2.5,9.0,641.3,200.6,1.0,76.6,381.9,197.8,Balanced,Bulking,10.0
+Dosa Masala,Vegan,Snack,South India,Mild,571.3,18.1,37.8,22.4,10.8,8.7,978.6,232.2,9.9,15.1,220.4,211.3,High Protein,Maintece,10.0
+Paneer Thali,Snack,Lunch,South India,Very Spicy,622.7,27.3,82.3,26.1,10.2,9.2,518.1,271.0,6.6,21.1,308.0,286.0,Keto Friendly,Cutting,8.7
+Curry Meal,Non-Veg,Breakfast,North India,Medium,777.1,29.3,58.7,7.1,1.7,19.2,124.1,338.2,8.2,15.9,222.7,164.0,Low Fat,Cutting,9.5
+Mutton Fry,Vegan,Dinner,North India,Medium,778.8,47.8,111.2,6.7,1.3,28.0,219.9,370.1,12.4,56.7,65.5,333.6,Balanced,Cutting,9.8
+Kheer Salad,Veg,Snack,Northeast India,Very Spicy,643.6,33.5,108.9,4.9,4.0,9.2,930.7,158.4,6.3,24.1,45.9,428.8,Balanced,Bulking,9.2
+Porridge Curry,Beverage,Lunch,Northeast India,Mild,734.5,46.8,69.3,4.5,16.2,4.7,526.5,294.2,11.8,54.8,273.5,152.2,Low Carb,Bulking,10.0
+Curry Sandwich,Non-Veg,Snack,North India,Medium,153.5,50.9,124.1,12.3,2.6,14.3,1035.2,261.8,1.0,77.9,334.0,146.1,High Fibre,Muscle Gain,10.0
+Kheer Rice,Dessert,Snack,South India,Very Spicy,899.2,49.3,25.0,11.1,17.5,23.4,324.9,137.9,4.8,47.8,81.1,136.5,High Protein,Maintece,10.0
+Roll Shake,Non-Veg,Snack,South India,Very Spicy,500.7,27.9,108.9,22.3,6.5,15.2,213.1,320.5,5.2,20.9,383.3,371.9,Balanced,Fat Loss,10.0
+Pulao Smoothie,Snack,Dinner,East India,Mild,201.9,69.4,42.2,4.2,0.6,12.3,774.3,169.5,12.6,57.3,149.8,357.0,Low Fat,Muscle Gain,10.0
+Dosa Salad,Vegan,Lunch,East India,Mild,142.3,43.9,56.4,41.5,12.7,21.3,301.7,349.6,10.9,72.3,28.0,256.6,High Protein,Maintece,10.0
+Paneer Rice,Non-Veg,Snack,Northeast India,Spicy,194.2,29.9,122.8,19.9,24.6,1.7,875.5,274.0,7.7,77.7,64.9,413.6,Low Carb,Fat Loss,10.0
+Veg Sandwich,Vegan,Lunch,Northeast India,Medium,322.0,63.3,58.7,36.7,10.0,25.5,782.1,89.2,9.9,15.3,173.6,159.6,High Protein,Fat Loss,10.0
+Soup Wrap,Vegan,Dinner,West India,Mild,226.9,15.7,56.0,18.7,8.3,4.5,55.0,437.5,14.2,38.7,398.1,335.8,Low Fat,Maintece,10.0
+Chole Thali,Snack,Breakfast,South India,Spicy,884.2,58.4,79.5,41.9,11.4,29.5,390.7,130.9,9.7,30.3,256.2,206.7,Vegan Clean,Cutting,10.0
+Sambar Shake,Beverage,Snack,North India,Medium,335.1,5.5,119.0,39.8,24.3,21.5,835.1,264.8,2.2,15.1,126.4,411.6,Low Fat,Muscle Gain,9.0
+Fish Bowl,Veg,Lunch,West India,Very Spicy,409.6,37.5,11.7,32.3,13.8,24.9,362.5,409.4,15.0,73.5,314.5,384.3,Low Carb,Muscle Gain,10.0
+Poha Masala,Snack,Lunch,East India,Mild,653.1,3.2,72.1,28.5,24.9,29.9,1036.3,56.8,14.3,49.0,323.3,242.5,High Fibre,Fat Loss,6.0
+Shake Smoothie,Snack,Dinner,Northeast India,Spicy,724.4,32.2,8.4,32.1,22.2,15.4,718.3,98.4,3.5,18.8,180.8,424.9,Keto Friendly,Muscle Gain,10.0
+Sandwich Bowl,Beverage,Breakfast,South India,Very Spicy,259.4,36.8,35.0,42.0,24.5,24.4,412.0,199.5,3.9,71.3,367.1,246.6,Keto Friendly,Bulking,10.0
+Porridge Combo,Beverage,Lunch,East India,Very Spicy,806.2,32.2,121.4,22.6,17.5,2.1,906.9,172.0,5.5,9.5,71.5,165.0,Balanced,Bulking,6.7
+Chicken Roll,Snack,Snack,North India,Mild,819.8,21.9,72.6,14.6,19.5,27.9,462.7,368.3,7.6,31.7,376.3,278.6,Balanced,Muscle Gain,7.2
+Sabzi Roll,Non-Veg,Dinner,Northeast India,Very Spicy,383.8,16.8,113.9,40.6,8.8,10.6,716.6,338.0,1.2,47.5,381.8,191.7,Low Fat,Bulking,10.0
+Salad Thali,Dessert,Snack,North India,Mild,606.6,49.3,45.2,36.8,14.0,26.1,927.8,394.8,0.6,19.5,49.7,254.7,High Protein,Cutting,10.0
+Mixed Veg Rice,Veg,Snack,West India,Medium,375.6,23.7,45.8,30.4,13.5,11.6,221.5,39.3,3.5,8.6,317.4,139.4,Keto Friendly,Fat Loss,10.0
+Chutney Tadka,Veg,Snack,North India,Spicy,463.3,43.9,13.8,42.7,14.6,15.2,1015.3,393.6,8.0,74.2,39.9,139.6,Balanced,Cutting,10.0
+Egg Combo,Vegan,Breakfast,Northeast India,Spicy,351.3,58.7,25.7,2.9,5.2,8.0,374.7,311.6,3.5,54.1,50.1,151.5,Vegan Clean,Maintece,10.0
+Roti Snack,Veg,Breakfast,East India,Spicy,593.2,29.9,44.1,41.0,24.2,14.9,383.7,353.5,2.2,61.2,330.3,143.7,Vegan Clean,Maintece,10.0
+Salad Sabzi,Beverage,Lunch,West India,Mild,619.7,6.3,125.6,1.5,15.0,23.3,956.1,44.4,13.6,73.5,231.1,268.7,Low Fat,Bulking,5.9
+Tofu Platter,Snack,Snack,East India,Mild,434.6,34.0,116.9,25.4,7.7,22.3,631.7,98.1,8.8,72.9,339.4,305.4,Balanced,Fat Loss,10.0
+Sabzi Fry,Vegan,Snack,Northeast India,Medium,187.8,33.9,99.0,16.5,6.3,27.9,994.8,298.1,2.3,11.6,54.7,315.7,High Fibre,Muscle Gain,10.0
+Upma Thali,Non-Veg,Lunch,West India,Medium,777.2,69.5,50.8,20.7,17.9,28.1,1078.2,54.2,2.8,60.4,280.2,146.6,Low Fat,Maintece,10.0
+Pulao Masala,Beverage,Lunch,North India,Medium,874.0,21.2,78.6,44.7,22.1,16.1,1188.9,324.6,3.4,32.4,143.8,220.4,Low Fat,Fat Loss,6.9
+Upma Wrap,Non-Veg,Breakfast,South India,Medium,513.4,67.8,91.5,11.7,22.8,8.8,477.3,72.9,13.5,22.9,114.7,422.1,High Protein,Fat Loss,10.0
+Bhaji Thali,Veg,Dinner,East India,Medium,373.7,51.8,97.1,1.3,9.3,0.6,1196.7,81.3,8.3,63.2,92.5,269.8,Vegan Clean,Bulking,10.0
+Halwa Smoothie,Vegan,Breakfast,North India,Very Spicy,552.1,46.6,116.9,38.3,24.5,29.3,938.2,431.7,13.0,58.2,44.0,117.2,Low Fat,Cutting,10.0
+Dosa Fry,Dessert,Lunch,South India,Medium,591.6,47.5,74.3,16.1,22.3,2.4,586.2,355.7,1.2,56.4,330.6,331.3,High Fibre,Bulking,10.0
+Paratha Salad,Beverage,Snack,South India,Medium,323.3,5.3,74.9,33.9,5.3,11.0,69.1,382.6,11.8,5.1,155.5,434.4,High Fibre,Maintece,9.7
+Bhaji Combo,Veg,Breakfast,East India,Mild,594.2,40.7,17.1,27.0,25.0,28.3,53.1,364.1,5.5,5.1,129.0,212.6,Low Fat,Cutting,10.0
+Chole Rice,Veg,Breakfast,East India,Medium,837.1,36.6,42.2,7.6,20.8,29.1,451.5,152.2,9.1,62.0,190.3,320.5,Vegan Clean,Maintece,10.0
+Poha Tadka,Beverage,Dinner,North India,Very Spicy,795.1,13.5,121.3,21.8,8.8,22.3,1058.4,185.7,6.3,34.7,370.1,342.4,Low Carb,Maintece,5.1
+Sandwich Salad,Vegan,Breakfast,Northeast India,Very Spicy,673.1,55.4,15.6,26.4,20.6,25.8,82.9,424.4,0.9,49.2,282.0,137.6,High Protein,Cutting,10.0
+Shake Sandwich,Beverage,Lunch,West India,Medium,217.1,65.9,73.2,27.9,23.4,27.9,707.9,155.0,15.0,54.5,172.2,295.9,Balanced,Maintece,10.0
+Cutlet Sabzi,Veg,Dinner,West India,Medium,812.9,34.8,107.9,37.9,20.7,21.7,1033.1,192.6,2.0,67.4,206.8,144.6,Low Carb,Muscle Gain,6.8
+Porridge Smoothie,Snack,Breakfast,West India,Spicy,797.5,60.3,107.0,3.2,6.6,26.3,1083.8,222.4,6.8,14.0,387.8,174.6,High Protein,Bulking,9.5
+Cutlet Snack,Veg,Breakfast,West India,Medium,879.3,17.1,88.0,19.8,2.0,14.2,644.3,389.0,11.1,6.3,95.5,209.2,Low Carb,Bulking,4.9
+Chicken Bowl,Dessert,Snack,West India,Medium,842.8,55.3,96.0,18.9,8.5,25.4,1091.2,219.8,0.4,63.4,124.8,103.5,Keto Friendly,Fat Loss,10.0
+Tofu Snack,Beverage,Breakfast,West India,Very Spicy,797.3,44.6,107.4,40.0,6.9,25.5,274.0,203.6,8.5,57.1,26.6,201.7,Vegan Clean,Bulking,8.9
+Rajma Snack,Vegan,Snack,East India,Medium,168.4,22.7,45.1,43.3,14.9,23.6,102.2,74.7,12.3,49.9,88.5,241.7,High Protein,Cutting,10.0
+Sambar Soup,Non-Veg,Breakfast,East India,Spicy,778.0,6.1,79.6,32.4,24.5,24.2,367.7,328.0,11.5,58.4,330.8,416.3,Keto Friendly,Fat Loss,4.7
+Lassi Sandwich,Snack,Lunch,East India,Medium,201.7,56.2,36.5,3.1,10.3,24.6,195.5,312.2,0.4,8.8,150.1,129.3,Low Fat,Fat Loss,10.0
+Soup Salad,Non-Veg,Dinner,East India,Spicy,518.7,6.0,75.4,36.0,3.7,2.2,266.0,343.4,9.0,43.2,111.0,216.3,Vegan Clean,Maintece,9.0
+Chutney Fry,Snack,Lunch,East India,Spicy,472.9,36.7,71.5,37.0,13.2,6.9,812.6,364.9,5.0,51.6,71.6,219.7,Low Fat,Fat Loss,10.0
+Porridge Bowl,Veg,Snack,East India,Very Spicy,172.4,15.9,126.8,31.3,14.3,11.0,101.0,185.0,7.6,16.9,81.7,277.9,High Fibre,Cutting,10.0
+Veg Shake,Beverage,Dinner,South India,Mild,159.1,34.3,12.2,32.5,9.6,6.0,676.6,439.0,10.5,39.3,314.1,358.1,Keto Friendly,Muscle Gain,10.0
+Mixed Veg Thali,Veg,Lunch,Northeast India,Medium,501.1,39.4,91.8,43.6,19.7,6.7,398.4,71.0,9.8,14.5,114.1,410.8,Low Carb,Muscle Gain,10.0
+Egg Curry,Dessert,Lunch,East India,Spicy,562.0,29.0,14.3,16.6,10.5,26.9,423.1,189.3,11.8,60.7,322.3,433.8,Low Fat,Muscle Gain,10.0
+Paneer Fry,Vegan,Dinner,South India,Mild,256.8,19.6,98.6,7.8,21.2,4.0,90.5,195.9,14.7,8.8,54.2,362.9,High Protein,Muscle Gain,10.0
+Paratha Tadka,Veg,Dinner,East India,Mild,713.8,24.6,77.3,4.9,23.4,10.1,1197.1,441.0,11.7,1.6,224.2,130.4,High Fibre,Maintece,9.3
+Mutton Snack,Non-Veg,Dinner,Northeast India,Medium,775.0,66.0,105.8,16.3,20.4,27.7,1139.1,316.9,3.4,3.2,71.7,437.9,High Fibre,Maintece,10.0
+Khichdi Masala,Dessert,Breakfast,Northeast India,Mild,417.6,14.0,95.4,32.0,5.4,4.8,138.6,413.0,3.7,27.5,123.0,244.8,Vegan Clean,Maintece,10.0
+Egg Bowl,Veg,Snack,South India,Medium,500.5,18.1,82.9,5.6,3.6,2.2,847.6,237.5,9.4,70.3,300.0,261.6,Keto Friendly,Maintece,10.0
+Dosa Meal,Vegan,Breakfast,South India,Spicy,329.2,57.8,95.6,39.3,4.7,2.2,187.3,97.6,8.1,77.7,152.5,435.5,Low Carb,Muscle Gain,10.0
+Upma Salad,Snack,Breakfast,South India,Medium,843.0,14.3,119.1,3.0,23.7,6.0,398.1,236.2,5.9,53.4,390.3,312.2,Low Fat,Cutting,5.7
+Curry Roll,Veg,Lunch,South India,Medium,144.8,45.1,123.9,4.0,14.8,27.5,61.1,295.0,7.3,27.8,256.6,118.4,Balanced,Muscle Gain,10.0
+Rajma Combo,Vegan,Breakfast,North India,Mild,196.6,34.6,123.3,25.5,16.9,3.4,215.0,225.1,14.3,28.9,352.8,142.1,High Fibre,Fat Loss,10.0
+Sandwich Masala,Snack,Dinner,South India,Mild,857.7,66.3,43.4,36.5,15.1,29.3,599.3,355.4,11.6,39.8,321.3,191.4,High Fibre,Muscle Gain,10.0
+Shake Rice,Beverage,Snack,South India,Medium,586.8,37.9,41.6,12.2,14.7,21.2,88.1,268.3,2.8,11.2,254.9,208.8,Low Carb,Cutting,10.0
+Rice Sandwich,Vegan,Dinner,Northeast India,Very Spicy,696.5,43.8,102.5,3.8,8.3,9.6,429.2,241.0,4.5,35.6,156.6,357.4,High Fibre,Maintece,10.0
+Upma Gravy,Snack,Dinner,Northeast India,Very Spicy,411.1,62.8,30.8,19.0,8.1,23.6,107.6,112.5,3.4,79.4,234.7,148.6,Low Fat,Maintece,10.0
+Rice Rice,Snack,Dinner,Northeast India,Medium,423.3,22.8,21.9,11.7,17.2,11.6,777.4,255.2,8.4,19.9,215.8,108.3,Vegan Clean,Cutting,10.0
+Smoothie Snack,Veg,Dinner,North India,Medium,566.6,14.4,37.1,10.3,2.2,10.4,1175.8,178.6,7.1,52.2,264.7,432.5,Low Fat,Fat Loss,10.0
+Chutney Masala,Beverage,Snack,East India,Very Spicy,800.7,21.1,16.9,11.8,3.0,9.7,668.9,438.9,6.2,17.6,79.2,160.6,Low Carb,Maintece,10.0
+Aloo Platter,Veg,Dinner,East India,Spicy,696.9,5.9,96.4,12.6,14.5,7.3,1014.6,231.8,9.8,63.5,359.7,356.2,High Protein,Muscle Gain,5.4
+Kofta Masala,Beverage,Snack,Northeast India,Mild,719.3,61.0,47.6,29.9,14.0,8.4,362.7,256.2,2.6,64.9,41.6,133.1,High Protein,Cutting,10.0
+Dal Thali,Vegan,Lunch,West India,Medium,379.1,41.3,35.0,36.0,19.5,8.9,833.8,325.6,8.6,48.0,236.2,128.7,Low Carb,Fat Loss,10.0
+Paneer Snack,Vegan,Dinner,Northeast India,Spicy,486.4,31.8,112.5,1.5,6.7,3.6,90.6,145.8,14.8,21.6,270.5,141.4,Low Fat,Muscle Gain,10.0
+Roti Tadka,Vegan,Dinner,West India,Very Spicy,836.5,26.5,122.1,20.9,24.1,22.1,1003.7,74.0,8.9,11.4,129.6,318.2,Vegan Clean,Fat Loss,6.7
+Chicken Wrap,Beverage,Snack,West India,Mild,406.3,40.4,87.1,15.2,16.9,28.1,799.8,96.6,8.8,43.4,350.2,222.6,High Fibre,Fat Loss,10.0
+Tofu Roll,Snack,Lunch,West India,Spicy,374.5,47.2,100.7,26.9,6.4,0.0,973.3,375.5,10.6,6.1,240.3,387.4,Vegan Clean,Cutting,10.0
+Tikka Masala,Non-Veg,Dinner,West India,Very Spicy,794.4,53.0,20.1,23.5,11.4,9.3,1009.1,224.9,1.2,22.0,103.0,410.6,Low Fat,Cutting,10.0
+Rice Gravy,Non-Veg,Snack,East India,Medium,436.3,17.3,7.4,11.1,17.6,27.3,157.5,262.4,10.5,22.1,234.4,350.3,Low Fat,Bulking,10.0
+Mutton Soup,Vegan,Breakfast,East India,Very Spicy,745.3,43.9,24.6,38.5,15.9,24.2,940.2,155.1,1.4,14.1,50.8,185.2,High Fibre,Muscle Gain,10.0
+Biryani Thali,Vegan,Dinner,North India,Medium,675.5,29.9,94.2,30.5,0.8,8.6,267.5,100.1,11.0,19.2,197.8,186.4,Low Carb,Fat Loss,9.0
+Roll Fry,Veg,Lunch,East India,Spicy,220.8,64.2,78.4,1.7,24.1,9.2,567.5,149.4,11.0,38.9,66.0,136.5,High Protein,Bulking,10.0
+Roti Shake,Veg,Snack,East India,Medium,201.0,25.3,21.7,37.7,22.1,15.0,264.6,83.4,8.9,40.5,282.5,206.8,High Protein,Cutting,10.0
+Poha Roll,Dessert,Snack,East India,Medium,136.7,43.5,57.9,41.4,16.2,12.0,353.1,410.2,0.5,26.2,378.2,328.9,Keto Friendly,Cutting,10.0
+Chutney Soup,Dessert,Snack,North India,Spicy,807.0,22.1,15.8,4.4,14.1,29.8,216.8,71.8,6.7,45.1,128.3,205.9,Balanced,Bulking,10.0
+Poha Sandwich,Dessert,Dinner,South India,Medium,349.7,54.2,56.2,8.6,11.9,17.1,570.7,416.0,4.5,52.9,58.2,237.3,High Protein,Muscle Gain,10.0
+Chole Roll,Dessert,Breakfast,East India,Mild,817.0,15.1,15.9,28.4,10.2,4.9,184.7,264.7,4.7,79.8,171.3,174.3,High Protein,Maintece,10.0
+Chole Curry,Non-Veg,Lunch,North India,Mild,721.7,35.9,49.2,42.0,1.8,4.6,532.5,287.9,0.4,57.5,230.1,269.6,Keto Friendly,Muscle Gain,10.0
+Rajma Meal,Vegan,Dinner,West India,Very Spicy,392.2,40.2,82.4,44.1,8.2,28.7,221.0,350.9,9.6,65.4,26.0,127.3,Keto Friendly,Fat Loss,10.0
+Bhaji Sandwich,Vegan,Lunch,West India,Medium,262.0,40.4,8.8,14.3,20.2,13.7,222.4,214.2,3.2,31.5,202.8,222.3,High Fibre,Cutting,10.0
+Chicken Fry,Veg,Lunch,South India,Very Spicy,213.5,34.1,88.6,29.0,4.0,19.0,515.6,225.2,12.1,26.6,71.6,405.7,Vegan Clean,Bulking,10.0
+Chutney Gravy,Veg,Breakfast,Northeast India,Mild,554.6,6.4,82.7,36.7,24.8,0.9,809.1,204.1,0.4,49.1,62.1,232.5,Keto Friendly,Maintece,7.2
+Lassi Tadka,Dessert,Snack,North India,Very Spicy,384.6,37.1,26.1,36.4,4.1,14.4,907.9,233.7,5.6,38.0,341.7,446.7,Keto Friendly,Fat Loss,10.0
+Lassi Bowl,Snack,Lunch,Northeast India,Mild,588.9,37.2,26.1,6.3,14.3,1.5,1054.8,369.0,11.8,1.3,33.3,292.4,High Fibre,Maintece,10.0
+Khichdi Wrap,Vegan,Dinner,West India,Mild,375.5,24.8,84.5,7.8,19.3,17.5,1102.2,183.2,14.7,46.1,389.8,109.5,High Protein,Maintece,10.0
+Khichdi Bowl,Vegan,Dinner,South India,Very Spicy,396.6,30.2,46.8,10.0,15.7,16.9,582.0,70.3,12.0,14.0,59.1,318.1,Vegan Clean,Fat Loss,10.0
+Porridge Meal,Veg,Breakfast,East India,Very Spicy,723.1,63.9,58.9,40.7,15.7,26.1,95.3,306.3,12.8,13.9,269.8,388.7,Keto Friendly,Bulking,10.0
+Mixed Veg Roll,Non-Veg,Snack,West India,Medium,414.2,24.6,125.6,34.9,1.0,28.7,941.8,92.7,1.4,24.7,255.3,315.8,High Protein,Maintece,9.9
+Upma Combo,Non-Veg,Breakfast,Northeast India,Medium,689.3,35.9,104.5,30.0,18.4,9.2,352.8,282.4,3.2,65.2,216.3,179.4,Low Fat,Maintece,9.3
+Tofu Meal,Snack,Snack,North India,Medium,822.6,67.9,32.1,33.8,23.2,2.7,526.1,416.2,3.3,74.7,218.0,135.0,Low Carb,Bulking,10.0
+Cutlet Tadka,Veg,Lunch,East India,Spicy,898.8,21.0,78.8,13.1,3.2,17.0,456.4,275.0,8.5,43.4,62.5,254.1,Keto Friendly,Muscle Gain,6.8
+Porridge Tadka,Beverage,Lunch,North India,Very Spicy,286.2,46.9,46.8,29.6,9.9,21.0,818.0,243.7,10.7,36.9,59.7,163.7,Balanced,Cutting,10.0
+Poha Salad,Vegan,Snack,West India,Medium,658.4,65.6,96.0,13.9,9.2,11.7,85.4,413.7,1.4,56.0,296.1,395.3,Vegan Clean,Cutting,10.0
+Curry Combo,Dessert,Snack,Northeast India,Mild,386.3,60.3,128.6,15.8,17.8,19.7,273.6,415.6,3.2,59.0,148.8,228.5,High Fibre,Muscle Gain,10.0
+Salad Gravy,Vegan,Dinner,East India,Spicy,583.3,2.8,47.8,43.6,14.1,28.0,827.0,41.9,1.4,57.8,228.5,144.5,Balanced,Maintece,7.5
+Dosa Combo,Beverage,Lunch,Northeast India,Very Spicy,806.5,30.4,73.3,7.9,7.0,4.0,521.4,277.9,4.5,67.7,392.8,142.1,Low Carb,Fat Loss,7.6
+Sambar Thali,Snack,Dinner,South India,Very Spicy,827.1,6.9,80.5,34.8,3.3,3.5,471.0,145.0,3.2,15.9,65.3,313.8,High Protein,Cutting,5.5
+Soup Curry,Snack,Snack,West India,Medium,862.4,32.3,57.1,21.0,16.7,23.3,1051.1,221.6,5.6,78.7,104.3,177.7,Keto Friendly,Maintece,9.9
+Paratha Smoothie,Non-Veg,Snack,West India,Spicy,283.8,45.7,69.5,24.7,5.3,19.1,99.6,447.3,0.7,4.0,140.0,391.1,High Fibre,Cutting,10.0
+Veg Soup,Non-Veg,Dinner,West India,Medium,121.7,35.9,82.4,35.0,23.6,27.5,1131.2,43.5,10.8,18.1,87.2,380.1,High Protein,Muscle Gain,10.0
+Tofu Bowl,Snack,Dinner,East India,Medium,661.3,28.0,34.8,3.7,4.6,29.8,517.8,407.4,2.8,34.0,384.8,131.9,Low Fat,Muscle Gain,10.0
+Sabzi Gravy,Non-Veg,Snack,North India,Mild,323.4,63.8,51.2,36.1,1.3,7.0,447.4,312.1,5.0,3.3,81.9,190.7,High Protein,Muscle Gain,10.0
+Rice Thali,Snack,Dinner,South India,Spicy,400.1,67.4,91.2,38.7,4.0,2.2,63.3,431.4,4.7,36.8,166.9,355.7,High Fibre,Maintece,10.0
+Fish Masala,Beverage,Lunch,West India,Medium,126.6,48.7,29.4,21.9,5.7,0.7,605.7,208.4,6.5,16.7,379.7,101.2,Keto Friendly,Cutting,10.0
+Dosa Rice,Beverage,Lunch,West India,Mild,460.1,55.8,22.8,42.1,22.3,12.4,56.9,361.7,13.2,14.0,367.7,419.9,High Protein,Fat Loss,10.0
+Porridge Thali,Beverage,Lunch,North India,Very Spicy,369.1,8.4,18.1,6.6,15.6,3.2,705.6,277.1,13.6,50.1,394.5,110.8,High Fibre,Fat Loss,10.0
+Mixed Veg Sandwich,Dessert,Breakfast,South India,Medium,461.2,47.7,61.7,35.9,16.2,5.7,368.7,63.3,14.2,70.9,47.6,300.9,High Fibre,Maintece,10.0
+Salad Wrap,Non-Veg,Snack,North India,Mild,310.0,41.4,65.2,34.8,9.8,21.3,513.4,76.7,1.9,9.5,27.5,286.5,Low Carb,Fat Loss,10.0
+Sambar Salad,Veg,Snack,North India,Very Spicy,219.8,3.3,84.8,39.4,4.8,10.2,244.1,410.7,4.3,35.6,359.5,293.5,Balanced,Bulking,10.0
+Kofta Sandwich,Non-Veg,Breakfast,West India,Very Spicy,609.5,2.3,52.5,13.4,5.8,7.5,1133.7,234.3,12.8,17.1,82.1,411.1,Balanced,Fat Loss,6.8
+Porridge Masala,Dessert,Snack,Northeast India,Very Spicy,192.4,59.3,105.3,30.4,5.3,14.4,743.1,421.5,2.8,41.2,75.7,255.3,Balanced,Cutting,10.0
+Lassi Gravy,Vegan,Lunch,Northeast India,Spicy,566.3,49.3,23.0,42.0,7.5,19.7,747.8,297.4,13.2,23.7,303.3,309.4,Keto Friendly,Cutting,10.0
+Biryani Combo,Beverage,Breakfast,South India,Very Spicy,262.8,15.2,85.9,32.7,18.6,11.3,1054.3,258.5,6.7,64.8,108.8,401.1,Vegan Clean,Fat Loss,10.0
+Chicken Sabzi,Non-Veg,Snack,South India,Very Spicy,237.3,30.7,12.8,38.6,0.8,28.2,1042.3,346.1,14.7,4.3,262.0,397.3,High Protein,Muscle Gain,10.0
+Curry Salad,Non-Veg,Lunch,North India,Spicy,566.7,17.5,7.6,4.3,17.9,5.5,313.5,188.4,10.0,37.5,378.7,252.0,Keto Friendly,Fat Loss,10.0
+Dal Wrap,Beverage,Breakfast,North India,Very Spicy,460.9,62.7,77.8,19.5,0.6,8.9,1048.1,210.1,6.5,39.2,125.2,272.0,High Protein,Muscle Gain,10.0
+Sandwich Gravy,Vegan,Lunch,North India,Very Spicy,565.4,33.4,113.7,2.2,15.5,26.0,97.2,238.4,9.0,15.3,112.2,375.0,Low Fat,Muscle Gain,9.9
+Upma Sabzi,Beverage,Lunch,West India,Medium,360.5,36.8,103.8,43.7,9.3,0.6,759.2,328.5,6.1,14.7,132.8,329.5,Keto Friendly,Bulking,10.0
+Roti Masala,Non-Veg,Snack,West India,Very Spicy,519.2,46.1,50.4,27.3,20.5,9.0,1122.1,119.6,13.8,2.3,224.0,444.8,High Fibre,Fat Loss,10.0
+Chicken Salad,Beverage,Lunch,East India,Very Spicy,669.2,45.0,86.2,41.8,5.1,8.2,157.2,381.7,6.9,72.6,173.5,254.9,Balanced,Fat Loss,10.0
+Aloo Combo,Snack,Dinner,East India,Mild,161.6,60.8,121.2,35.8,10.9,29.8,193.1,255.4,2.8,35.1,372.1,378.0,High Fibre,Muscle Gain,10.0
+Fish Fry,Vegan,Lunch,North India,Medium,779.8,8.8,89.7,35.7,7.3,20.0,839.7,327.3,13.4,31.9,108.8,290.3,High Protein,Maintece,4.8
+Salad Smoothie,Vegan,Dinner,East India,Mild,370.6,56.5,94.9,21.5,20.7,12.3,974.1,43.5,2.3,60.5,59.0,339.3,Low Fat,Fat Loss,10.0
+Kofta Curry,Dessert,Lunch,East India,Spicy,535.6,55.4,41.3,36.3,8.1,3.6,663.9,427.0,6.4,41.2,188.7,260.1,Low Fat,Cutting,10.0
+Dal Platter,Non-Veg,Breakfast,South India,Spicy,275.9,56.6,79.6,1.9,20.2,28.7,98.4,150.1,12.3,46.8,395.9,420.4,Low Carb,Maintece,10.0
+Dosa Sabzi,Veg,Lunch,Northeast India,Spicy,739.9,69.0,9.3,2.2,21.4,16.7,1065.2,321.8,7.2,12.9,165.1,375.5,Keto Friendly,Maintece,10.0
+Mutton Bowl,Veg,Breakfast,North India,Very Spicy,603.3,17.7,39.5,36.1,16.2,22.0,713.8,361.8,12.4,31.0,361.9,276.8,High Protein,Fat Loss,10.0

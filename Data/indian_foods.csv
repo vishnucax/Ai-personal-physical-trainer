@@ -1,0 +1,1001 @@
+food_id,name,serving_size_g,calories,protein_g,carbs_g,fat_g,type,meal_time
+1,Pulao,169,409,13.4,37.5,16.4,veg,dinner
+2,Pulao,198,315,10.6,18.8,14.2,non-veg,breakfast
+3,Fish Fry,229,409,11.5,52.3,7.4,veg,dinner
+4,Chapati,282,440,11.2,70.0,10.5,veg,breakfast
+5,Rajma,291,345,10.1,16.1,5.7,veg,dinner
+6,Poha,279,452,14.3,39.2,2.3,veg,breakfast
+7,Banana,283,456,27.7,60.9,9.1,veg,lunch
+8,Ghee,109,272,11.7,23.2,7.0,veg,breakfast
+9,Upma,242,511,23.5,69.8,5.3,veg,lunch
+10,Paneer,170,476,22.8,50.5,11.1,veg,dinner
+11,Banana,241,86,27.8,58.3,6.1,veg,dinner
+12,Curd,126,460,27.0,25.7,16.0,veg,lunch
+13,Paratha,134,136,14.0,59.7,18.4,veg,breakfast
+14,Curd,82,86,5.3,39.2,11.1,veg,breakfast
+15,Rajma,293,357,3.5,22.2,19.3,veg,lunch
+16,Rajma,156,465,10.2,39.9,11.1,veg,lunch
+17,Paneer,265,460,26.0,51.9,16.2,non-veg,lunch
+18,Rice,90,572,17.6,41.5,17.2,veg,dinner
+19,Biryani,250,384,15.5,17.5,10.4,veg,breakfast
+20,Apple,94,311,6.7,61.7,5.0,veg,breakfast
+21,Chicken Curry,108,118,5.7,33.7,3.7,veg,lunch
+22,Upma,164,345,22.4,66.6,10.1,veg,lunch
+23,Upma,55,118,14.2,22.5,9.6,non-veg,dinner
+24,Ghee,262,117,19.9,24.7,12.0,veg,breakfast
+25,Rice,246,302,20.6,57.6,17.9,veg,breakfast
+26,Egg Omelette,260,529,9.1,14.0,8.0,veg,lunch
+27,Banana,210,323,14.3,62.5,3.3,veg,dinner
+28,Paratha,72,386,24.1,16.1,17.5,veg,breakfast
+29,Pulao,82,311,15.7,37.8,2.4,veg,dinner
+30,Egg Omelette,104,574,14.3,51.0,18.6,veg,dinner
+31,Biryani,254,279,2.3,55.1,19.9,non-veg,breakfast
+32,Fish Fry,224,321,4.3,55.6,6.2,veg,dinner
+33,Banana,152,192,21.9,35.7,18.4,veg,lunch
+34,Fish Fry,71,480,27.1,21.4,10.9,veg,lunch
+35,Curd,183,92,16.7,44.2,2.9,non-veg,lunch
+36,Fish Fry,168,211,29.0,43.2,6.8,non-veg,lunch
+37,Chole,189,308,28.5,34.7,17.3,veg,lunch
+38,Chicken Curry,64,142,12.5,22.9,11.3,veg,lunch
+39,Biryani,176,256,28.2,27.8,5.7,veg,dinner
+40,Chapati,127,367,19.5,16.4,5.2,veg,lunch
+41,Rice,71,570,13.2,40.5,18.5,veg,breakfast
+42,Dosa,122,136,8.5,48.2,3.4,veg,dinner
+43,Rice,64,526,20.3,52.0,10.1,veg,dinner
+44,Upma,231,302,26.6,14.1,9.9,veg,dinner
+45,Ghee,64,161,24.5,60.1,11.1,veg,dinner
+46,Rice,122,347,29.5,27.3,17.6,veg,lunch
+47,Paneer,209,553,14.3,12.5,7.3,veg,breakfast
+48,Paneer,282,566,18.9,61.2,12.1,veg,dinner
+49,Banana,54,160,19.0,65.9,2.7,non-veg,breakfast
+50,Rice,297,587,7.6,65.7,3.1,veg,lunch
+51,Banana,173,540,16.6,21.0,19.4,veg,breakfast
+52,Rajma,144,115,10.0,14.7,14.2,veg,breakfast
+53,Chole,282,497,7.8,15.1,16.0,veg,dinner
+54,Rice,61,342,9.3,34.8,18.9,veg,lunch
+55,Egg Omelette,197,574,21.7,11.1,9.9,veg,dinner
+56,Upma,58,420,5.9,33.8,10.5,non-veg,breakfast
+57,Chapati,149,373,27.0,14.3,11.4,veg,dinner
+58,Fish Fry,220,594,15.6,14.8,18.1,veg,breakfast
+59,Paratha,53,526,29.4,29.7,18.9,non-veg,breakfast
+60,Fish Fry,231,289,29.6,33.7,1.6,veg,breakfast
+61,Ghee,71,166,19.1,39.8,9.5,veg,breakfast
+62,Rajma,189,134,22.3,65.4,14.9,veg,dinner
+63,Pulao,107,344,13.9,63.1,4.2,veg,lunch
+64,Chicken Curry,65,520,4.0,60.8,13.3,veg,lunch
+65,Curd,100,153,28.8,49.6,14.3,veg,lunch
+66,Paratha,140,403,10.1,67.5,9.7,non-veg,breakfast
+67,Dal,100,559,17.7,52.7,14.7,veg,lunch
+68,Fish Fry,293,91,3.9,67.4,4.1,veg,lunch
+69,Egg Omelette,177,233,22.7,47.9,8.6,veg,dinner
+70,Pulao,88,97,11.1,24.6,9.5,veg,lunch
+71,Rice,53,260,12.2,61.0,10.2,veg,lunch
+72,Idli,249,328,17.1,23.7,11.8,veg,dinner
+73,Rajma,242,322,24.8,27.6,3.9,veg,lunch
+74,Biryani,198,278,6.1,45.7,18.1,non-veg,dinner
+75,Chole,234,281,4.2,43.5,4.7,veg,dinner
+76,Dal,274,369,28.7,15.5,19.5,veg,breakfast
+77,Upma,90,554,27.4,60.5,19.5,veg,dinner
+78,Rajma,269,179,25.1,68.0,16.3,non-veg,breakfast
+79,Chole,56,459,4.8,57.1,1.8,veg,dinner
+80,Rajma,68,246,13.4,19.5,17.4,veg,lunch
+81,Pulao,196,321,12.5,35.6,16.8,non-veg,dinner
+82,Fish Fry,298,117,5.0,61.6,4.3,veg,lunch
+83,Paneer,135,278,14.9,11.8,15.9,veg,breakfast
+84,Ghee,140,374,20.9,63.7,8.8,veg,dinner
+85,Rajma,190,509,12.8,37.1,6.8,veg,lunch
+86,Dosa,212,381,5.2,46.2,12.7,veg,breakfast
+87,Chapati,56,295,27.0,35.5,5.9,veg,dinner
+88,Apple,175,86,22.7,32.3,13.6,non-veg,breakfast
+89,Dal,61,482,15.5,14.4,8.5,veg,dinner
+90,Fish Fry,161,576,24.4,65.3,11.3,veg,dinner
+91,Rice,299,471,11.6,67.3,8.1,veg,breakfast
+92,Chole,128,264,19.7,54.1,11.7,veg,lunch
+93,Paneer,110,102,7.7,58.8,1.6,veg,dinner
+94,Chicken Curry,173,599,18.0,67.2,3.6,veg,lunch
+95,Banana,183,440,11.7,45.2,18.4,non-veg,dinner
+96,Idli,230,92,24.7,21.2,10.3,veg,dinner
+97,Chicken Curry,79,264,16.6,24.9,18.5,non-veg,lunch
+98,Fish Fry,156,257,24.4,60.3,15.7,non-veg,lunch
+99,Rajma,174,433,24.2,67.8,9.2,non-veg,lunch
+100,Poha,249,127,7.0,26.2,1.5,veg,dinner
+101,Paneer,221,159,21.4,23.2,17.5,veg,dinner
+102,Curd,292,522,2.1,16.2,19.9,veg,dinner
+103,Fish Fry,254,513,19.3,16.8,3.3,veg,lunch
+104,Chole,134,594,10.5,30.1,10.6,veg,lunch
+105,Egg Omelette,207,298,4.7,25.8,8.1,veg,dinner
+106,Paratha,135,257,22.9,18.6,6.8,veg,dinner
+107,Paratha,151,523,14.5,27.0,2.1,veg,dinner
+108,Chole,228,141,3.2,32.5,7.5,veg,lunch
+109,Curd,233,331,24.2,14.1,9.5,veg,lunch
+110,Dosa,277,343,26.2,46.3,11.3,veg,breakfast
+111,Curd,241,293,7.4,34.4,11.1,veg,lunch
+112,Curd,86,473,27.2,42.4,8.6,veg,dinner
+113,Apple,258,458,8.0,26.4,3.0,veg,dinner
+114,Paratha,105,579,19.0,32.5,7.6,non-veg,dinner
+115,Dosa,288,196,26.3,46.7,3.7,non-veg,dinner
+116,Idli,283,337,5.1,39.5,15.5,veg,breakfast
+117,Paneer,80,206,28.6,25.9,19.5,veg,lunch
+118,Paneer,194,277,27.5,23.3,10.3,non-veg,dinner
+119,Upma,225,561,26.4,29.5,18.2,veg,dinner
+120,Chicken Curry,66,151,3.0,60.6,1.5,veg,dinner
+121,Paneer,62,481,24.0,63.1,18.6,veg,dinner
+122,Apple,169,279,4.3,53.9,4.8,veg,breakfast
+123,Paneer,128,543,4.1,45.4,8.6,veg,lunch
+124,Pulao,50,118,12.9,61.1,12.2,veg,breakfast
+125,Pulao,250,220,20.3,37.0,10.3,veg,lunch
+126,Dal,163,279,28.8,17.3,16.9,veg,dinner
+127,Fish Fry,257,135,12.1,59.1,3.8,veg,lunch
+128,Idli,185,471,12.0,14.0,11.3,veg,breakfast
+129,Dal,196,588,29.8,53.4,15.9,veg,dinner
+130,Rajma,216,356,16.1,48.1,9.6,veg,lunch
+131,Rajma,84,278,24.4,36.6,18.0,veg,dinner
+132,Egg Omelette,61,255,17.8,65.0,2.2,non-veg,dinner
+133,Poha,63,482,18.5,36.0,9.5,veg,lunch
+134,Apple,225,423,16.5,19.4,10.7,veg,dinner
+135,Rice,150,236,17.4,41.2,10.9,veg,lunch
+136,Curd,114,490,17.6,56.9,2.5,veg,lunch
+137,Dosa,163,193,2.4,20.5,16.2,veg,dinner
+138,Rice,63,122,4.8,49.7,3.6,veg,dinner
+139,Upma,176,341,8.6,43.3,1.2,veg,lunch
+140,Paratha,176,382,20.7,22.1,14.8,veg,breakfast
+141,Paneer,154,98,2.6,59.5,12.7,veg,breakfast
+142,Rajma,180,284,6.0,29.6,8.6,veg,dinner
+143,Chapati,117,507,9.4,41.7,13.1,non-veg,breakfast
+144,Idli,210,192,4.3,53.9,11.9,veg,lunch
+145,Paneer,182,327,22.1,35.1,16.2,veg,breakfast
+146,Pulao,228,435,9.4,64.0,9.9,non-veg,breakfast
+147,Curd,242,427,20.4,35.3,10.9,veg,breakfast
+148,Dal,229,518,11.7,37.6,13.1,non-veg,dinner
+149,Biryani,222,455,11.0,13.5,4.2,veg,lunch
+150,Banana,51,268,16.2,51.8,10.1,veg,dinner
+151,Banana,64,139,6.3,53.1,9.5,veg,breakfast
+152,Fish Fry,54,543,16.0,24.7,9.7,veg,breakfast
+153,Chole,117,300,5.4,24.5,11.4,veg,breakfast
+154,Upma,247,576,21.1,24.7,13.6,non-veg,lunch
+155,Chole,157,114,3.0,18.3,11.0,non-veg,dinner
+156,Egg Omelette,105,310,11.5,41.9,5.2,veg,lunch
+157,Rice,178,123,24.0,53.3,7.7,non-veg,breakfast
+158,Dosa,100,457,19.2,53.7,9.0,veg,lunch
+159,Paneer,244,450,27.7,67.8,11.1,veg,breakfast
+160,Apple,294,182,25.5,41.4,1.3,veg,breakfast
+161,Paratha,245,432,25.3,67.4,10.0,veg,lunch
+162,Chapati,266,501,18.3,59.7,16.6,veg,lunch
+163,Paneer,90,218,23.6,36.3,19.0,veg,lunch
+164,Paneer,209,97,25.9,65.5,14.5,veg,breakfast
+165,Pulao,244,509,19.6,18.6,16.9,veg,lunch
+166,Ghee,179,211,24.7,37.2,6.1,veg,lunch
+167,Dal,264,294,23.4,47.6,3.7,veg,dinner
+168,Ghee,198,282,2.5,16.2,9.3,veg,breakfast
+169,Poha,98,535,23.1,25.1,16.8,non-veg,dinner
+170,Rice,103,445,9.9,61.9,2.2,veg,lunch
+171,Paneer,297,141,26.2,49.8,2.4,veg,breakfast
+172,Paratha,277,139,6.7,24.0,2.0,non-veg,dinner
+173,Chole,159,366,22.1,24.1,16.9,veg,dinner
+174,Pulao,239,226,2.1,13.9,7.9,non-veg,lunch
+175,Dal,141,269,27.2,64.5,17.9,non-veg,dinner
+176,Idli,294,142,11.0,54.1,15.2,veg,lunch
+177,Poha,71,464,22.2,17.2,17.5,non-veg,breakfast
+178,Upma,54,409,24.0,30.0,13.2,veg,lunch
+179,Idli,55,232,20.2,14.3,17.4,veg,dinner
+180,Chapati,81,416,22.3,10.6,16.1,veg,breakfast
+181,Fish Fry,254,423,29.7,59.8,12.5,veg,breakfast
+182,Chicken Curry,192,294,3.0,59.6,11.2,veg,dinner
+183,Ghee,295,379,24.9,26.9,12.3,veg,dinner
+184,Chole,187,483,3.6,47.7,5.8,veg,dinner
+185,Fish Fry,56,577,23.1,60.0,11.2,veg,lunch
+186,Pulao,257,520,18.6,47.6,6.1,non-veg,dinner
+187,Paratha,165,407,7.3,23.3,19.5,veg,lunch
+188,Rice,164,204,6.8,38.0,3.7,veg,breakfast
+189,Chole,291,535,26.2,69.4,19.0,veg,dinner
+190,Apple,88,427,9.9,56.7,3.8,veg,dinner
+191,Banana,238,360,8.1,54.2,5.5,veg,dinner
+192,Dosa,163,114,12.2,38.5,16.8,veg,lunch
+193,Curd,197,293,14.4,66.7,16.0,veg,lunch
+194,Upma,74,331,26.9,31.2,12.7,non-veg,dinner
+195,Fish Fry,223,513,4.6,56.6,13.4,veg,dinner
+196,Upma,281,114,6.5,49.3,12.5,veg,breakfast
+197,Paratha,70,326,21.5,41.6,15.6,non-veg,dinner
+198,Ghee,147,546,3.0,54.9,3.9,veg,breakfast
+199,Ghee,141,86,11.5,58.1,7.6,veg,breakfast
+200,Biryani,187,319,16.8,33.7,15.0,veg,lunch
+201,Chapati,69,391,27.3,55.0,4.0,veg,dinner
+202,Chapati,188,592,15.1,61.3,19.6,veg,breakfast
+203,Pulao,125,196,27.4,13.5,6.5,veg,lunch
+204,Rajma,200,437,13.6,18.3,1.5,veg,lunch
+205,Dal,149,231,4.7,20.7,19.5,veg,lunch
+206,Chole,151,393,5.2,37.6,17.9,veg,breakfast
+207,Biryani,151,332,8.9,22.6,12.4,veg,breakfast
+208,Chicken Curry,113,467,29.8,22.5,6.9,non-veg,lunch
+209,Fish Fry,108,86,15.3,40.1,16.8,veg,dinner
+210,Curd,86,176,2.5,65.3,12.8,non-veg,lunch
+211,Curd,201,462,11.7,42.4,18.4,veg,dinner
+212,Rice,201,124,29.2,64.3,18.8,veg,dinner
+213,Banana,167,428,23.8,61.3,15.8,veg,dinner
+214,Banana,214,564,10.5,49.1,7.3,non-veg,lunch
+215,Ghee,160,310,19.3,12.2,11.7,non-veg,breakfast
+216,Apple,86,421,6.0,65.7,9.5,non-veg,lunch
+217,Biryani,170,479,22.6,67.0,16.9,veg,dinner
+218,Poha,82,572,17.4,21.9,12.7,non-veg,breakfast
+219,Fish Fry,227,322,20.3,30.0,17.6,veg,breakfast
+220,Poha,294,537,14.4,51.0,1.4,veg,lunch
+221,Rice,182,259,4.0,43.1,10.4,non-veg,dinner
+222,Idli,262,116,26.3,44.4,9.3,veg,lunch
+223,Apple,93,150,17.1,63.4,13.0,non-veg,breakfast
+224,Idli,102,342,24.4,38.5,5.3,veg,dinner
+225,Paratha,254,278,9.7,31.2,18.4,non-veg,lunch
+226,Chapati,104,528,16.7,30.0,16.1,non-veg,dinner
+227,Chole,57,235,27.7,29.9,13.6,veg,breakfast
+228,Biryani,68,508,8.1,39.1,19.8,veg,breakfast
+229,Idli,185,328,2.1,55.5,13.3,veg,lunch
+230,Fish Fry,291,580,6.1,54.6,15.1,veg,dinner
+231,Fish Fry,139,193,9.3,25.9,8.6,veg,breakfast
+232,Idli,114,102,28.2,41.6,5.9,veg,dinner
+233,Egg Omelette,136,469,18.3,66.9,7.6,veg,dinner
+234,Biryani,250,479,18.4,53.3,18.1,veg,breakfast
+235,Chicken Curry,144,328,10.6,20.8,2.6,non-veg,lunch
+236,Ghee,77,348,26.8,58.6,18.4,non-veg,breakfast
+237,Chicken Curry,60,319,27.8,13.3,11.3,non-veg,lunch
+238,Paratha,199,599,19.0,44.1,6.0,veg,lunch
+239,Egg Omelette,72,228,19.4,59.9,11.1,veg,dinner
+240,Rajma,172,291,17.6,17.4,6.6,non-veg,dinner
+241,Egg Omelette,69,303,22.2,61.5,3.3,non-veg,dinner
+242,Upma,139,577,22.8,33.2,14.7,non-veg,dinner
+243,Fish Fry,248,257,21.2,35.2,5.8,veg,lunch
+244,Poha,122,280,22.1,22.8,16.4,veg,dinner
+245,Poha,220,251,10.0,60.4,14.3,non-veg,lunch
+246,Apple,241,594,6.5,52.7,4.6,veg,dinner
+247,Paratha,95,155,2.0,29.7,17.8,veg,breakfast
+248,Banana,165,544,16.8,60.3,10.6,non-veg,dinner
+249,Upma,99,126,13.9,33.3,10.3,veg,breakfast
+250,Chapati,144,156,11.5,39.7,12.8,veg,lunch
+251,Chapati,66,121,25.3,53.4,17.3,non-veg,breakfast
+252,Upma,170,516,27.1,59.6,10.8,veg,breakfast
+253,Egg Omelette,174,521,15.3,50.4,14.6,veg,dinner
+254,Upma,278,412,18.6,17.8,13.0,veg,breakfast
+255,Rajma,215,421,18.0,34.0,6.4,veg,dinner
+256,Apple,166,245,11.4,43.6,13.7,veg,dinner
+257,Dal,286,267,14.7,60.5,17.2,veg,dinner
+258,Egg Omelette,178,185,4.3,50.1,10.4,veg,lunch
+259,Rajma,260,334,10.3,63.8,6.2,veg,breakfast
+260,Curd,61,188,15.2,47.0,13.4,veg,lunch
+261,Ghee,123,577,5.0,34.2,4.7,non-veg,dinner
+262,Apple,210,450,16.4,40.1,13.4,veg,breakfast
+263,Apple,218,439,23.8,56.4,18.6,veg,dinner
+264,Dosa,289,81,6.9,29.7,2.9,veg,breakfast
+265,Banana,163,577,2.8,51.9,17.7,non-veg,dinner
+266,Fish Fry,173,389,29.8,69.4,15.7,veg,lunch
+267,Pulao,173,295,2.4,54.5,6.7,veg,dinner
+268,Pulao,127,153,21.1,41.2,3.6,veg,lunch
+269,Paneer,252,539,13.9,55.4,10.2,non-veg,dinner
+270,Curd,242,275,3.5,51.9,19.5,veg,dinner
+271,Upma,260,405,13.6,29.6,14.4,non-veg,lunch
+272,Curd,70,373,24.0,64.2,5.1,veg,breakfast
+273,Biryani,92,371,9.1,55.6,10.8,non-veg,lunch
+274,Chapati,173,173,8.4,58.1,12.7,non-veg,lunch
+275,Biryani,108,200,18.0,30.8,15.0,non-veg,lunch
+276,Rajma,61,291,9.2,68.3,14.1,veg,breakfast
+277,Dal,177,379,11.3,69.1,8.6,veg,breakfast
+278,Chole,290,504,21.4,65.9,11.5,non-veg,breakfast
+279,Egg Omelette,262,291,22.2,47.7,6.6,veg,breakfast
+280,Rice,155,91,20.8,46.9,6.8,veg,dinner
+281,Paratha,185,479,7.8,20.6,14.9,non-veg,lunch
+282,Pulao,166,195,19.6,20.7,6.1,non-veg,lunch
+283,Poha,159,266,7.9,34.6,16.7,veg,breakfast
+284,Rice,202,521,25.0,28.0,14.8,veg,lunch
+285,Egg Omelette,55,278,9.2,43.4,4.0,non-veg,breakfast
+286,Curd,100,380,11.1,20.4,11.0,veg,dinner
+287,Fish Fry,211,284,19.6,68.0,8.6,veg,lunch
+288,Idli,182,577,13.9,67.3,19.9,non-veg,lunch
+289,Fish Fry,230,544,15.5,64.1,5.6,veg,dinner
+290,Dosa,135,448,16.7,17.6,11.7,veg,breakfast
+291,Rice,83,165,22.7,44.8,14.6,veg,breakfast
+292,Banana,85,261,17.5,20.1,10.9,veg,dinner
+293,Rajma,79,80,18.4,26.9,9.2,veg,lunch
+294,Idli,227,400,9.7,13.0,2.2,veg,breakfast
+295,Rajma,250,239,7.3,51.6,18.4,veg,lunch
+296,Dosa,56,325,2.8,26.3,17.3,veg,lunch
+297,Pulao,118,465,24.5,68.5,8.8,veg,lunch
+298,Dal,164,586,27.4,42.9,18.4,veg,lunch
+299,Dal,74,434,11.1,23.8,1.9,veg,dinner
+300,Dosa,198,449,19.7,12.7,7.1,veg,breakfast
+301,Pulao,155,213,24.7,24.6,15.0,non-veg,lunch
+302,Idli,267,278,15.4,37.4,9.1,veg,dinner
+303,Paneer,213,218,18.8,38.9,6.8,veg,breakfast
+304,Chapati,231,555,23.2,26.0,16.3,non-veg,lunch
+305,Egg Omelette,157,480,4.8,44.7,18.6,veg,lunch
+306,Apple,109,235,12.8,13.6,11.6,veg,dinner
+307,Banana,262,431,13.7,24.8,19.9,veg,dinner
+308,Ghee,96,474,22.2,17.5,9.3,veg,lunch
+309,Idli,276,574,19.5,67.2,17.5,non-veg,dinner
+310,Fish Fry,147,544,3.3,35.1,13.5,veg,dinner
+311,Fish Fry,185,172,5.5,21.5,8.6,non-veg,lunch
+312,Egg Omelette,54,586,2.4,53.4,10.2,veg,breakfast
+313,Rajma,299,542,27.5,60.1,8.7,non-veg,breakfast
+314,Curd,58,464,22.6,44.3,13.3,veg,dinner
+315,Idli,261,171,3.5,49.4,11.0,non-veg,breakfast
+316,Rice,191,508,23.8,67.9,18.1,veg,lunch
+317,Egg Omelette,297,588,3.7,62.3,1.7,veg,dinner
+318,Pulao,152,467,8.0,11.1,7.7,veg,lunch
+319,Fish Fry,247,255,6.2,53.4,18.3,veg,dinner
+320,Upma,219,254,7.3,43.5,11.7,veg,breakfast
+321,Fish Fry,140,335,2.3,45.8,14.7,veg,dinner
+322,Chicken Curry,196,465,24.5,16.2,4.8,veg,lunch
+323,Dal,206,246,21.4,24.5,9.0,veg,breakfast
+324,Biryani,99,224,8.2,32.3,1.4,veg,breakfast
+325,Apple,238,278,15.4,16.1,14.6,veg,breakfast
+326,Dal,224,200,8.9,28.4,7.3,veg,dinner
+327,Ghee,232,127,29.6,31.0,4.9,veg,breakfast
+328,Upma,164,371,19.1,41.1,12.3,non-veg,breakfast
+329,Poha,140,495,2.9,36.1,16.5,non-veg,breakfast
+330,Apple,171,419,26.0,11.1,2.1,veg,breakfast
+331,Curd,225,147,18.8,66.0,1.5,veg,dinner
+332,Chicken Curry,291,270,24.6,18.7,15.1,non-veg,lunch
+333,Upma,182,479,20.7,23.2,13.0,veg,dinner
+334,Dosa,244,421,7.4,47.2,17.5,veg,lunch
+335,Chapati,214,503,9.3,23.4,5.3,veg,lunch
+336,Pulao,268,548,21.2,17.6,9.7,veg,breakfast
+337,Poha,134,275,27.6,25.0,18.4,veg,dinner
+338,Ghee,271,556,6.4,30.0,18.5,veg,lunch
+339,Rajma,105,499,6.4,57.4,7.6,veg,breakfast
+340,Pulao,245,224,13.6,48.9,16.5,veg,lunch
+341,Fish Fry,76,288,14.2,54.7,19.7,veg,dinner
+342,Chapati,189,366,11.4,57.2,16.6,veg,lunch
+343,Paratha,188,375,12.6,67.3,7.0,veg,dinner
+344,Poha,240,88,8.7,11.4,12.0,veg,lunch
+345,Biryani,272,88,27.9,26.7,19.4,veg,dinner
+346,Banana,154,321,3.8,21.3,14.3,veg,lunch
+347,Upma,86,584,6.7,47.6,19.8,veg,breakfast
+348,Egg Omelette,94,244,2.4,22.4,10.1,veg,lunch
+349,Dosa,260,351,12.5,12.6,9.3,veg,dinner
+350,Paratha,140,292,21.3,54.9,7.7,veg,dinner
+351,Paneer,57,279,7.7,44.0,13.4,veg,lunch
+352,Egg Omelette,244,118,13.3,16.1,3.9,veg,dinner
+353,Rice,273,258,8.7,68.4,9.1,veg,lunch
+354,Chapati,251,338,11.8,13.1,11.4,veg,breakfast
+355,Paneer,239,255,2.9,57.7,17.9,veg,lunch
+356,Ghee,139,362,27.9,47.8,14.2,veg,lunch
+357,Egg Omelette,244,116,6.5,35.9,8.9,veg,breakfast
+358,Chicken Curry,82,159,28.9,34.8,3.2,veg,lunch
+359,Dosa,220,236,21.7,45.9,11.8,non-veg,lunch
+360,Pulao,100,179,22.4,43.6,16.0,non-veg,breakfast
+361,Ghee,243,442,4.6,35.5,10.2,veg,breakfast
+362,Egg Omelette,60,392,18.7,67.4,7.1,veg,dinner
+363,Pulao,81,320,18.5,67.5,1.2,veg,breakfast
+364,Chole,117,204,17.0,16.8,19.4,veg,lunch
+365,Paneer,196,143,29.3,53.2,13.0,veg,breakfast
+366,Biryani,193,258,13.8,19.7,4.2,veg,dinner
+367,Idli,185,82,11.3,24.0,4.6,veg,dinner
+368,Paneer,240,80,27.1,26.2,9.4,veg,breakfast
+369,Paratha,241,510,20.6,52.9,11.0,veg,breakfast
+370,Paneer,87,104,25.2,56.1,10.6,non-veg,dinner
+371,Apple,293,201,13.8,38.4,11.1,veg,breakfast
+372,Curd,84,271,19.9,15.7,3.3,veg,breakfast
+373,Dosa,294,455,17.8,19.0,19.4,veg,dinner
+374,Banana,102,99,25.3,69.5,16.6,veg,breakfast
+375,Chicken Curry,83,162,27.5,17.4,12.5,veg,lunch
+376,Pulao,289,428,21.8,19.7,15.9,non-veg,breakfast
+377,Paratha,293,427,27.9,30.0,14.4,veg,dinner
+378,Chapati,203,154,26.0,31.0,16.9,veg,breakfast
+379,Chapati,240,98,5.0,41.0,18.0,veg,breakfast
+380,Dosa,86,297,3.6,46.6,4.2,non-veg,lunch
+381,Paneer,156,598,23.6,43.9,4.4,veg,breakfast
+382,Rajma,173,531,28.8,22.1,6.5,veg,lunch
+383,Ghee,51,180,4.9,39.4,3.3,veg,breakfast
+384,Chicken Curry,213,422,9.8,22.8,10.5,veg,lunch
+385,Ghee,154,234,25.2,53.6,15.4,veg,breakfast
+386,Pulao,161,440,5.6,14.9,5.2,veg,lunch
+387,Upma,143,178,27.8,22.5,15.3,non-veg,breakfast
+388,Banana,168,443,11.3,31.6,14.5,veg,dinner
+389,Banana,253,237,25.5,50.9,17.8,non-veg,dinner
+390,Poha,201,493,17.6,17.3,16.0,veg,dinner
+391,Apple,207,550,25.6,23.1,11.8,veg,breakfast
+392,Ghee,201,412,5.5,26.9,7.2,veg,dinner
+393,Paneer,94,80,20.0,66.8,16.1,veg,lunch
+394,Chicken Curry,264,472,29.4,13.8,11.0,veg,breakfast
+395,Dal,294,553,19.5,61.8,13.8,veg,breakfast
+396,Ghee,260,155,9.2,26.5,3.0,veg,dinner
+397,Apple,181,421,23.9,15.6,7.3,veg,breakfast
+398,Biryani,209,318,13.0,17.9,3.9,veg,breakfast
+399,Chicken Curry,70,207,16.1,26.6,2.6,veg,lunch
+400,Fish Fry,101,161,9.8,14.4,17.6,veg,lunch
+401,Rice,260,426,9.5,15.3,14.4,veg,lunch
+402,Paneer,140,204,26.5,16.5,13.4,veg,breakfast
+403,Banana,266,184,9.1,24.1,3.5,non-veg,lunch
+404,Rajma,287,358,23.5,50.7,9.0,veg,dinner
+405,Chole,74,141,4.0,54.3,19.8,veg,lunch
+406,Curd,229,346,22.4,57.3,16.1,veg,dinner
+407,Upma,219,99,10.4,10.8,18.8,veg,dinner
+408,Poha,134,148,15.3,68.0,13.8,veg,breakfast
+409,Idli,290,451,29.3,61.9,13.4,veg,lunch
+410,Chicken Curry,153,219,5.4,17.7,5.9,veg,lunch
+411,Egg Omelette,69,138,5.1,11.0,7.1,veg,breakfast
+412,Egg Omelette,97,330,19.2,47.8,15.3,veg,dinner
+413,Fish Fry,75,407,6.3,61.3,2.6,veg,breakfast
+414,Biryani,161,367,26.5,63.5,12.2,veg,breakfast
+415,Chole,269,350,25.5,65.9,3.8,non-veg,dinner
+416,Paratha,71,198,16.7,17.3,6.0,veg,breakfast
+417,Pulao,263,115,22.7,10.9,4.1,veg,breakfast
+418,Egg Omelette,105,161,4.0,66.5,19.3,veg,breakfast
+419,Ghee,59,497,4.5,69.8,1.6,veg,dinner
+420,Rice,256,368,25.7,49.6,14.3,non-veg,dinner
+421,Rice,148,580,3.8,16.3,10.0,veg,breakfast
+422,Rajma,255,98,20.7,68.7,13.8,non-veg,lunch
+423,Ghee,280,211,27.5,31.9,12.7,veg,lunch
+424,Chole,255,445,14.1,37.2,5.4,veg,breakfast
+425,Rajma,89,250,19.2,54.1,13.4,veg,lunch
+426,Dosa,158,404,22.9,31.8,14.1,veg,breakfast
+427,Paratha,293,116,20.8,50.7,6.2,veg,dinner
+428,Rice,172,457,27.1,42.9,1.7,veg,breakfast
+429,Dosa,112,321,7.7,53.6,8.3,veg,dinner
+430,Egg Omelette,69,565,22.9,43.3,5.4,veg,breakfast
+431,Dosa,170,85,15.9,45.7,9.6,veg,lunch
+432,Curd,108,489,26.1,31.3,11.4,veg,dinner
+433,Upma,152,408,25.3,65.0,17.8,veg,lunch
+434,Curd,243,158,24.1,39.3,1.2,veg,breakfast
+435,Egg Omelette,138,521,18.0,50.2,8.4,veg,dinner
+436,Dosa,158,523,21.4,30.4,13.0,veg,lunch
+437,Chapati,280,307,11.8,13.4,7.3,veg,dinner
+438,Idli,175,218,20.7,17.5,8.7,non-veg,lunch
+439,Dal,59,185,26.5,44.9,2.6,veg,breakfast
+440,Curd,228,216,2.0,24.6,11.4,veg,lunch
+441,Dal,229,88,25.8,53.0,14.1,veg,dinner
+442,Rice,129,106,18.0,51.1,11.5,veg,dinner
+443,Idli,258,489,2.7,52.8,14.9,non-veg,dinner
+444,Dosa,141,407,21.3,64.6,8.8,non-veg,dinner
+445,Rice,296,141,7.7,47.2,16.4,veg,breakfast
+446,Dosa,132,520,14.8,31.2,9.9,veg,breakfast
+447,Pulao,99,560,19.7,63.1,7.2,non-veg,dinner
+448,Rajma,250,589,20.2,63.1,6.5,veg,dinner
+449,Pulao,139,567,11.8,47.7,1.8,veg,lunch
+450,Curd,134,551,21.3,46.4,17.3,veg,dinner
+451,Banana,257,310,5.5,13.0,4.9,veg,dinner
+452,Chapati,121,474,23.2,14.8,11.3,veg,breakfast
+453,Rice,160,533,26.2,38.8,4.8,veg,breakfast
+454,Rice,77,355,22.5,52.4,10.5,veg,breakfast
+455,Apple,284,156,23.7,15.3,11.9,veg,lunch
+456,Fish Fry,201,327,20.6,56.5,7.4,veg,lunch
+457,Dal,101,109,21.8,16.2,2.4,veg,lunch
+458,Dal,263,459,29.3,66.6,18.0,veg,breakfast
+459,Egg Omelette,240,286,11.8,52.7,7.2,veg,lunch
+460,Rajma,81,197,19.4,64.4,16.6,veg,lunch
+461,Pulao,172,190,17.8,58.2,19.7,veg,dinner
+462,Banana,55,424,5.4,34.4,15.0,non-veg,lunch
+463,Curd,149,377,24.8,56.7,4.3,veg,dinner
+464,Curd,152,127,22.2,67.0,14.0,veg,lunch
+465,Chole,266,202,19.9,53.4,1.6,non-veg,dinner
+466,Chole,233,413,16.6,32.7,17.7,veg,lunch
+467,Poha,209,356,16.7,37.8,3.7,veg,dinner
+468,Pulao,79,271,3.3,16.4,6.0,veg,dinner
+469,Pulao,54,444,14.7,48.2,18.7,veg,lunch
+470,Chicken Curry,251,350,20.2,46.2,8.8,veg,dinner
+471,Poha,298,109,18.9,10.3,16.4,non-veg,lunch
+472,Chole,107,138,10.2,46.3,8.7,veg,lunch
+473,Apple,270,167,11.0,61.2,10.4,veg,dinner
+474,Fish Fry,224,545,23.3,59.0,17.1,non-veg,breakfast
+475,Rajma,113,164,27.0,40.5,1.7,veg,dinner
+476,Rajma,194,576,12.7,43.7,15.4,veg,dinner
+477,Dal,108,273,14.1,30.2,18.7,veg,dinner
+478,Apple,194,104,25.0,31.9,12.9,veg,breakfast
+479,Paneer,276,238,14.6,16.0,6.9,veg,breakfast
+480,Biryani,265,96,16.5,28.5,10.7,non-veg,dinner
+481,Upma,141,498,22.4,10.8,16.3,veg,lunch
+482,Apple,241,572,27.6,35.9,15.3,veg,lunch
+483,Biryani,67,382,12.2,38.3,15.5,veg,breakfast
+484,Egg Omelette,166,539,10.7,59.9,9.5,veg,lunch
+485,Paratha,285,483,21.6,46.0,4.5,veg,lunch
+486,Pulao,93,240,29.4,27.0,17.0,veg,dinner
+487,Idli,298,331,23.7,24.0,16.2,veg,lunch
+488,Egg Omelette,61,436,15.4,37.8,12.6,veg,breakfast
+489,Dosa,269,544,27.5,48.9,8.7,veg,lunch
+490,Ghee,206,276,24.9,60.4,17.9,non-veg,breakfast
+491,Fish Fry,91,126,22.0,46.8,13.1,veg,lunch
+492,Chicken Curry,154,132,14.8,52.3,11.8,veg,lunch
+493,Dosa,145,508,8.6,29.1,9.2,veg,lunch
+494,Upma,180,387,4.7,20.9,7.3,non-veg,breakfast
+495,Paneer,132,288,6.6,24.4,13.8,veg,breakfast
+496,Idli,57,316,22.8,17.1,14.6,veg,lunch
+497,Chapati,82,356,14.8,10.9,17.4,non-veg,breakfast
+498,Chapati,118,285,11.1,12.8,19.1,veg,dinner
+499,Pulao,226,334,25.0,31.3,17.9,non-veg,dinner
+500,Ghee,100,255,7.5,61.2,11.7,veg,lunch
+501,Fish Fry,96,376,28.7,56.6,17.4,veg,breakfast
+502,Banana,203,373,3.7,69.1,14.3,veg,lunch
+503,Banana,197,521,11.7,56.9,17.5,veg,breakfast
+504,Poha,247,364,20.5,55.6,2.5,non-veg,dinner
+505,Pulao,57,100,17.2,25.1,14.9,veg,dinner
+506,Upma,215,453,16.1,39.6,14.3,veg,lunch
+507,Paratha,173,572,20.8,22.8,8.4,veg,dinner
+508,Pulao,209,186,29.5,66.3,10.0,veg,breakfast
+509,Upma,160,127,26.2,39.2,10.7,veg,breakfast
+510,Fish Fry,204,582,16.0,64.3,15.7,veg,lunch
+511,Paneer,56,161,27.7,59.2,8.5,veg,breakfast
+512,Rajma,231,96,21.8,42.5,14.9,veg,lunch
+513,Chicken Curry,106,451,3.9,32.3,18.0,veg,lunch
+514,Chapati,128,576,11.6,55.3,7.5,veg,dinner
+515,Curd,151,445,7.8,30.5,16.1,non-veg,lunch
+516,Fish Fry,294,165,29.6,44.1,8.6,veg,lunch
+517,Fish Fry,89,171,14.2,45.2,5.4,veg,breakfast
+518,Poha,101,167,28.8,19.0,1.1,veg,breakfast
+519,Upma,80,492,27.3,61.9,17.4,veg,dinner
+520,Poha,87,488,24.6,66.7,5.8,veg,breakfast
+521,Ghee,80,399,6.6,26.3,6.4,veg,breakfast
+522,Pulao,253,346,21.9,26.7,6.2,non-veg,lunch
+523,Dal,151,394,22.7,14.2,5.9,veg,dinner
+524,Pulao,290,237,20.9,50.9,16.0,veg,breakfast
+525,Paratha,283,308,23.7,50.7,19.3,non-veg,dinner
+526,Poha,272,337,2.9,24.3,10.0,non-veg,dinner
+527,Chicken Curry,67,144,21.9,21.7,3.8,veg,lunch
+528,Poha,205,451,18.0,24.0,1.7,veg,lunch
+529,Paratha,233,342,21.8,28.8,16.3,veg,breakfast
+530,Fish Fry,231,474,3.6,36.6,11.8,veg,lunch
+531,Egg Omelette,192,365,28.9,55.8,6.4,veg,breakfast
+532,Dosa,109,587,29.4,46.8,4.0,veg,dinner
+533,Apple,100,290,18.4,22.8,4.6,veg,lunch
+534,Ghee,65,233,22.5,69.0,7.6,veg,lunch
+535,Banana,298,297,18.5,16.6,17.9,veg,lunch
+536,Chicken Curry,252,518,14.3,42.7,12.3,veg,lunch
+537,Apple,176,454,2.2,64.2,17.6,veg,breakfast
+538,Dal,296,292,6.0,48.4,6.8,non-veg,lunch
+539,Paratha,114,127,28.0,58.5,11.5,veg,lunch
+540,Egg Omelette,153,117,21.9,55.9,14.1,non-veg,dinner
+541,Chicken Curry,96,368,20.1,23.8,12.9,non-veg,lunch
+542,Banana,252,127,20.0,65.5,17.6,veg,lunch
+543,Rice,125,247,27.6,49.3,9.3,non-veg,dinner
+544,Egg Omelette,150,109,11.7,25.1,1.1,veg,breakfast
+545,Upma,277,321,24.8,66.8,18.3,veg,lunch
+546,Biryani,269,418,12.9,39.3,11.2,veg,dinner
+547,Idli,188,254,18.2,26.3,12.7,veg,lunch
+548,Dosa,145,146,5.5,29.6,18.4,veg,lunch
+549,Chicken Curry,119,499,16.7,56.0,18.7,veg,lunch
+550,Dosa,101,594,19.4,59.3,1.7,veg,breakfast
+551,Poha,58,281,18.0,11.0,2.7,veg,dinner
+552,Dosa,230,470,24.3,62.4,16.6,non-veg,dinner
+553,Chapati,163,524,4.8,62.2,5.1,veg,dinner
+554,Dosa,195,304,13.8,43.8,17.4,veg,dinner
+555,Pulao,129,559,26.6,63.3,15.2,veg,breakfast
+556,Egg Omelette,179,515,14.6,29.7,8.6,veg,breakfast
+557,Rajma,193,599,7.4,38.5,13.7,veg,breakfast
+558,Banana,108,597,18.7,66.2,20.0,non-veg,breakfast
+559,Ghee,74,416,14.9,32.1,16.8,veg,dinner
+560,Fish Fry,294,166,18.4,30.3,17.7,veg,dinner
+561,Chapati,139,373,19.4,59.5,19.9,veg,breakfast
+562,Fish Fry,220,232,6.3,21.8,6.6,veg,dinner
+563,Upma,145,545,15.2,16.2,9.3,veg,lunch
+564,Poha,212,89,27.5,62.6,17.5,veg,breakfast
+565,Chole,263,504,12.3,58.4,4.4,veg,lunch
+566,Apple,105,216,4.1,67.2,12.9,non-veg,dinner
+567,Rice,100,188,29.1,41.6,16.6,veg,breakfast
+568,Dosa,247,551,11.8,26.2,15.2,non-veg,lunch
+569,Paneer,83,339,26.9,57.8,15.5,non-veg,dinner
+570,Curd,168,175,25.7,42.0,1.6,veg,breakfast
+571,Biryani,59,190,3.8,67.2,7.3,veg,dinner
+572,Rajma,168,323,9.4,13.6,7.7,veg,breakfast
+573,Paneer,106,120,20.4,16.5,15.0,veg,breakfast
+574,Chapati,251,491,10.3,13.8,14.4,veg,breakfast
+575,Upma,188,104,25.5,22.7,7.4,veg,dinner
+576,Curd,298,478,20.5,46.5,12.9,veg,dinner
+577,Ghee,295,411,25.4,32.6,6.2,veg,breakfast
+578,Biryani,234,563,25.0,57.1,9.2,veg,dinner
+579,Banana,89,421,4.6,69.8,7.0,non-veg,dinner
+580,Banana,284,558,19.9,16.1,5.1,veg,dinner
+581,Rice,69,189,19.5,16.6,12.7,veg,breakfast
+582,Banana,234,299,26.8,11.9,6.3,veg,lunch
+583,Dal,192,472,9.0,13.8,4.4,veg,dinner
+584,Rajma,251,253,19.6,54.2,6.5,non-veg,breakfast
+585,Ghee,197,480,10.4,63.3,13.8,veg,dinner
+586,Pulao,284,454,17.0,64.2,10.2,veg,lunch
+587,Paneer,297,415,9.4,38.7,8.6,veg,lunch
+588,Curd,65,143,2.1,61.0,13.3,veg,lunch
+589,Pulao,164,556,26.5,64.0,5.1,veg,lunch
+590,Upma,234,228,22.5,38.2,17.6,veg,dinner
+591,Dal,268,402,15.1,62.6,3.4,veg,dinner
+592,Dosa,227,465,10.2,34.8,12.2,veg,breakfast
+593,Biryani,113,472,4.3,44.1,5.2,non-veg,breakfast
+594,Apple,126,191,6.7,10.5,3.4,veg,lunch
+595,Curd,232,303,26.5,26.6,19.8,veg,lunch
+596,Chicken Curry,104,432,18.4,39.8,10.8,veg,breakfast
+597,Curd,276,232,23.9,23.9,6.2,non-veg,lunch
+598,Curd,114,208,22.7,24.7,4.5,veg,lunch
+599,Chapati,75,435,23.7,29.1,15.1,non-veg,breakfast
+600,Egg Omelette,126,434,4.5,45.8,4.7,veg,breakfast
+601,Idli,192,473,7.5,58.2,1.8,veg,breakfast
+602,Poha,264,223,18.3,67.3,10.6,veg,dinner
+603,Ghee,54,465,11.1,63.6,1.4,veg,dinner
+604,Curd,196,147,25.9,49.6,7.1,veg,lunch
+605,Chapati,72,504,10.4,43.4,1.8,veg,breakfast
+606,Upma,106,283,7.1,43.2,10.0,veg,lunch
+607,Chapati,273,197,15.3,67.0,13.1,veg,breakfast
+608,Banana,156,202,5.8,43.2,1.1,veg,lunch
+609,Banana,89,454,6.1,45.0,5.2,veg,breakfast
+610,Egg Omelette,103,129,10.9,14.9,14.0,veg,breakfast
+611,Paneer,86,485,12.7,27.2,4.1,non-veg,dinner
+612,Paneer,139,268,15.6,32.4,2.7,veg,dinner
+613,Dal,62,523,2.9,52.5,18.7,veg,breakfast
+614,Paratha,72,96,29.8,59.0,4.0,veg,lunch
+615,Pulao,189,407,9.0,12.4,17.1,veg,dinner
+616,Ghee,95,481,8.1,31.3,19.7,veg,dinner
+617,Biryani,138,102,13.8,24.2,9.9,veg,lunch
+618,Chapati,282,148,6.4,57.8,2.3,veg,breakfast
+619,Paratha,274,316,6.4,65.6,8.4,veg,breakfast
+620,Paneer,103,311,28.1,68.0,17.2,veg,breakfast
+621,Rajma,102,534,3.2,24.0,18.8,non-veg,dinner
+622,Pulao,96,338,8.0,68.4,5.2,veg,dinner
+623,Pulao,224,485,10.2,43.3,2.0,veg,dinner
+624,Egg Omelette,92,177,19.5,65.1,8.3,veg,lunch
+625,Paratha,163,291,17.2,14.5,11.8,veg,lunch
+626,Rice,179,340,19.4,10.9,8.4,veg,dinner
+627,Paneer,205,309,4.1,18.4,13.1,veg,dinner
+628,Fish Fry,299,224,21.7,67.7,18.5,veg,dinner
+629,Pulao,143,378,12.7,69.5,14.4,veg,breakfast
+630,Chapati,192,230,19.2,51.9,5.2,veg,lunch
+631,Poha,102,94,14.2,49.0,9.0,veg,breakfast
+632,Ghee,158,271,28.3,62.9,16.5,veg,lunch
+633,Upma,187,241,28.0,59.7,15.8,veg,dinner
+634,Apple,277,244,27.3,42.8,14.6,veg,breakfast
+635,Chapati,275,226,12.7,29.0,7.3,non-veg,breakfast
+636,Rice,235,226,10.3,56.9,11.7,veg,breakfast
+637,Paneer,283,407,19.0,56.5,8.4,veg,dinner
+638,Fish Fry,92,404,10.2,31.2,10.3,veg,breakfast
+639,Chapati,262,458,17.8,16.2,1.5,veg,dinner
+640,Biryani,220,135,11.4,62.1,16.3,veg,lunch
+641,Idli,211,150,25.5,18.9,6.7,veg,dinner
+642,Rice,52,217,20.6,27.4,16.4,veg,lunch
+643,Rajma,71,83,27.1,31.4,4.0,non-veg,dinner
+644,Upma,290,474,24.4,11.6,17.7,veg,breakfast
+645,Chicken Curry,115,357,13.3,58.2,6.6,veg,breakfast
+646,Chole,155,441,25.7,29.0,14.2,veg,dinner
+647,Banana,283,257,19.4,51.7,12.8,veg,lunch
+648,Ghee,176,516,9.4,47.6,3.1,veg,dinner
+649,Egg Omelette,149,411,29.4,53.3,9.8,veg,dinner
+650,Rajma,109,262,15.9,33.6,14.2,non-veg,breakfast
+651,Banana,150,542,28.9,61.9,10.5,veg,lunch
+652,Idli,227,533,14.5,17.1,5.5,veg,lunch
+653,Paratha,204,258,12.0,18.1,9.5,veg,dinner
+654,Dosa,238,515,4.3,18.2,11.7,veg,breakfast
+655,Chapati,244,124,20.2,55.4,18.1,non-veg,dinner
+656,Paratha,253,360,12.5,22.2,4.7,veg,breakfast
+657,Biryani,74,381,26.3,20.7,18.2,veg,dinner
+658,Fish Fry,191,477,15.6,65.4,15.2,veg,breakfast
+659,Apple,227,238,11.9,53.3,6.0,veg,breakfast
+660,Idli,294,496,11.7,12.6,2.3,non-veg,lunch
+661,Fish Fry,255,418,17.5,62.7,18.0,non-veg,lunch
+662,Chapati,234,335,10.1,57.5,6.1,veg,dinner
+663,Poha,290,373,13.2,11.3,2.3,veg,lunch
+664,Poha,95,401,24.9,28.0,10.5,veg,lunch
+665,Dal,219,90,15.5,22.5,19.7,veg,dinner
+666,Dal,274,572,9.4,60.5,14.0,veg,breakfast
+667,Upma,104,97,3.7,36.1,9.9,veg,breakfast
+668,Apple,103,279,13.9,39.1,16.9,veg,lunch
+669,Egg Omelette,99,449,18.3,64.9,2.1,non-veg,breakfast
+670,Ghee,104,522,22.2,34.3,5.9,veg,lunch
+671,Biryani,52,372,24.4,15.8,4.3,veg,dinner
+672,Rajma,158,458,13.4,16.4,3.0,veg,breakfast
+673,Pulao,146,335,14.6,44.8,12.9,veg,dinner
+674,Apple,86,127,17.9,21.6,14.1,veg,breakfast
+675,Ghee,124,83,21.6,22.9,19.7,veg,breakfast
+676,Pulao,185,465,24.0,35.6,2.3,veg,dinner
+677,Rajma,296,593,19.1,64.6,19.0,veg,lunch
+678,Poha,163,566,20.1,67.9,1.2,veg,lunch
+679,Curd,253,545,13.1,55.3,16.4,veg,dinner
+680,Rice,139,531,29.5,15.6,12.5,veg,dinner
+681,Banana,51,117,4.2,29.5,7.2,veg,breakfast
+682,Ghee,192,165,18.6,38.0,1.7,veg,dinner
+683,Rice,198,411,20.7,52.6,6.9,veg,lunch
+684,Chicken Curry,73,542,12.6,66.7,10.4,veg,dinner
+685,Biryani,85,502,3.7,66.0,11.7,veg,breakfast
+686,Curd,298,104,21.9,44.5,13.4,veg,dinner
+687,Egg Omelette,152,396,14.9,15.1,19.2,veg,dinner
+688,Rice,262,419,29.3,68.4,4.8,veg,breakfast
+689,Rajma,236,243,14.1,57.3,3.1,veg,dinner
+690,Egg Omelette,268,197,24.3,68.4,1.9,veg,dinner
+691,Poha,71,548,12.7,51.5,17.5,veg,lunch
+692,Chole,134,125,13.8,16.5,6.5,veg,dinner
+693,Curd,146,194,11.7,38.5,17.1,non-veg,lunch
+694,Upma,80,287,10.4,36.4,4.2,veg,lunch
+695,Pulao,186,573,12.7,49.4,19.9,veg,breakfast
+696,Pulao,104,87,28.2,43.1,14.8,veg,dinner
+697,Apple,73,510,2.6,57.4,9.5,veg,breakfast
+698,Curd,61,388,13.4,28.7,15.2,veg,lunch
+699,Paratha,51,452,5.5,37.3,11.1,veg,breakfast
+700,Banana,193,578,26.1,52.9,6.3,veg,lunch
+701,Poha,131,92,21.7,28.6,15.5,veg,dinner
+702,Banana,122,229,24.5,51.8,10.6,non-veg,breakfast
+703,Rajma,221,313,4.5,60.6,10.7,non-veg,dinner
+704,Egg Omelette,133,203,23.7,29.9,16.7,veg,dinner
+705,Chicken Curry,245,492,7.5,68.9,9.0,veg,lunch
+706,Paratha,61,576,5.0,32.8,16.3,non-veg,lunch
+707,Paratha,193,154,27.3,40.8,14.9,non-veg,breakfast
+708,Rice,291,554,23.6,60.8,14.7,veg,breakfast
+709,Chapati,195,210,3.6,42.6,13.6,veg,breakfast
+710,Curd,268,206,12.9,62.8,4.3,veg,breakfast
+711,Dosa,131,488,6.6,33.3,1.6,veg,breakfast
+712,Apple,190,149,15.8,62.5,15.2,veg,lunch
+713,Poha,202,367,3.5,50.5,3.0,veg,breakfast
+714,Biryani,72,260,22.3,56.2,4.3,veg,breakfast
+715,Chole,82,433,18.8,29.2,12.4,veg,lunch
+716,Rajma,69,147,19.9,22.3,6.5,veg,dinner
+717,Paratha,57,496,3.2,63.3,8.5,veg,dinner
+718,Pulao,208,496,17.7,63.9,15.5,veg,lunch
+719,Pulao,109,391,23.3,21.4,19.3,veg,breakfast
+720,Fish Fry,190,383,15.2,28.7,17.8,non-veg,lunch
+721,Rice,263,300,24.9,15.9,17.6,veg,dinner
+722,Upma,202,478,17.1,56.2,11.7,veg,dinner
+723,Curd,255,259,2.4,51.2,3.9,veg,breakfast
+724,Paneer,264,200,19.6,21.1,16.4,veg,lunch
+725,Rajma,247,177,13.0,26.7,13.6,veg,lunch
+726,Rice,293,148,2.1,26.7,17.9,veg,dinner
+727,Egg Omelette,200,459,29.4,69.8,9.3,non-veg,lunch
+728,Rajma,173,114,18.4,40.4,7.5,non-veg,breakfast
+729,Banana,163,120,10.6,14.4,20.0,veg,dinner
+730,Paneer,110,403,29.3,32.3,8.7,veg,dinner
+731,Apple,275,387,27.7,35.0,15.8,veg,lunch
+732,Idli,129,120,5.5,68.1,12.5,veg,breakfast
+733,Rajma,245,310,6.3,33.8,7.7,veg,dinner
+734,Biryani,52,512,14.8,26.1,11.7,non-veg,breakfast
+735,Chicken Curry,184,504,17.6,44.8,5.5,veg,breakfast
+736,Rice,126,83,21.9,11.7,5.2,non-veg,dinner
+737,Apple,88,142,13.1,49.0,7.8,veg,lunch
+738,Pulao,259,378,17.4,38.5,17.9,non-veg,breakfast
+739,Apple,209,343,4.8,64.0,15.4,veg,lunch
+740,Paneer,196,376,22.9,14.1,12.7,veg,breakfast
+741,Egg Omelette,160,145,27.6,67.5,3.1,veg,lunch
+742,Dosa,235,108,21.1,35.4,18.8,veg,breakfast
+743,Rice,180,217,3.6,54.5,9.2,veg,dinner
+744,Fish Fry,147,552,12.3,23.9,18.8,non-veg,lunch
+745,Curd,106,319,2.6,57.8,18.0,non-veg,lunch
+746,Chicken Curry,172,153,29.0,60.8,6.9,veg,breakfast
+747,Rajma,106,274,4.9,35.8,1.5,veg,dinner
+748,Chicken Curry,94,582,26.3,49.8,5.4,veg,dinner
+749,Rajma,206,315,3.4,42.9,7.7,non-veg,breakfast
+750,Pulao,108,111,7.4,30.9,1.2,veg,lunch
+751,Chapati,164,118,4.7,35.9,6.0,veg,lunch
+752,Fish Fry,67,227,21.5,51.0,19.8,non-veg,breakfast
+753,Ghee,133,272,23.7,33.0,3.6,veg,dinner
+754,Biryani,95,100,25.5,16.0,4.9,veg,lunch
+755,Idli,133,527,11.7,53.4,12.5,veg,dinner
+756,Paratha,223,570,20.4,25.1,18.9,veg,lunch
+757,Rajma,65,434,27.5,18.4,3.1,non-veg,lunch
+758,Curd,283,211,13.4,17.6,7.9,veg,breakfast
+759,Biryani,93,404,25.4,43.0,2.2,veg,dinner
+760,Paneer,213,482,29.6,22.5,1.5,veg,dinner
+761,Apple,196,393,19.0,22.6,19.2,veg,lunch
+762,Chole,170,104,28.2,55.4,12.6,veg,breakfast
+763,Curd,274,223,28.7,30.7,18.5,veg,lunch
+764,Dosa,221,483,21.8,25.2,7.8,veg,breakfast
+765,Fish Fry,267,580,7.1,40.6,6.7,veg,breakfast
+766,Fish Fry,293,562,15.4,52.4,2.6,veg,breakfast
+767,Paneer,199,279,23.8,55.0,16.2,veg,dinner
+768,Curd,118,599,9.2,68.7,1.8,veg,dinner
+769,Rajma,74,270,3.9,43.2,9.0,veg,dinner
+770,Poha,185,568,5.6,12.6,14.9,non-veg,breakfast
+771,Chapati,90,296,6.2,30.3,12.8,veg,dinner
+772,Fish Fry,147,87,25.0,28.2,7.3,non-veg,breakfast
+773,Chicken Curry,189,100,3.7,35.0,3.1,non-veg,lunch
+774,Fish Fry,251,571,21.7,35.3,5.7,non-veg,lunch
+775,Paratha,158,211,5.5,41.9,17.5,veg,lunch
+776,Rice,299,151,5.7,21.8,16.7,veg,dinner
+777,Egg Omelette,226,403,21.2,17.4,14.5,non-veg,breakfast
+778,Chicken Curry,281,240,8.0,31.5,18.3,veg,dinner
+779,Egg Omelette,266,397,12.2,60.6,7.6,veg,lunch
+780,Chapati,106,581,23.5,17.6,17.8,non-veg,breakfast
+781,Rice,97,176,3.2,22.3,11.8,non-veg,dinner
+782,Upma,165,399,28.8,30.2,10.7,veg,breakfast
+783,Paneer,179,566,25.7,16.3,18.1,veg,dinner
+784,Chapati,59,490,3.9,57.8,7.9,veg,breakfast
+785,Pulao,198,85,12.3,68.0,9.1,veg,lunch
+786,Idli,296,365,28.2,37.1,3.2,veg,dinner
+787,Rice,235,277,9.3,59.9,1.2,veg,breakfast
+788,Apple,171,433,18.1,32.0,1.9,non-veg,dinner
+789,Rice,124,589,3.9,69.1,7.3,veg,dinner
+790,Chole,269,494,21.0,10.3,17.4,veg,breakfast
+791,Ghee,142,86,4.8,38.6,5.4,veg,lunch
+792,Idli,217,271,2.4,50.3,17.0,veg,lunch
+793,Egg Omelette,120,550,12.3,38.4,8.4,veg,dinner
+794,Rajma,90,450,19.8,31.2,19.9,veg,breakfast
+795,Apple,104,380,10.9,58.5,14.6,veg,dinner
+796,Apple,215,428,14.5,55.6,5.0,veg,dinner
+797,Chole,101,547,3.3,25.3,12.7,veg,lunch
+798,Dal,211,298,13.4,46.0,15.5,veg,lunch
+799,Ghee,264,356,3.4,36.1,15.2,veg,breakfast
+800,Upma,188,195,14.7,15.7,19.1,veg,dinner
+801,Fish Fry,159,419,28.1,24.6,14.0,veg,lunch
+802,Banana,220,173,27.9,30.3,7.1,veg,dinner
+803,Poha,74,305,25.3,41.3,6.2,veg,breakfast
+804,Paratha,240,572,24.6,43.7,2.5,non-veg,dinner
+805,Rice,52,473,9.3,48.6,11.3,veg,lunch
+806,Fish Fry,119,466,15.5,25.9,2.4,non-veg,breakfast
+807,Rajma,53,318,6.8,32.9,9.0,non-veg,breakfast
+808,Apple,141,156,22.0,45.4,19.2,veg,dinner
+809,Paratha,82,502,27.8,26.5,1.1,veg,dinner
+810,Chapati,194,285,12.3,31.9,9.3,non-veg,breakfast
+811,Chicken Curry,278,248,4.9,46.5,4.5,veg,dinner
+812,Paratha,192,293,25.3,64.0,6.4,veg,dinner
+813,Chapati,137,303,27.2,53.0,2.1,veg,dinner
+814,Poha,138,200,22.8,43.2,2.4,veg,dinner
+815,Rajma,192,394,24.7,14.2,13.4,veg,lunch
+816,Upma,176,523,8.5,54.1,17.3,veg,dinner
+817,Curd,79,433,23.4,50.6,13.5,non-veg,lunch
+818,Chapati,97,432,17.9,60.3,2.9,veg,lunch
+819,Dal,253,226,13.8,38.6,18.0,veg,breakfast
+820,Dal,58,383,18.0,41.0,16.8,veg,breakfast
+821,Upma,286,332,19.2,18.9,8.9,veg,breakfast
+822,Ghee,129,84,11.0,57.9,13.7,veg,breakfast
+823,Biryani,280,153,13.2,56.9,7.3,non-veg,lunch
+824,Pulao,60,388,19.2,26.1,10.1,veg,dinner
+825,Chicken Curry,82,179,16.1,48.2,4.6,veg,lunch
+826,Chapati,212,482,22.7,65.1,3.6,veg,lunch
+827,Chole,259,113,29.3,45.3,18.0,veg,dinner
+828,Paneer,192,498,6.4,67.2,8.2,veg,breakfast
+829,Poha,196,237,9.7,25.4,6.5,veg,dinner
+830,Paratha,128,150,11.9,21.9,1.4,veg,breakfast
+831,Rajma,289,332,14.5,30.6,18.3,veg,dinner
+832,Pulao,266,560,7.3,26.4,2.1,veg,dinner
+833,Chicken Curry,276,472,13.7,61.4,11.1,veg,dinner
+834,Curd,114,577,13.3,16.5,4.1,veg,breakfast
+835,Dal,174,451,4.9,39.2,16.0,veg,dinner
+836,Poha,195,433,17.7,54.6,1.1,veg,dinner
+837,Dal,184,289,14.8,31.0,5.6,veg,dinner
+838,Idli,187,442,20.7,62.0,11.5,veg,lunch
+839,Egg Omelette,97,577,7.8,68.9,14.1,veg,lunch
+840,Egg Omelette,110,277,18.2,28.7,4.8,veg,lunch
+841,Idli,99,159,16.6,14.8,7.8,veg,breakfast
+842,Egg Omelette,113,483,20.8,14.0,2.7,veg,lunch
+843,Dosa,191,567,14.5,37.4,10.7,veg,breakfast
+844,Rice,138,406,20.6,60.9,10.4,veg,breakfast
+845,Banana,267,285,17.0,54.0,16.9,veg,breakfast
+846,Dal,252,241,24.3,44.4,16.7,veg,lunch
+847,Chicken Curry,53,352,3.4,53.9,11.8,non-veg,breakfast
+848,Egg Omelette,165,409,18.4,29.0,3.2,veg,breakfast
+849,Paneer,285,530,16.3,67.0,4.4,veg,lunch
+850,Chapati,184,159,21.3,35.2,5.7,veg,dinner
+851,Rajma,149,208,17.3,23.0,15.0,non-veg,dinner
+852,Chicken Curry,189,231,23.3,52.7,9.2,veg,dinner
+853,Paratha,227,165,8.6,34.3,3.4,non-veg,dinner
+854,Upma,189,104,20.2,43.2,16.4,veg,lunch
+855,Upma,140,98,18.4,53.1,7.1,non-veg,dinner
+856,Ghee,135,248,25.4,62.0,2.9,veg,dinner
+857,Banana,261,278,4.5,56.4,13.9,veg,lunch
+858,Biryani,60,96,19.3,50.2,16.6,veg,lunch
+859,Banana,215,488,27.7,14.3,2.6,veg,breakfast
+860,Chole,112,97,6.4,46.4,15.6,veg,lunch
+861,Fish Fry,277,421,11.5,40.1,17.9,non-veg,lunch
+862,Chapati,179,355,23.6,57.4,4.5,non-veg,lunch
+863,Idli,71,496,28.3,19.7,19.8,veg,breakfast
+864,Dal,238,387,22.9,15.4,18.8,non-veg,dinner
+865,Pulao,202,444,13.3,39.3,12.3,veg,dinner
+866,Idli,94,315,21.8,55.5,10.1,veg,lunch
+867,Biryani,158,596,14.6,61.5,10.1,veg,dinner
+868,Dal,159,184,6.6,11.2,9.0,non-veg,breakfast
+869,Dosa,248,139,5.5,66.0,13.4,veg,breakfast
+870,Rajma,64,568,16.9,50.0,19.6,veg,dinner
+871,Banana,80,586,13.7,59.8,12.0,veg,lunch
+872,Ghee,71,424,27.2,10.3,9.0,veg,dinner
+873,Dal,64,240,14.8,55.3,14.7,veg,dinner
+874,Apple,161,504,26.4,53.7,18.7,veg,dinner
+875,Rajma,149,488,7.0,20.7,19.9,veg,dinner
+876,Rajma,108,498,21.1,67.0,9.8,non-veg,lunch
+877,Dal,113,236,21.2,42.2,2.7,non-veg,breakfast
+878,Fish Fry,246,434,13.3,24.0,11.1,non-veg,lunch
+879,Dal,258,248,19.7,60.2,7.6,veg,dinner
+880,Egg Omelette,273,443,4.5,17.8,14.8,non-veg,dinner
+881,Paratha,106,339,14.0,23.4,11.8,veg,lunch
+882,Banana,117,274,28.3,68.0,14.0,veg,dinner
+883,Ghee,251,159,18.4,17.8,15.2,veg,breakfast
+884,Paneer,53,124,10.2,44.7,13.6,veg,dinner
+885,Ghee,184,585,17.3,33.9,15.8,veg,lunch
+886,Apple,279,357,19.8,69.6,10.5,veg,lunch
+887,Curd,64,371,29.4,60.6,10.7,veg,lunch
+888,Dal,209,88,12.3,25.6,10.0,veg,lunch
+889,Chicken Curry,265,322,25.5,63.4,19.0,veg,dinner
+890,Rice,149,126,19.9,50.3,1.3,veg,breakfast
+891,Rajma,81,309,16.4,53.9,18.3,veg,breakfast
+892,Paneer,297,248,5.3,40.7,18.9,veg,lunch
+893,Fish Fry,154,160,25.6,24.6,18.9,veg,dinner
+894,Rajma,208,246,16.1,42.4,2.7,non-veg,lunch
+895,Poha,233,494,8.5,15.5,14.0,veg,dinner
+896,Paratha,221,533,23.8,15.8,5.4,non-veg,lunch
+897,Biryani,50,484,18.1,29.7,3.0,veg,lunch
+898,Rice,87,204,7.1,48.8,9.6,veg,breakfast
+899,Poha,268,440,24.3,37.3,10.4,veg,lunch
+900,Ghee,191,148,8.7,16.3,7.1,veg,lunch
+901,Idli,54,588,5.7,25.1,2.3,veg,breakfast
+902,Dal,77,539,25.4,25.1,4.7,veg,breakfast
+903,Pulao,74,168,11.8,31.9,1.4,veg,lunch
+904,Idli,64,563,8.9,42.6,5.5,veg,breakfast
+905,Paneer,227,487,22.9,27.1,11.7,non-veg,lunch
+906,Chicken Curry,96,391,19.8,57.8,18.5,non-veg,dinner
+907,Ghee,174,297,15.5,28.5,10.8,non-veg,breakfast
+908,Upma,174,598,25.7,45.0,7.2,veg,breakfast
+909,Chole,91,325,3.1,15.1,1.7,veg,breakfast
+910,Dosa,163,404,27.8,26.9,4.8,veg,breakfast
+911,Paratha,285,598,15.5,29.0,15.3,non-veg,breakfast
+912,Dal,254,335,23.4,16.5,1.1,veg,lunch
+913,Pulao,275,574,26.1,34.8,8.1,veg,breakfast
+914,Poha,101,560,22.2,14.0,9.5,veg,dinner
+915,Pulao,66,223,3.0,16.2,9.9,veg,breakfast
+916,Upma,244,253,12.2,39.6,13.9,veg,lunch
+917,Paratha,75,212,10.6,28.0,6.9,veg,lunch
+918,Rajma,65,508,7.2,62.8,5.5,veg,breakfast
+919,Egg Omelette,146,108,18.8,21.6,3.1,veg,lunch
+920,Curd,74,470,16.6,46.7,10.7,veg,breakfast
+921,Banana,125,174,7.0,32.0,6.8,veg,breakfast
+922,Dal,250,250,21.7,35.9,19.2,veg,dinner
+923,Paneer,204,82,25.8,56.9,7.6,veg,breakfast
+924,Apple,146,357,9.7,25.7,13.6,veg,breakfast
+925,Ghee,93,312,2.9,68.4,5.5,veg,lunch
+926,Dal,269,357,22.1,14.3,14.2,veg,dinner
+927,Banana,267,432,21.5,35.2,15.7,veg,breakfast
+928,Idli,118,487,22.9,16.9,8.9,non-veg,dinner
+929,Dosa,91,115,3.3,51.1,3.3,non-veg,dinner
+930,Upma,65,392,26.9,27.6,15.3,veg,breakfast
+931,Paratha,112,277,7.3,38.3,11.9,veg,dinner
+932,Fish Fry,231,563,13.4,22.0,3.8,veg,dinner
+933,Biryani,92,214,7.0,66.5,16.6,non-veg,dinner
+934,Banana,222,492,13.3,54.8,10.2,veg,breakfast
+935,Chapati,295,424,12.5,25.3,7.2,veg,dinner
+936,Chole,145,481,4.2,37.6,1.7,veg,breakfast
+937,Chole,113,401,11.0,19.9,16.1,veg,dinner
+938,Chapati,170,221,18.1,15.1,16.8,veg,dinner
+939,Dosa,52,523,29.5,54.7,19.4,non-veg,dinner
+940,Egg Omelette,236,326,14.4,45.3,5.2,veg,breakfast
+941,Idli,92,394,24.3,35.6,14.0,veg,dinner
+942,Rice,81,307,28.0,61.1,8.8,veg,dinner
+943,Chole,279,475,9.7,22.0,5.0,non-veg,breakfast
+944,Dal,218,435,27.9,16.2,16.3,non-veg,lunch
+945,Paneer,159,492,15.8,44.1,16.9,veg,breakfast
+946,Chicken Curry,206,591,13.3,50.3,10.8,veg,dinner
+947,Egg Omelette,105,294,28.5,53.4,6.4,veg,breakfast
+948,Banana,266,332,9.1,26.0,8.2,veg,breakfast
+949,Paratha,84,472,14.3,33.7,9.3,veg,breakfast
+950,Curd,292,397,18.1,11.3,15.6,veg,lunch
+951,Paratha,235,218,24.4,12.4,13.5,non-veg,breakfast
+952,Chicken Curry,198,400,3.8,63.9,1.3,veg,lunch
+953,Idli,114,301,5.3,34.3,5.4,veg,breakfast
+954,Curd,214,213,29.1,33.9,10.1,veg,dinner
+955,Ghee,56,339,26.0,47.3,19.9,veg,dinner
+956,Fish Fry,99,142,19.6,10.2,18.2,veg,breakfast
+957,Ghee,131,497,18.0,67.0,12.2,veg,lunch
+958,Curd,282,544,6.3,12.1,17.2,veg,dinner
+959,Chapati,157,186,12.1,12.0,5.1,veg,breakfast
+960,Dosa,86,543,18.9,51.4,13.7,veg,breakfast
+961,Apple,177,554,25.0,54.4,11.0,non-veg,dinner
+962,Dal,105,205,23.2,25.6,11.2,veg,dinner
+963,Chapati,200,363,27.2,16.9,16.1,veg,breakfast
+964,Pulao,121,129,5.4,42.5,13.6,veg,breakfast
+965,Chicken Curry,207,384,5.0,15.6,3.4,non-veg,dinner
+966,Apple,114,409,10.5,11.9,7.8,veg,dinner
+967,Chole,206,309,21.7,70.0,12.8,veg,breakfast
+968,Egg Omelette,258,544,11.8,56.8,3.7,non-veg,breakfast
+969,Curd,279,530,20.1,63.7,18.1,veg,dinner
+970,Rajma,212,214,24.6,64.0,10.4,veg,dinner
+971,Egg Omelette,101,137,13.9,65.2,16.8,veg,breakfast
+972,Paratha,141,508,10.6,34.3,3.2,veg,dinner
+973,Dal,132,434,15.4,20.2,10.5,veg,dinner
+974,Fish Fry,180,548,8.3,11.8,15.1,veg,lunch
+975,Curd,107,343,2.4,47.2,14.2,veg,dinner
+976,Paratha,268,124,6.7,55.7,12.3,veg,lunch
+977,Banana,77,369,21.8,61.5,11.5,veg,breakfast
+978,Chicken Curry,136,194,6.1,30.7,13.2,veg,lunch
+979,Chapati,103,437,19.5,30.4,1.6,non-veg,lunch
+980,Rice,190,482,9.1,51.9,3.5,veg,lunch
+981,Rice,151,100,14.7,52.3,9.8,veg,lunch
+982,Paneer,62,354,28.4,68.4,14.7,veg,breakfast
+983,Rajma,152,186,11.1,31.1,1.1,non-veg,breakfast
+984,Paratha,64,307,21.2,11.8,2.9,veg,breakfast
+985,Upma,259,418,28.9,27.8,9.7,veg,breakfast
+986,Poha,277,244,3.3,57.7,19.4,non-veg,dinner
+987,Apple,275,589,13.3,48.3,15.1,veg,dinner
+988,Upma,81,505,16.0,50.9,2.0,veg,breakfast
+989,Curd,68,129,7.0,40.6,10.0,veg,breakfast
+990,Chapati,144,92,24.5,54.5,2.4,veg,lunch
+991,Paneer,159,340,27.1,16.5,13.5,veg,lunch
+992,Curd,255,501,24.0,41.1,13.5,non-veg,breakfast
+993,Poha,270,320,13.1,40.0,16.8,veg,dinner
+994,Banana,100,318,21.8,20.1,3.5,non-veg,dinner
+995,Fish Fry,252,596,28.4,62.7,14.6,veg,breakfast
+996,Rice,191,104,25.0,23.9,12.7,veg,breakfast
+997,Biryani,299,385,3.2,20.6,5.8,veg,lunch
+998,Egg Omelette,165,294,11.5,45.0,17.9,veg,dinner
+999,Chole,203,422,27.7,39.6,8.8,veg,breakfast
+1000,Pulao,298,590,7.9,20.1,1.6,veg,dinner

@@ -1,0 +1,5001 @@
+user_id,condition,medication,doctor_approval,pain_level,recovery_stage
+1,none,painkiller,True,1,none
+2,diabetes,statin,True,2,none
+3,none,painkiller,True,3,none
+4,hypertension,painkiller,False,4,none
+5,back pain,inhaler,True,6,none
+6,none,painkiller,True,2,recovered
+7,none,statin,True,3,none
+8,thyroid,metformin,True,3,acute
+9,none,statin,False,2,none
+10,knee pain,painkiller,True,5,none
+11,diabetes,none,True,2,none
+12,none,statin,True,2,none
+13,hypertension,metformin,True,1,none
+14,none,statin,True,4,none
+15,none,inhaler,True,2,none
+16,hypertension,painkiller,True,1,none
+17,hypertension,metformin,True,0,none
+18,hypertension,thyroxine,True,5,none
+19,diabetes,statin,True,1,healing
+20,none,inhaler,True,5,none
+21,none,thyroxine,True,4,healing
+22,none,thyroxine,True,0,none
+23,asthma,thyroxine,True,2,none
+24,none,none,True,2,none
+25,none,painkiller,True,6,acute
+26,none,inhaler,True,2,none
+27,hypertension,none,True,2,none
+28,none,inhaler,True,0,recovered
+29,none,inhaler,True,7,none
+30,none,painkiller,True,1,acute
+31,diabetes,metformin,True,6,none
+32,asthma,thyroxine,True,5,none
+33,none,statin,True,5,none
+34,diabetes,metformin,True,6,none
+35,none,statin,True,5,acute
+36,diabetes,painkiller,True,1,none
+37,hypertension,thyroxine,True,3,none
+38,none,inhaler,True,1,none
+39,none,painkiller,True,1,none
+40,asthma,metformin,True,7,healing
+41,none,none,True,5,none
+42,knee pain,inhaler,True,1,healing
+43,asthma,painkiller,True,1,none
+44,diabetes,none,True,5,healing
+45,diabetes,inhaler,True,5,none
+46,none,inhaler,True,1,none
+47,shoulder dislocation,thyroxine,True,0,none
+48,thyroid,metformin,True,7,none
+49,none,painkiller,True,4,none
+50,diabetes,painkiller,True,4,none
+51,diabetes,painkiller,True,7,none
+52,thyroid,statin,True,3,healing
+53,none,thyroxine,True,1,acute
+54,none,statin,True,6,none
+55,asthma,inhaler,True,2,none
+56,asthma,none,True,4,none
+57,none,statin,True,5,none
+58,none,none,True,2,none
+59,back pain,statin,True,7,none
+60,none,none,True,3,none
+61,asthma,thyroxine,True,2,none
+62,none,statin,True,1,none
+63,none,thyroxine,True,1,acute
+64,hypertension,thyroxine,True,0,recovered
+65,asthma,none,True,7,healing
+66,shoulder dislocation,statin,True,1,none
+67,none,statin,True,7,none
+68,thyroid,metformin,True,4,none
+69,none,none,True,1,none
+70,none,statin,True,1,none
+71,asthma,inhaler,True,2,none
+72,none,metformin,True,3,none
+73,thyroid,statin,True,1,none
+74,none,none,True,4,healing
+75,diabetes,painkiller,True,3,none
+76,none,inhaler,True,1,none
+77,none,statin,True,3,none
+78,none,thyroxine,True,4,none
+79,none,thyroxine,True,2,recovered
+80,none,inhaler,True,2,none
+81,none,inhaler,True,0,healing
+82,none,inhaler,True,7,healing
+83,none,inhaler,True,4,none
+84,asthma,none,True,6,none
+85,knee pain,thyroxine,False,7,none
+86,none,statin,True,7,recovered
+87,none,statin,True,5,none
+88,back pain,thyroxine,False,1,none
+89,back pain,statin,True,5,none
+90,none,painkiller,True,5,none
+91,none,thyroxine,True,1,healing
+92,thyroid,painkiller,True,0,none
+93,thyroid,painkiller,True,4,none
+94,diabetes,metformin,True,3,none
+95,none,thyroxine,True,3,none
+96,none,statin,False,5,none
+97,asthma,metformin,True,6,none
+98,none,statin,True,2,recovered
+99,none,none,True,3,none
+100,none,painkiller,True,3,healing
+101,thyroid,statin,False,7,none
+102,none,metformin,True,5,none
+103,none,thyroxine,True,7,acute
+104,none,statin,True,5,none
+105,thyroid,thyroxine,True,4,none
+106,asthma,statin,True,7,none
+107,thyroid,inhaler,True,6,none
+108,none,painkiller,True,5,none
+109,none,statin,True,4,none
+110,none,painkiller,True,0,none
+111,hypertension,inhaler,True,5,none
+112,none,statin,True,5,healing
+113,asthma,statin,True,4,acute
+114,none,inhaler,True,0,none
+115,none,painkiller,True,0,none
+116,none,painkiller,True,1,none
+117,none,none,True,3,none
+118,hypertension,thyroxine,True,4,none
+119,none,metformin,True,0,none
+120,none,painkiller,False,6,none
+121,none,painkiller,True,3,none
+122,hypertension,statin,True,5,none
+123,thyroid,metformin,True,4,none
+124,diabetes,none,True,5,acute
+125,knee pain,statin,True,7,none
+126,knee pain,inhaler,True,3,none
+127,none,inhaler,True,7,none
+128,diabetes,statin,True,6,none
+129,none,inhaler,True,0,none
+130,knee pain,none,False,3,none
+131,none,thyroxine,True,5,none
+132,diabetes,thyroxine,True,2,none
+133,none,none,True,7,none
+134,none,inhaler,False,3,none
+135,diabetes,thyroxine,True,5,none
+136,none,inhaler,True,2,none
+137,none,inhaler,True,5,none
+138,diabetes,metformin,True,4,none
+139,none,painkiller,True,7,none
+140,none,thyroxine,False,5,none
+141,none,inhaler,True,6,acute
+142,none,metformin,True,0,none
+143,none,none,True,3,none
+144,back pain,painkiller,False,3,none
+145,none,thyroxine,False,6,none
+146,none,none,True,5,recovered
+147,none,none,True,5,none
+148,none,painkiller,True,3,none
+149,none,painkiller,True,0,none
+150,none,statin,True,5,none
+151,none,thyroxine,True,6,none
+152,diabetes,none,True,3,none
+153,hypertension,painkiller,True,4,none
+154,none,none,True,6,none
+155,asthma,none,True,4,none
+156,thyroid,inhaler,True,4,none
+157,hypertension,thyroxine,True,7,none
+158,none,thyroxine,True,4,none
+159,none,thyroxine,True,1,none
+160,hypertension,thyroxine,True,1,none
+161,none,thyroxine,True,4,none
+162,none,none,True,3,healing
+163,back pain,metformin,False,7,healing
+164,diabetes,statin,True,4,none
+165,none,thyroxine,False,1,none
+166,none,inhaler,True,1,recovered
+167,none,metformin,True,7,none
+168,none,inhaler,True,7,healing
+169,none,none,True,6,none
+170,hypertension,painkiller,True,6,none
+171,back pain,statin,True,0,healing
+172,asthma,none,False,0,none
+173,none,none,True,3,none
+174,none,painkiller,True,7,none
+175,none,thyroxine,True,6,healing
+176,none,painkiller,True,0,none
+177,thyroid,painkiller,True,2,none
+178,none,inhaler,True,2,none
+179,none,thyroxine,True,6,none
+180,none,none,True,5,acute
+181,none,statin,True,0,none
+182,hypertension,metformin,True,2,none
+183,back pain,none,True,5,none
+184,diabetes,none,True,1,none
+185,asthma,none,True,4,none
+186,none,inhaler,True,6,healing
+187,none,metformin,True,7,none
+188,none,statin,True,4,healing
+189,hypertension,none,True,2,none
+190,none,metformin,True,6,healing
+191,none,none,False,1,none
+192,none,painkiller,True,6,none
+193,hypertension,metformin,True,1,none
+194,diabetes,metformin,True,6,healing
+195,none,inhaler,True,7,none
+196,diabetes,inhaler,True,0,none
+197,thyroid,metformin,True,6,acute
+198,none,thyroxine,True,5,none
+199,none,none,True,5,none
+200,thyroid,inhaler,True,1,none
+201,none,painkiller,True,1,none
+202,asthma,metformin,True,1,none
+203,none,painkiller,False,5,none
+204,none,thyroxine,True,4,acute
+205,none,metformin,True,2,none
+206,shoulder dislocation,statin,True,0,none
+207,none,metformin,True,0,healing
+208,thyroid,statin,True,0,none
+209,none,inhaler,True,3,none
+210,none,inhaler,True,2,none
+211,none,metformin,False,4,none
+212,none,inhaler,True,5,none
+213,none,metformin,True,2,none
+214,knee pain,painkiller,True,0,none
+215,knee pain,metformin,True,4,none
+216,none,statin,True,7,none
+217,diabetes,none,True,2,none
+218,none,metformin,False,6,healing
+219,shoulder dislocation,none,True,5,acute
+220,none,thyroxine,True,1,healing
+221,none,inhaler,True,2,none
+222,none,thyroxine,True,5,none
+223,diabetes,thyroxine,True,1,none
+224,none,metformin,True,0,none
+225,hypertension,thyroxine,True,1,none
+226,back pain,metformin,True,3,none
+227,none,inhaler,False,4,none
+228,none,inhaler,True,1,healing
+229,none,thyroxine,True,4,healing
+230,none,metformin,True,5,none
+231,none,statin,True,1,none
+232,none,statin,True,5,none
+233,bone fracture,none,True,0,healing
+234,none,none,True,2,none
+235,none,painkiller,True,5,none
+236,none,none,True,7,none
+237,none,thyroxine,True,1,acute
+238,none,metformin,True,6,none
+239,knee pain,none,True,0,healing
+240,none,metformin,True,1,none
+241,knee pain,thyroxine,True,3,none
+242,none,metformin,True,4,none
+243,none,painkiller,True,1,none
+244,none,metformin,True,0,none
+245,none,thyroxine,True,0,none
+246,none,painkiller,True,2,none
+247,asthma,statin,True,4,none
+248,asthma,metformin,True,5,none
+249,diabetes,metformin,True,2,none
+250,knee pain,inhaler,True,6,none
+251,none,inhaler,False,4,none
+252,none,painkiller,True,4,none
+253,none,none,False,1,none
+254,none,none,True,7,none
+255,none,thyroxine,True,2,none
+256,none,thyroxine,True,2,none
+257,asthma,inhaler,True,2,none
+258,none,inhaler,True,0,none
+259,none,none,True,3,none
+260,hypertension,inhaler,True,1,acute
+261,asthma,metformin,True,5,healing
+262,back pain,metformin,True,2,none
+263,none,inhaler,True,4,none
+264,diabetes,thyroxine,True,7,none
+265,hypertension,none,False,5,none
+266,none,metformin,True,5,none
+267,diabetes,painkiller,True,4,none
+268,none,thyroxine,False,1,none
+269,asthma,painkiller,True,6,none
+270,diabetes,inhaler,True,0,none
+271,diabetes,painkiller,True,6,healing
+272,none,none,True,2,none
+273,knee pain,none,True,3,healing
+274,knee pain,thyroxine,True,0,none
+275,knee pain,thyroxine,True,1,none
+276,none,thyroxine,True,2,healing
+277,none,painkiller,True,7,none
+278,none,inhaler,True,1,none
+279,none,inhaler,True,1,none
+280,none,thyroxine,True,1,none
+281,none,inhaler,True,1,acute
+282,none,none,True,3,none
+283,none,statin,True,7,none
+284,hypertension,inhaler,True,1,none
+285,knee pain,none,True,4,none
+286,knee pain,statin,True,7,acute
+287,diabetes,statin,True,1,none
+288,asthma,thyroxine,False,7,none
+289,none,painkiller,True,3,none
+290,none,thyroxine,True,1,none
+291,none,none,True,2,none
+292,hypertension,thyroxine,True,0,none
+293,asthma,statin,True,3,none
+294,none,none,True,5,none
+295,back pain,none,False,5,none
+296,asthma,painkiller,True,2,none
+297,none,painkiller,True,3,none
+298,none,none,True,0,none
+299,bone fracture,painkiller,True,4,none
+300,none,painkiller,True,6,none
+301,none,thyroxine,False,0,none
+302,none,painkiller,True,4,healing
+303,none,thyroxine,True,1,none
+304,diabetes,thyroxine,True,2,healing
+305,none,inhaler,True,3,acute
+306,thyroid,painkiller,True,6,none
+307,knee pain,painkiller,True,4,none
+308,asthma,inhaler,True,5,none
+309,knee pain,inhaler,True,3,none
+310,none,none,True,0,none
+311,none,thyroxine,True,1,none
+312,none,inhaler,True,0,healing
+313,thyroid,none,True,4,none
+314,back pain,statin,True,2,none
+315,none,inhaler,True,4,recovered
+316,none,none,True,7,none
+317,none,metformin,True,4,none
+318,none,inhaler,True,6,acute
+319,none,statin,True,5,none
+320,asthma,none,True,0,none
+321,none,painkiller,False,4,healing
+322,none,painkiller,True,2,none
+323,none,inhaler,True,1,none
+324,none,inhaler,True,0,none
+325,hypertension,metformin,True,4,healing
+326,none,none,True,3,none
+327,none,none,True,6,none
+328,diabetes,none,True,1,none
+329,none,thyroxine,True,0,none
+330,knee pain,painkiller,True,6,none
+331,asthma,metformin,True,2,none
+332,none,painkiller,True,2,none
+333,none,none,True,1,none
+334,knee pain,metformin,True,2,none
+335,none,thyroxine,True,0,acute
+336,none,none,True,0,none
+337,asthma,metformin,True,5,none
+338,none,metformin,False,0,acute
+339,none,thyroxine,False,5,acute
+340,diabetes,metformin,True,4,none
+341,thyroid,thyroxine,True,2,none
+342,knee pain,inhaler,True,4,none
+343,none,metformin,True,2,none
+344,thyroid,thyroxine,True,5,none
+345,none,painkiller,True,7,none
+346,none,statin,False,2,none
+347,none,none,True,2,none
+348,none,none,True,7,none
+349,diabetes,none,True,3,recovered
+350,none,thyroxine,True,4,none
+351,none,thyroxine,True,1,none
+352,none,none,True,4,none
+353,none,thyroxine,True,5,none
+354,diabetes,painkiller,True,7,none
+355,diabetes,metformin,True,2,none
+356,diabetes,metformin,True,1,healing
+357,asthma,metformin,False,1,none
+358,none,inhaler,True,1,none
+359,bone fracture,none,True,7,none
+360,none,statin,True,3,none
+361,hypertension,none,True,0,none
+362,shoulder dislocation,metformin,True,2,none
+363,none,none,True,2,none
+364,none,inhaler,True,4,none
+365,none,metformin,True,1,none
+366,asthma,inhaler,True,3,acute
+367,none,inhaler,False,6,none
+368,thyroid,inhaler,True,6,none
+369,none,metformin,True,6,none
+370,thyroid,inhaler,True,1,healing
+371,none,inhaler,True,4,none
+372,hypertension,statin,True,0,none
+373,none,none,True,2,none
+374,none,statin,True,1,none
+375,none,none,True,7,none
+376,none,metformin,False,2,acute
+377,thyroid,statin,True,4,recovered
+378,diabetes,thyroxine,True,5,none
+379,none,metformin,True,0,none
+380,none,metformin,True,6,none
+381,thyroid,none,True,3,none
+382,thyroid,none,False,0,none
+383,none,inhaler,True,5,none
+384,diabetes,thyroxine,True,3,none
+385,none,painkiller,True,1,healing
+386,none,metformin,True,5,none
+387,none,metformin,True,0,none
+388,diabetes,statin,True,1,none
+389,asthma,none,True,0,none
+390,thyroid,statin,True,1,none
+391,none,none,True,4,none
+392,none,none,True,4,healing
+393,none,statin,True,3,none
+394,diabetes,statin,True,0,none
+395,none,statin,True,5,acute
+396,none,painkiller,True,0,recovered
+397,diabetes,none,False,7,none
+398,asthma,thyroxine,True,5,none
+399,none,statin,False,3,none
+400,none,none,True,6,none
+401,none,statin,True,5,none
+402,hypertension,painkiller,True,6,none
+403,none,thyroxine,True,1,acute
+404,none,thyroxine,False,6,none
+405,bone fracture,inhaler,True,0,healing
+406,none,inhaler,True,6,none
+407,none,thyroxine,False,3,none
+408,none,statin,True,3,none
+409,hypertension,inhaler,True,6,recovered
+410,none,painkiller,True,0,none
+411,none,none,True,2,none
+412,none,thyroxine,True,5,none
+413,back pain,statin,False,1,none
+414,none,painkiller,True,2,none
+415,none,none,True,2,none
+416,none,thyroxine,True,5,none
+417,none,thyroxine,True,1,none
+418,none,statin,True,6,none
+419,diabetes,statin,True,4,none
+420,none,metformin,True,0,none
+421,none,statin,True,5,none
+422,none,none,True,3,none
+423,none,inhaler,False,0,healing
+424,none,statin,True,2,none
+425,none,statin,True,5,none
+426,none,inhaler,False,4,none
+427,none,inhaler,True,4,recovered
+428,none,painkiller,True,0,healing
+429,asthma,thyroxine,True,7,acute
+430,thyroid,thyroxine,True,5,none
+431,diabetes,inhaler,True,6,none
+432,hypertension,inhaler,True,2,none
+433,asthma,inhaler,True,1,none
+434,none,none,True,3,none
+435,none,painkiller,True,4,none
+436,none,metformin,True,3,recovered
+437,asthma,none,True,2,none
+438,none,metformin,True,0,none
+439,asthma,thyroxine,True,2,acute
+440,asthma,inhaler,False,6,none
+441,none,none,False,6,none
+442,none,painkiller,True,7,none
+443,none,inhaler,True,4,none
+444,none,painkiller,True,0,none
+445,hypertension,painkiller,True,3,none
+446,none,inhaler,True,4,none
+447,shoulder dislocation,inhaler,True,0,none
+448,shoulder dislocation,none,True,0,none
+449,none,inhaler,True,3,acute
+450,diabetes,thyroxine,True,5,none
+451,none,metformin,True,6,none
+452,hypertension,painkiller,True,2,none
+453,hypertension,statin,True,7,healing
+454,thyroid,thyroxine,True,5,none
+455,none,metformin,True,6,none
+456,thyroid,statin,True,5,none
+457,thyroid,inhaler,True,5,none
+458,hypertension,thyroxine,True,7,none
+459,none,painkiller,True,5,none
+460,hypertension,painkiller,True,2,none
+461,diabetes,statin,False,5,none
+462,shoulder dislocation,statin,True,2,none
+463,none,statin,True,4,none
+464,none,inhaler,False,7,none
+465,asthma,metformin,True,0,none
+466,none,metformin,False,1,none
+467,hypertension,thyroxine,True,1,healing
+468,none,inhaler,True,3,none
+469,diabetes,metformin,True,0,none
+470,hypertension,thyroxine,True,4,none
+471,hypertension,metformin,True,0,recovered
+472,asthma,none,True,3,none
+473,knee pain,inhaler,True,1,none
+474,thyroid,none,True,4,none
+475,none,metformin,True,5,none
+476,diabetes,metformin,True,5,none
+477,none,none,True,1,none
+478,none,inhaler,True,7,none
+479,thyroid,thyroxine,False,2,none
+480,none,statin,False,3,none
+481,none,painkiller,True,1,none
+482,asthma,none,True,7,recovered
+483,none,painkiller,True,4,none
+484,thyroid,inhaler,True,0,none
+485,none,inhaler,True,3,none
+486,asthma,painkiller,True,1,none
+487,none,statin,True,2,none
+488,none,thyroxine,True,6,none
+489,none,thyroxine,True,1,acute
+490,none,metformin,True,6,none
+491,diabetes,metformin,True,5,none
+492,hypertension,painkiller,False,7,none
+493,none,none,True,4,healing
+494,none,painkiller,False,7,recovered
+495,none,thyroxine,True,2,none
+496,none,none,True,5,none
+497,none,metformin,True,6,healing
+498,none,none,True,2,none
+499,thyroid,statin,True,6,none
+500,thyroid,painkiller,True,7,acute
+501,none,none,True,3,recovered
+502,none,metformin,False,4,none
+503,diabetes,metformin,True,7,none
+504,thyroid,statin,True,4,acute
+505,none,statin,True,2,none
+506,knee pain,thyroxine,True,0,none
+507,none,statin,True,0,none
+508,hypertension,statin,True,3,healing
+509,none,thyroxine,True,3,none
+510,knee pain,statin,True,6,none
+511,none,inhaler,True,3,none
+512,hypertension,inhaler,True,7,acute
+513,none,inhaler,True,3,none
+514,none,statin,True,2,none
+515,diabetes,metformin,False,3,none
+516,shoulder dislocation,metformin,True,6,none
+517,bone fracture,thyroxine,True,5,none
+518,asthma,metformin,True,0,acute
+519,thyroid,metformin,False,1,none
+520,back pain,thyroxine,True,5,none
+521,none,inhaler,True,5,none
+522,none,thyroxine,True,0,none
+523,none,metformin,True,3,none
+524,none,metformin,True,2,none
+525,back pain,thyroxine,True,7,none
+526,hypertension,statin,True,4,none
+527,none,metformin,True,6,none
+528,thyroid,metformin,True,1,none
+529,knee pain,thyroxine,False,1,acute
+530,diabetes,painkiller,True,5,none
+531,knee pain,metformin,True,3,none
+532,none,painkiller,True,3,none
+533,none,statin,True,1,none
+534,none,statin,True,5,acute
+535,none,thyroxine,True,2,none
+536,none,none,True,1,none
+537,knee pain,inhaler,True,5,none
+538,none,statin,True,2,none
+539,none,statin,True,0,none
+540,none,inhaler,True,3,none
+541,back pain,thyroxine,True,5,none
+542,hypertension,metformin,True,2,acute
+543,none,thyroxine,True,7,none
+544,none,none,True,1,none
+545,bone fracture,painkiller,True,6,none
+546,shoulder dislocation,none,True,0,none
+547,none,inhaler,True,7,acute
+548,none,painkiller,True,1,none
+549,knee pain,none,True,5,healing
+550,diabetes,none,True,0,none
+551,back pain,inhaler,True,7,recovered
+552,none,inhaler,True,7,none
+553,shoulder dislocation,inhaler,True,4,none
+554,none,inhaler,True,0,none
+555,hypertension,inhaler,True,7,recovered
+556,none,statin,True,6,none
+557,hypertension,painkiller,True,5,none
+558,asthma,painkiller,True,7,none
+559,none,metformin,True,2,none
+560,none,inhaler,True,4,none
+561,none,metformin,True,5,healing
+562,back pain,none,True,0,none
+563,none,statin,True,0,none
+564,none,inhaler,True,2,none
+565,none,painkiller,True,6,none
+566,asthma,statin,True,3,healing
+567,none,thyroxine,True,3,none
+568,none,metformin,True,5,recovered
+569,none,painkiller,True,6,none
+570,knee pain,painkiller,True,5,none
+571,back pain,painkiller,True,3,none
+572,none,inhaler,True,4,acute
+573,none,metformin,True,5,none
+574,none,metformin,True,3,none
+575,thyroid,thyroxine,True,4,none
+576,none,metformin,True,7,none
+577,none,none,True,3,none
+578,none,metformin,True,2,none
+579,knee pain,thyroxine,True,4,none
+580,diabetes,thyroxine,True,6,healing
+581,hypertension,painkiller,True,3,none
+582,asthma,inhaler,True,7,acute
+583,diabetes,none,True,1,none
+584,diabetes,metformin,True,3,none
+585,none,painkiller,True,1,none
+586,hypertension,thyroxine,True,1,none
+587,diabetes,thyroxine,True,0,none
+588,none,metformin,True,6,none
+589,none,metformin,True,5,none
+590,none,inhaler,True,3,none
+591,back pain,inhaler,True,7,none
+592,diabetes,none,True,0,none
+593,diabetes,inhaler,True,0,none
+594,hypertension,inhaler,True,4,none
+595,none,statin,True,1,healing
+596,none,metformin,True,0,none
+597,none,inhaler,True,7,none
+598,none,statin,True,6,healing
+599,asthma,statin,True,3,none
+600,none,painkiller,True,2,none
+601,none,inhaler,True,3,none
+602,none,thyroxine,True,1,none
+603,none,inhaler,True,4,none
+604,none,inhaler,True,7,none
+605,none,metformin,True,3,none
+606,none,thyroxine,True,3,healing
+607,none,painkiller,True,5,none
+608,none,none,True,0,none
+609,none,inhaler,True,5,none
+610,none,inhaler,False,3,healing
+611,none,metformin,True,1,healing
+612,none,none,True,2,none
+613,thyroid,statin,True,0,none
+614,none,thyroxine,True,6,none
+615,back pain,none,True,3,none
+616,none,painkiller,True,2,none
+617,none,inhaler,True,3,none
+618,none,statin,True,4,none
+619,none,metformin,True,1,none
+620,none,inhaler,True,4,none
+621,none,metformin,True,0,acute
+622,asthma,thyroxine,True,6,acute
+623,diabetes,metformin,True,2,none
+624,none,none,True,7,recovered
+625,none,none,True,4,none
+626,hypertension,thyroxine,True,3,none
+627,none,thyroxine,True,4,none
+628,none,thyroxine,True,5,none
+629,none,none,True,2,none
+630,none,inhaler,False,6,none
+631,none,none,True,3,none
+632,none,painkiller,True,6,none
+633,none,metformin,False,0,acute
+634,none,thyroxine,False,4,none
+635,none,statin,True,1,none
+636,none,none,True,6,none
+637,none,statin,True,2,none
+638,none,inhaler,True,1,none
+639,none,none,True,5,none
+640,none,inhaler,True,3,none
+641,none,inhaler,True,7,none
+642,none,none,True,1,none
+643,none,none,True,6,none
+644,none,inhaler,True,2,none
+645,none,painkiller,True,6,recovered
+646,none,painkiller,True,2,none
+647,thyroid,thyroxine,True,1,none
+648,hypertension,none,True,1,none
+649,none,painkiller,True,3,none
+650,none,inhaler,False,1,none
+651,none,metformin,True,2,none
+652,none,statin,True,5,none
+653,none,metformin,True,7,recovered
+654,none,none,True,6,none
+655,none,none,True,5,none
+656,knee pain,none,True,1,acute
+657,back pain,none,True,0,none
+658,diabetes,painkiller,True,2,none
+659,asthma,metformin,True,2,none
+660,none,thyroxine,True,7,none
+661,hypertension,painkiller,True,3,healing
+662,none,painkiller,True,7,none
+663,back pain,inhaler,True,3,none
+664,hypertension,inhaler,True,4,none
+665,none,inhaler,True,3,none
+666,asthma,statin,True,0,recovered
+667,none,none,True,3,none
+668,none,painkiller,True,6,none
+669,knee pain,metformin,True,4,none
+670,none,metformin,True,2,none
+671,hypertension,metformin,True,7,none
+672,none,thyroxine,True,3,none
+673,none,none,True,4,none
+674,diabetes,inhaler,False,3,none
+675,knee pain,inhaler,True,3,none
+676,none,none,False,2,none
+677,none,painkiller,True,4,acute
+678,none,inhaler,True,7,healing
+679,hypertension,painkiller,True,7,recovered
+680,none,inhaler,True,7,none
+681,asthma,none,True,7,none
+682,asthma,metformin,True,3,none
+683,none,painkiller,True,2,none
+684,none,statin,True,5,healing
+685,none,painkiller,True,4,none
+686,none,painkiller,True,1,none
+687,knee pain,painkiller,True,4,none
+688,none,none,False,3,none
+689,none,inhaler,True,7,none
+690,diabetes,inhaler,True,3,healing
+691,none,statin,True,4,none
+692,none,statin,True,6,none
+693,none,painkiller,True,2,none
+694,bone fracture,statin,True,6,acute
+695,thyroid,none,True,6,none
+696,diabetes,metformin,True,4,none
+697,none,statin,True,3,none
+698,none,painkiller,True,3,none
+699,none,thyroxine,True,6,none
+700,hypertension,painkiller,True,0,none
+701,none,metformin,False,7,healing
+702,none,statin,True,2,none
+703,none,inhaler,True,0,recovered
+704,hypertension,none,True,5,none
+705,diabetes,inhaler,True,3,none
+706,none,inhaler,True,6,none
+707,asthma,none,False,2,none
+708,thyroid,metformin,False,6,none
+709,diabetes,inhaler,True,2,none
+710,diabetes,metformin,True,2,none
+711,none,none,True,5,acute
+712,knee pain,statin,True,4,none
+713,none,inhaler,True,4,none
+714,none,inhaler,True,6,none
+715,hypertension,none,True,3,none
+716,none,none,False,5,none
+717,back pain,statin,False,2,none
+718,none,none,True,6,none
+719,none,thyroxine,True,2,none
+720,back pain,thyroxine,True,2,none
+721,none,painkiller,True,4,none
+722,none,painkiller,True,7,none
+723,none,none,True,3,recovered
+724,thyroid,statin,True,2,healing
+725,none,thyroxine,True,6,none
+726,none,inhaler,True,2,none
+727,none,statin,True,6,none
+728,knee pain,none,True,1,none
+729,none,thyroxine,True,7,none
+730,none,statin,True,5,none
+731,diabetes,painkiller,True,0,none
+732,asthma,inhaler,True,5,none
+733,none,none,True,5,none
+734,thyroid,metformin,True,5,none
+735,none,thyroxine,True,4,none
+736,none,inhaler,True,7,none
+737,none,statin,True,1,none
+738,none,thyroxine,False,3,none
+739,none,painkiller,True,7,none
+740,none,thyroxine,True,0,none
+741,none,none,True,3,none
+742,diabetes,inhaler,True,4,none
+743,diabetes,thyroxine,True,5,none
+744,none,thyroxine,True,3,none
+745,none,inhaler,True,6,acute
+746,none,statin,True,2,healing
+747,back pain,none,True,2,none
+748,hypertension,thyroxine,True,5,none
+749,diabetes,painkiller,True,3,none
+750,none,inhaler,True,3,none
+751,none,metformin,True,3,none
+752,none,painkiller,True,3,none
+753,none,painkiller,True,2,none
+754,diabetes,statin,True,5,none
+755,asthma,none,True,1,none
+756,diabetes,metformin,True,1,none
+757,knee pain,statin,True,3,none
+758,none,thyroxine,True,3,none
+759,thyroid,none,False,0,none
+760,hypertension,statin,True,7,none
+761,none,statin,True,3,acute
+762,diabetes,painkiller,False,1,none
+763,none,statin,True,4,none
+764,none,statin,True,4,none
+765,none,metformin,True,3,none
+766,none,none,True,5,none
+767,none,thyroxine,True,3,none
+768,none,none,True,4,none
+769,thyroid,painkiller,True,0,none
+770,hypertension,metformin,True,1,healing
+771,none,none,True,5,healing
+772,none,metformin,True,6,none
+773,thyroid,metformin,True,7,none
+774,none,metformin,True,3,none
+775,none,metformin,True,3,none
+776,asthma,statin,True,0,none
+777,none,none,True,1,none
+778,hypertension,inhaler,True,3,none
+779,none,metformin,True,5,none
+780,none,metformin,True,1,none
+781,asthma,none,True,7,none
+782,bone fracture,statin,True,1,none
+783,thyroid,thyroxine,True,5,none
+784,none,metformin,True,4,none
+785,none,statin,True,3,acute
+786,none,painkiller,True,7,none
+787,diabetes,statin,True,7,recovered
+788,none,inhaler,False,4,none
+789,knee pain,metformin,True,1,none
+790,none,statin,True,3,healing
+791,none,inhaler,True,2,none
+792,none,statin,True,2,acute
+793,diabetes,painkiller,True,0,none
+794,none,painkiller,True,7,recovered
+795,none,inhaler,False,5,none
+796,asthma,painkiller,True,4,none
+797,none,inhaler,True,5,none
+798,none,painkiller,True,1,none
+799,none,inhaler,False,2,healing
+800,back pain,statin,True,3,none
+801,back pain,thyroxine,True,5,none
+802,none,none,True,5,none
+803,none,inhaler,False,1,none
+804,hypertension,painkiller,True,5,recovered
+805,hypertension,metformin,True,0,healing
+806,none,none,True,1,none
+807,none,thyroxine,True,6,recovered
+808,diabetes,none,False,0,none
+809,back pain,none,True,6,none
+810,diabetes,thyroxine,True,1,none
+811,none,metformin,True,3,healing
+812,diabetes,inhaler,True,6,none
+813,none,statin,True,7,healing
+814,none,metformin,True,4,none
+815,none,painkiller,True,2,none
+816,asthma,metformin,True,1,none
+817,none,inhaler,True,1,none
+818,thyroid,metformin,True,3,healing
+819,hypertension,painkiller,True,3,none
+820,none,metformin,True,2,none
+821,none,painkiller,True,7,none
+822,none,none,True,1,none
+823,asthma,none,True,3,none
+824,none,thyroxine,True,4,none
+825,none,painkiller,True,0,healing
+826,none,thyroxine,True,0,none
+827,none,thyroxine,True,3,none
+828,none,statin,False,2,none
+829,none,inhaler,True,6,none
+830,back pain,statin,True,3,recovered
+831,thyroid,statin,True,3,healing
+832,none,thyroxine,True,0,none
+833,none,inhaler,True,3,none
+834,none,statin,True,2,none
+835,diabetes,none,True,0,none
+836,none,statin,True,7,none
+837,none,none,True,5,none
+838,none,statin,True,6,healing
+839,asthma,painkiller,True,0,recovered
+840,none,painkiller,True,0,none
+841,thyroid,inhaler,False,4,none
+842,none,painkiller,True,6,none
+843,knee pain,none,True,1,none
+844,asthma,painkiller,True,3,none
+845,asthma,none,False,6,none
+846,none,thyroxine,True,4,healing
+847,none,none,True,3,none
+848,shoulder dislocation,painkiller,True,2,none
+849,back pain,statin,True,5,acute
+850,none,statin,True,1,none
+851,none,thyroxine,True,3,none
+852,none,metformin,True,3,none
+853,none,none,True,6,none
+854,none,none,True,1,none
+855,none,none,True,2,none
+856,none,statin,False,2,none
+857,none,inhaler,True,3,none
+858,bone fracture,inhaler,True,1,acute
+859,none,inhaler,True,0,none
+860,none,thyroxine,True,6,none
+861,knee pain,thyroxine,True,0,healing
+862,hypertension,statin,True,5,none
+863,none,inhaler,True,4,none
+864,none,metformin,True,6,none
+865,none,painkiller,True,5,none
+866,asthma,none,True,6,none
+867,diabetes,inhaler,True,1,none
+868,none,metformin,True,2,healing
+869,none,none,True,4,none
+870,none,none,True,2,none
+871,none,thyroxine,True,4,none
+872,none,metformin,True,6,none
+873,knee pain,inhaler,True,2,none
+874,hypertension,inhaler,False,6,none
+875,none,statin,True,6,none
+876,none,metformin,True,3,none
+877,none,none,True,2,acute
+878,none,painkiller,True,7,recovered
+879,diabetes,thyroxine,False,1,none
+880,none,statin,True,4,recovered
+881,none,thyroxine,True,0,none
+882,none,none,True,3,none
+883,asthma,none,True,5,none
+884,diabetes,painkiller,True,2,none
+885,diabetes,thyroxine,True,0,none
+886,none,statin,True,7,none
+887,hypertension,none,True,5,none
+888,asthma,inhaler,True,5,none
+889,none,inhaler,True,7,none
+890,asthma,inhaler,True,5,none
+891,thyroid,painkiller,True,4,none
+892,none,statin,True,7,none
+893,none,statin,True,3,healing
+894,hypertension,metformin,True,5,none
+895,none,metformin,True,3,none
+896,back pain,painkiller,True,3,none
+897,none,painkiller,True,5,none
+898,none,inhaler,True,7,none
+899,bone fracture,painkiller,True,0,none
+900,none,thyroxine,True,7,recovered
+901,none,thyroxine,True,5,none
+902,none,inhaler,True,7,healing
+903,asthma,metformin,True,4,none
+904,none,statin,True,2,none
+905,none,thyroxine,True,4,none
+906,back pain,statin,True,3,none
+907,none,inhaler,True,4,none
+908,diabetes,statin,True,2,healing
+909,none,thyroxine,True,5,recovered
+910,none,painkiller,True,5,none
+911,asthma,metformin,True,5,none
+912,none,thyroxine,True,4,none
+913,none,none,True,6,none
+914,asthma,statin,True,6,none
+915,none,statin,True,5,none
+916,diabetes,statin,True,5,none
+917,none,inhaler,True,5,none
+918,diabetes,inhaler,True,3,none
+919,none,thyroxine,True,3,none
+920,asthma,metformin,True,2,none
+921,none,none,True,1,healing
+922,diabetes,metformin,True,6,none
+923,none,painkiller,True,4,none
+924,none,metformin,True,3,none
+925,asthma,none,True,5,none
+926,knee pain,inhaler,True,4,healing
+927,none,statin,True,2,none
+928,asthma,inhaler,True,0,none
+929,none,statin,True,7,none
+930,none,statin,True,0,none
+931,back pain,inhaler,True,5,none
+932,back pain,metformin,False,5,none
+933,none,statin,True,3,none
+934,none,inhaler,True,6,none
+935,none,metformin,True,2,none
+936,none,none,True,6,none
+937,none,statin,True,2,none
+938,none,metformin,True,4,none
+939,none,statin,True,6,none
+940,none,painkiller,True,3,none
+941,knee pain,metformin,True,0,healing
+942,none,none,True,2,none
+943,none,statin,True,5,none
+944,hypertension,inhaler,True,2,none
+945,back pain,painkiller,True,0,recovered
+946,none,painkiller,True,4,none
+947,hypertension,painkiller,True,4,none
+948,knee pain,metformin,True,7,none
+949,none,none,True,4,healing
+950,hypertension,statin,False,7,none
+951,none,none,True,7,none
+952,back pain,none,True,7,none
+953,none,statin,True,4,none
+954,knee pain,statin,True,3,acute
+955,none,metformin,True,4,none
+956,hypertension,painkiller,False,4,healing
+957,none,inhaler,True,6,none
+958,knee pain,painkiller,True,6,healing
+959,hypertension,painkiller,True,3,none
+960,none,none,True,2,none
+961,none,painkiller,False,1,none
+962,hypertension,statin,True,4,none
+963,none,none,True,6,none
+964,diabetes,painkiller,False,1,healing
+965,none,metformin,True,5,none
+966,none,metformin,True,7,acute
+967,none,metformin,True,0,none
+968,none,inhaler,True,1,none
+969,none,thyroxine,True,6,none
+970,hypertension,thyroxine,True,0,healing
+971,none,painkiller,False,6,none
+972,none,thyroxine,True,6,none
+973,none,inhaler,True,1,healing
+974,thyroid,inhaler,True,7,healing
+975,hypertension,none,True,4,none
+976,none,none,True,7,healing
+977,back pain,metformin,True,5,none
+978,diabetes,inhaler,True,7,none
+979,back pain,painkiller,True,1,none
+980,hypertension,thyroxine,True,6,healing
+981,none,thyroxine,True,2,none
+982,hypertension,none,True,5,healing
+983,none,metformin,True,6,none
+984,none,metformin,True,1,healing
+985,none,painkiller,True,0,healing
+986,none,statin,True,6,healing
+987,none,inhaler,True,2,none
+988,none,thyroxine,True,5,none
+989,thyroid,painkiller,True,1,none
+990,none,thyroxine,True,6,none
+991,none,none,True,0,healing
+992,asthma,none,True,6,healing
+993,none,inhaler,True,5,none
+994,back pain,painkiller,True,0,none
+995,none,painkiller,True,4,none
+996,asthma,none,True,0,none
+997,none,painkiller,True,7,none
+998,none,none,True,7,none
+999,knee pain,thyroxine,True,5,none
+1000,knee pain,inhaler,True,6,none
+1001,diabetes,thyroxine,True,2,none
+1002,asthma,thyroxine,True,3,none
+1003,none,none,True,0,none
+1004,diabetes,thyroxine,True,7,none
+1005,none,inhaler,False,2,none
+1006,none,none,True,5,acute
+1007,none,inhaler,True,6,none
+1008,none,metformin,True,3,recovered
+1009,diabetes,inhaler,True,1,none
+1010,none,inhaler,True,0,none
+1011,none,statin,True,4,none
+1012,none,painkiller,False,1,none
+1013,hypertension,painkiller,True,4,none
+1014,none,inhaler,False,6,none
+1015,none,thyroxine,True,2,none
+1016,none,thyroxine,True,2,none
+1017,none,painkiller,True,5,none
+1018,none,none,True,3,none
+1019,none,painkiller,True,6,healing
+1020,none,metformin,True,4,acute
+1021,none,none,True,2,none
+1022,back pain,inhaler,True,6,healing
+1023,none,painkiller,True,5,none
+1024,diabetes,inhaler,True,4,none
+1025,none,thyroxine,True,2,none
+1026,none,inhaler,True,4,none
+1027,none,painkiller,True,5,healing
+1028,none,painkiller,True,3,none
+1029,asthma,painkiller,True,1,none
+1030,none,inhaler,True,6,healing
+1031,none,thyroxine,True,6,recovered
+1032,none,metformin,True,0,none
+1033,none,inhaler,True,2,none
+1034,asthma,statin,True,5,none
+1035,diabetes,metformin,False,5,none
+1036,none,metformin,True,5,none
+1037,asthma,painkiller,True,5,none
+1038,none,thyroxine,True,5,none
+1039,hypertension,none,True,6,none
+1040,thyroid,painkiller,True,4,none
+1041,none,painkiller,True,2,none
+1042,diabetes,inhaler,True,2,none
+1043,hypertension,inhaler,True,0,recovered
+1044,none,none,True,3,none
+1045,asthma,inhaler,True,6,none
+1046,none,statin,True,0,healing
+1047,hypertension,none,True,1,none
+1048,none,thyroxine,True,1,none
+1049,none,none,True,1,none
+1050,hypertension,metformin,True,1,none
+1051,none,thyroxine,True,1,none
+1052,none,metformin,True,4,none
+1053,back pain,thyroxine,True,2,none
+1054,none,none,True,4,none
+1055,none,metformin,True,7,none
+1056,none,thyroxine,True,4,healing
+1057,none,inhaler,True,0,none
+1058,hypertension,metformin,True,0,none
+1059,none,statin,True,4,none
+1060,none,thyroxine,True,7,none
+1061,none,painkiller,True,1,none
+1062,none,painkiller,True,3,none
+1063,knee pain,painkiller,True,2,recovered
+1064,none,painkiller,True,1,recovered
+1065,none,inhaler,True,0,none
+1066,none,inhaler,True,6,none
+1067,knee pain,painkiller,True,4,none
+1068,diabetes,painkiller,False,7,acute
+1069,knee pain,none,True,5,none
+1070,knee pain,painkiller,True,7,none
+1071,knee pain,painkiller,True,5,none
+1072,none,none,False,0,none
+1073,none,painkiller,True,2,none
+1074,thyroid,painkiller,True,4,none
+1075,none,metformin,True,6,recovered
+1076,none,metformin,True,7,none
+1077,none,statin,True,3,none
+1078,diabetes,inhaler,True,7,none
+1079,none,thyroxine,True,4,none
+1080,asthma,statin,True,6,none
+1081,asthma,painkiller,True,0,none
+1082,none,statin,True,7,healing
+1083,none,statin,True,1,none
+1084,none,painkiller,True,0,none
+1085,none,thyroxine,True,6,none
+1086,none,painkiller,False,2,healing
+1087,none,statin,True,7,none
+1088,thyroid,none,True,3,none
+1089,none,none,True,5,none
+1090,diabetes,none,True,6,acute
+1091,none,statin,True,2,none
+1092,diabetes,statin,True,7,none
+1093,none,inhaler,True,2,none
+1094,none,metformin,False,1,none
+1095,none,inhaler,True,0,none
+1096,none,painkiller,True,1,none
+1097,none,none,True,1,none
+1098,none,metformin,True,4,recovered
+1099,none,inhaler,True,6,none
+1100,thyroid,thyroxine,True,0,none
+1101,back pain,thyroxine,True,5,none
+1102,hypertension,thyroxine,True,4,none
+1103,none,none,True,5,none
+1104,diabetes,metformin,True,0,healing
+1105,none,none,True,1,none
+1106,diabetes,thyroxine,False,3,none
+1107,none,statin,True,6,none
+1108,none,none,True,4,none
+1109,none,metformin,True,0,none
+1110,none,none,True,4,healing
+1111,diabetes,metformin,True,7,none
+1112,none,painkiller,False,6,healing
+1113,none,statin,True,0,none
+1114,none,inhaler,False,4,none
+1115,hypertension,metformin,True,3,none
+1116,none,metformin,True,0,none
+1117,knee pain,thyroxine,True,3,none
+1118,diabetes,thyroxine,True,5,healing
+1119,asthma,statin,True,3,none
+1120,none,painkiller,True,5,none
+1121,none,painkiller,True,3,acute
+1122,none,none,False,4,none
+1123,none,inhaler,True,2,none
+1124,thyroid,inhaler,True,1,none
+1125,asthma,statin,True,2,none
+1126,none,inhaler,True,2,none
+1127,thyroid,none,True,6,none
+1128,none,thyroxine,True,7,healing
+1129,none,painkiller,True,4,none
+1130,none,statin,True,6,acute
+1131,none,inhaler,True,2,none
+1132,asthma,painkiller,True,2,none
+1133,none,statin,True,4,none
+1134,asthma,statin,True,1,none
+1135,none,metformin,True,1,none
+1136,bone fracture,metformin,True,2,none
+1137,thyroid,statin,True,1,none
+1138,diabetes,painkiller,True,7,none
+1139,hypertension,metformin,True,7,none
+1140,none,inhaler,True,4,none
+1141,none,statin,True,3,healing
+1142,none,metformin,True,0,healing
+1143,none,inhaler,True,4,none
+1144,hypertension,thyroxine,True,1,none
+1145,none,thyroxine,True,6,none
+1146,none,painkiller,True,2,none
+1147,diabetes,statin,False,6,none
+1148,none,none,True,5,healing
+1149,asthma,inhaler,True,6,acute
+1150,none,painkiller,True,1,none
+1151,none,painkiller,True,5,healing
+1152,none,painkiller,True,7,acute
+1153,none,statin,False,2,healing
+1154,none,metformin,True,0,none
+1155,none,thyroxine,True,6,none
+1156,back pain,metformin,True,3,none
+1157,knee pain,inhaler,True,3,none
+1158,none,statin,True,7,none
+1159,thyroid,painkiller,True,4,none
+1160,back pain,thyroxine,True,7,healing
+1161,none,inhaler,True,7,none
+1162,knee pain,thyroxine,True,0,none
+1163,bone fracture,painkiller,True,4,healing
+1164,asthma,thyroxine,True,5,acute
+1165,none,statin,False,5,none
+1166,hypertension,statin,False,0,none
+1167,none,none,True,0,none
+1168,bone fracture,none,True,3,none
+1169,none,none,True,0,none
+1170,knee pain,none,True,6,none
+1171,none,painkiller,True,0,acute
+1172,none,metformin,True,1,none
+1173,back pain,none,True,7,none
+1174,thyroid,metformin,True,0,none
+1175,none,thyroxine,True,3,none
+1176,back pain,metformin,True,7,none
+1177,thyroid,thyroxine,True,3,none
+1178,knee pain,none,True,3,none
+1179,hypertension,metformin,True,2,none
+1180,back pain,thyroxine,True,6,none
+1181,asthma,none,True,4,none
+1182,back pain,painkiller,True,0,none
+1183,none,thyroxine,True,2,none
+1184,none,statin,True,3,none
+1185,thyroid,thyroxine,True,3,none
+1186,none,none,True,3,healing
+1187,asthma,painkiller,True,0,none
+1188,shoulder dislocation,inhaler,True,2,none
+1189,asthma,statin,True,2,none
+1190,none,metformin,True,1,none
+1191,none,statin,True,4,none
+1192,none,none,True,3,none
+1193,hypertension,thyroxine,True,5,none
+1194,none,inhaler,True,1,none
+1195,none,none,True,7,healing
+1196,none,painkiller,False,0,none
+1197,thyroid,thyroxine,True,7,healing
+1198,none,painkiller,True,1,recovered
+1199,none,painkiller,True,3,recovered
+1200,none,none,True,1,none
+1201,none,painkiller,True,3,none
+1202,none,inhaler,True,1,none
+1203,none,thyroxine,True,3,recovered
+1204,hypertension,inhaler,True,2,none
+1205,none,thyroxine,True,1,none
+1206,back pain,statin,True,2,none
+1207,none,none,True,4,none
+1208,back pain,metformin,False,6,healing
+1209,asthma,metformin,True,4,none
+1210,thyroid,none,True,7,none
+1211,none,painkiller,True,4,none
+1212,hypertension,painkiller,True,1,none
+1213,asthma,metformin,True,4,none
+1214,none,inhaler,False,2,healing
+1215,none,metformin,True,2,none
+1216,none,none,True,5,none
+1217,none,painkiller,True,5,none
+1218,none,statin,True,5,none
+1219,shoulder dislocation,painkiller,True,4,acute
+1220,diabetes,none,True,4,none
+1221,none,none,True,0,none
+1222,none,thyroxine,True,0,none
+1223,hypertension,metformin,True,1,none
+1224,none,metformin,True,0,none
+1225,hypertension,thyroxine,True,2,none
+1226,none,inhaler,True,2,none
+1227,none,inhaler,True,1,healing
+1228,hypertension,painkiller,True,1,none
+1229,none,thyroxine,True,6,none
+1230,none,metformin,True,7,none
+1231,thyroid,inhaler,True,3,none
+1232,none,inhaler,True,0,none
+1233,hypertension,statin,True,3,none
+1234,thyroid,inhaler,True,4,acute
+1235,none,metformin,True,5,none
+1236,none,statin,False,5,none
+1237,thyroid,statin,True,2,none
+1238,none,painkiller,True,6,none
+1239,thyroid,metformin,True,1,none
+1240,none,thyroxine,True,4,none
+1241,thyroid,none,True,6,recovered
+1242,none,inhaler,True,3,none
+1243,knee pain,painkiller,True,7,none
+1244,thyroid,thyroxine,True,4,none
+1245,none,none,True,4,none
+1246,hypertension,metformin,True,1,acute
+1247,none,inhaler,True,7,none
+1248,none,thyroxine,True,0,none
+1249,none,none,True,1,none
+1250,hypertension,painkiller,False,1,none
+1251,bone fracture,metformin,True,7,healing
+1252,asthma,painkiller,True,7,acute
+1253,none,statin,True,7,none
+1254,diabetes,statin,True,0,none
+1255,none,statin,True,6,healing
+1256,none,metformin,True,0,none
+1257,none,none,True,1,none
+1258,bone fracture,metformin,True,0,none
+1259,none,statin,True,2,none
+1260,none,metformin,True,4,none
+1261,none,inhaler,True,7,none
+1262,diabetes,none,True,4,none
+1263,none,painkiller,True,7,healing
+1264,thyroid,inhaler,True,3,none
+1265,none,painkiller,True,1,none
+1266,none,statin,True,4,none
+1267,diabetes,none,True,4,none
+1268,none,inhaler,False,4,none
+1269,diabetes,metformin,True,6,none
+1270,diabetes,thyroxine,False,0,none
+1271,diabetes,painkiller,True,0,none
+1272,thyroid,metformin,True,4,none
+1273,thyroid,statin,True,2,none
+1274,hypertension,thyroxine,True,0,healing
+1275,back pain,painkiller,True,7,none
+1276,none,none,True,7,none
+1277,back pain,painkiller,True,4,healing
+1278,none,thyroxine,True,3,none
+1279,none,painkiller,True,4,none
+1280,asthma,painkiller,True,6,none
+1281,none,none,True,5,none
+1282,none,inhaler,True,7,acute
+1283,none,painkiller,True,5,none
+1284,none,inhaler,True,1,none
+1285,none,painkiller,True,4,none
+1286,none,painkiller,True,6,recovered
+1287,none,inhaler,True,1,none
+1288,diabetes,inhaler,True,3,none
+1289,diabetes,painkiller,False,6,none
+1290,none,inhaler,False,7,none
+1291,knee pain,thyroxine,True,3,acute
+1292,none,none,True,2,none
+1293,none,inhaler,True,7,none
+1294,back pain,inhaler,True,4,none
+1295,none,none,True,0,none
+1296,shoulder dislocation,thyroxine,True,2,none
+1297,none,painkiller,False,7,none
+1298,diabetes,inhaler,True,5,none
+1299,none,painkiller,True,2,acute
+1300,thyroid,painkiller,True,1,none
+1301,none,thyroxine,True,2,healing
+1302,none,inhaler,True,5,none
+1303,none,thyroxine,True,5,none
+1304,none,painkiller,True,2,none
+1305,none,statin,True,6,none
+1306,back pain,inhaler,True,6,none
+1307,thyroid,inhaler,True,2,none
+1308,asthma,painkiller,True,7,none
+1309,asthma,painkiller,True,6,acute
+1310,knee pain,painkiller,True,5,none
+1311,thyroid,metformin,True,1,healing
+1312,knee pain,metformin,True,3,acute
+1313,back pain,painkiller,True,2,none
+1314,none,painkiller,True,7,healing
+1315,none,painkiller,True,7,none
+1316,hypertension,thyroxine,True,7,acute
+1317,none,metformin,True,3,none
+1318,none,thyroxine,False,7,none
+1319,asthma,inhaler,True,7,none
+1320,hypertension,inhaler,True,3,none
+1321,hypertension,painkiller,True,5,none
+1322,back pain,statin,True,5,none
+1323,hypertension,statin,False,5,recovered
+1324,none,metformin,True,5,none
+1325,none,painkiller,True,1,none
+1326,none,painkiller,True,3,none
+1327,none,inhaler,True,7,none
+1328,none,thyroxine,True,5,healing
+1329,none,metformin,True,6,none
+1330,thyroid,statin,True,1,none
+1331,diabetes,none,True,7,healing
+1332,hypertension,thyroxine,True,2,recovered
+1333,knee pain,painkiller,True,0,none
+1334,none,none,True,1,none
+1335,none,metformin,True,6,none
+1336,none,metformin,True,5,none
+1337,knee pain,none,True,0,none
+1338,none,metformin,False,2,none
+1339,none,metformin,True,0,none
+1340,none,inhaler,True,4,none
+1341,thyroid,painkiller,True,4,none
+1342,none,thyroxine,True,5,none
+1343,knee pain,statin,True,2,none
+1344,none,painkiller,True,3,none
+1345,none,inhaler,True,3,none
+1346,none,metformin,True,1,none
+1347,none,statin,True,5,none
+1348,none,metformin,True,4,none
+1349,hypertension,painkiller,True,1,none
+1350,none,thyroxine,True,2,none
+1351,none,metformin,True,7,none
+1352,none,none,True,6,none
+1353,none,none,True,0,none
+1354,none,none,True,5,none
+1355,hypertension,none,True,5,none
+1356,none,statin,True,4,none
+1357,asthma,painkiller,True,3,none
+1358,diabetes,none,False,1,healing
+1359,none,metformin,True,0,none
+1360,none,inhaler,True,3,none
+1361,back pain,metformin,True,3,none
+1362,none,metformin,True,5,none
+1363,asthma,metformin,True,2,recovered
+1364,none,metformin,True,3,none
+1365,hypertension,inhaler,True,3,none
+1366,diabetes,none,True,3,none
+1367,none,thyroxine,False,0,none
+1368,none,statin,True,7,recovered
+1369,knee pain,inhaler,True,0,none
+1370,diabetes,inhaler,True,3,none
+1371,none,inhaler,True,5,none
+1372,none,statin,True,2,none
+1373,none,metformin,True,6,none
+1374,thyroid,painkiller,True,3,none
+1375,none,statin,True,4,healing
+1376,thyroid,inhaler,True,4,none
+1377,none,metformin,True,6,none
+1378,hypertension,inhaler,True,1,healing
+1379,none,thyroxine,True,4,none
+1380,hypertension,none,True,1,none
+1381,none,none,True,7,none
+1382,none,inhaler,True,1,none
+1383,thyroid,metformin,True,1,healing
+1384,none,thyroxine,True,6,none
+1385,none,thyroxine,True,1,none
+1386,none,painkiller,True,3,none
+1387,hypertension,metformin,True,5,none
+1388,none,metformin,False,0,healing
+1389,none,thyroxine,True,4,none
+1390,none,none,True,6,none
+1391,none,none,True,7,none
+1392,none,thyroxine,True,4,healing
+1393,none,statin,True,4,none
+1394,none,thyroxine,True,1,none
+1395,none,inhaler,True,2,none
+1396,none,painkiller,True,6,none
+1397,none,statin,True,0,none
+1398,none,metformin,True,2,none
+1399,diabetes,thyroxine,True,2,none
+1400,hypertension,thyroxine,True,4,none
+1401,none,statin,True,2,none
+1402,hypertension,thyroxine,True,3,none
+1403,back pain,inhaler,True,2,none
+1404,back pain,none,False,2,none
+1405,none,thyroxine,True,4,none
+1406,none,none,True,7,none
+1407,none,metformin,True,7,healing
+1408,none,metformin,True,2,none
+1409,none,thyroxine,True,1,none
+1410,knee pain,metformin,True,5,none
+1411,none,thyroxine,True,0,healing
+1412,none,none,True,3,none
+1413,none,statin,True,0,none
+1414,none,thyroxine,True,1,none
+1415,bone fracture,painkiller,True,2,none
+1416,none,statin,True,4,healing
+1417,none,none,False,0,none
+1418,none,none,True,2,none
+1419,diabetes,statin,True,0,none
+1420,none,painkiller,True,2,none
+1421,none,thyroxine,True,4,none
+1422,none,statin,True,7,none
+1423,none,thyroxine,True,5,none
+1424,none,painkiller,True,1,healing
+1425,none,thyroxine,True,0,none
+1426,none,statin,True,7,none
+1427,thyroid,none,False,3,none
+1428,hypertension,inhaler,True,6,none
+1429,back pain,metformin,True,1,none
+1430,hypertension,inhaler,True,5,healing
+1431,none,none,True,4,healing
+1432,none,metformin,True,5,healing
+1433,hypertension,painkiller,True,3,none
+1434,none,painkiller,True,6,none
+1435,none,statin,False,7,none
+1436,none,inhaler,True,2,none
+1437,asthma,thyroxine,True,5,none
+1438,knee pain,none,True,0,none
+1439,none,none,True,6,none
+1440,asthma,painkiller,True,6,none
+1441,none,none,False,6,none
+1442,none,painkiller,True,5,none
+1443,none,inhaler,True,7,none
+1444,none,thyroxine,False,6,none
+1445,hypertension,inhaler,True,6,none
+1446,none,thyroxine,False,7,none
+1447,none,metformin,True,3,none
+1448,none,statin,True,5,none
+1449,none,painkiller,True,1,none
+1450,back pain,none,False,5,healing
+1451,hypertension,thyroxine,True,3,none
+1452,thyroid,inhaler,True,4,none
+1453,none,painkiller,True,3,none
+1454,none,painkiller,True,7,recovered
+1455,hypertension,painkiller,True,0,recovered
+1456,none,inhaler,True,5,none
+1457,none,none,True,0,healing
+1458,none,none,True,2,none
+1459,hypertension,none,True,3,none
+1460,hypertension,metformin,True,3,none
+1461,none,statin,False,4,none
+1462,asthma,painkiller,True,0,none
+1463,hypertension,thyroxine,True,6,none
+1464,none,none,True,1,healing
+1465,diabetes,thyroxine,True,2,acute
+1466,none,inhaler,True,6,none
+1467,knee pain,statin,False,7,none
+1468,none,statin,True,3,none
+1469,none,thyroxine,True,7,none
+1470,asthma,inhaler,True,7,healing
+1471,none,inhaler,True,2,none
+1472,thyroid,metformin,True,3,none
+1473,none,painkiller,True,5,none
+1474,none,none,True,3,none
+1475,none,inhaler,True,4,none
+1476,diabetes,none,True,3,none
+1477,none,none,False,7,healing
+1478,knee pain,thyroxine,True,2,none
+1479,none,painkiller,True,2,none
+1480,none,none,True,4,none
+1481,none,thyroxine,True,4,none
+1482,shoulder dislocation,statin,True,2,none
+1483,asthma,inhaler,True,2,none
+1484,none,thyroxine,True,3,none
+1485,knee pain,metformin,True,6,none
+1486,back pain,thyroxine,True,0,healing
+1487,none,none,True,2,none
+1488,none,metformin,True,1,healing
+1489,none,painkiller,True,0,none
+1490,none,none,True,1,healing
+1491,none,metformin,True,0,none
+1492,knee pain,thyroxine,True,2,acute
+1493,none,none,True,4,none
+1494,thyroid,thyroxine,True,4,none
+1495,back pain,inhaler,True,2,none
+1496,asthma,painkiller,True,0,none
+1497,none,metformin,True,2,healing
+1498,none,statin,True,7,none
+1499,asthma,painkiller,True,6,recovered
+1500,none,statin,True,0,none
+1501,diabetes,thyroxine,True,5,acute
+1502,none,metformin,True,6,none
+1503,none,metformin,True,2,none
+1504,asthma,thyroxine,False,6,none
+1505,none,statin,True,6,none
+1506,knee pain,painkiller,True,5,recovered
+1507,diabetes,inhaler,True,6,none
+1508,hypertension,painkiller,True,1,none
+1509,none,statin,True,5,none
+1510,none,none,True,2,recovered
+1511,hypertension,statin,True,0,healing
+1512,diabetes,none,True,3,none
+1513,none,none,True,5,none
+1514,none,inhaler,True,4,none
+1515,thyroid,inhaler,False,3,none
+1516,hypertension,painkiller,True,2,none
+1517,hypertension,statin,False,0,acute
+1518,none,painkiller,True,7,none
+1519,hypertension,thyroxine,True,4,none
+1520,asthma,statin,False,2,none
+1521,none,inhaler,True,3,none
+1522,none,painkiller,True,4,healing
+1523,none,none,True,7,none
+1524,none,none,True,2,healing
+1525,diabetes,thyroxine,True,4,none
+1526,none,statin,True,1,none
+1527,none,thyroxine,True,7,none
+1528,none,thyroxine,True,7,none
+1529,none,statin,True,7,none
+1530,none,metformin,True,7,healing
+1531,hypertension,statin,True,7,none
+1532,diabetes,thyroxine,True,7,none
+1533,hypertension,painkiller,True,6,none
+1534,diabetes,metformin,True,4,none
+1535,hypertension,painkiller,True,1,healing
+1536,thyroid,thyroxine,True,7,none
+1537,thyroid,thyroxine,True,5,acute
+1538,asthma,thyroxine,True,4,none
+1539,none,painkiller,True,4,none
+1540,bone fracture,none,True,4,healing
+1541,none,statin,True,1,none
+1542,none,inhaler,True,2,none
+1543,asthma,none,False,3,none
+1544,thyroid,statin,True,4,none
+1545,asthma,none,False,5,none
+1546,thyroid,statin,False,3,none
+1547,none,metformin,True,3,none
+1548,back pain,painkiller,False,4,none
+1549,none,inhaler,True,1,healing
+1550,back pain,metformin,True,0,healing
+1551,none,metformin,True,0,none
+1552,none,statin,True,0,none
+1553,diabetes,thyroxine,True,4,none
+1554,none,painkiller,True,3,acute
+1555,none,thyroxine,True,7,none
+1556,none,thyroxine,True,7,none
+1557,none,thyroxine,True,0,none
+1558,asthma,painkiller,True,7,none
+1559,none,inhaler,False,6,none
+1560,shoulder dislocation,metformin,True,5,none
+1561,none,none,True,4,none
+1562,thyroid,inhaler,False,4,none
+1563,back pain,painkiller,True,7,recovered
+1564,none,statin,True,4,healing
+1565,none,inhaler,True,1,acute
+1566,none,inhaler,True,7,healing
+1567,thyroid,painkiller,True,5,none
+1568,thyroid,statin,True,2,none
+1569,none,none,True,1,healing
+1570,none,metformin,True,3,none
+1571,asthma,inhaler,True,4,recovered
+1572,hypertension,statin,True,1,none
+1573,none,statin,False,0,none
+1574,asthma,none,True,6,none
+1575,back pain,inhaler,True,6,none
+1576,none,statin,False,2,none
+1577,none,painkiller,True,6,none
+1578,asthma,painkiller,True,4,none
+1579,hypertension,none,True,1,none
+1580,shoulder dislocation,none,True,7,none
+1581,knee pain,statin,True,0,none
+1582,none,statin,True,6,none
+1583,hypertension,inhaler,True,0,none
+1584,hypertension,inhaler,False,6,none
+1585,none,metformin,True,1,none
+1586,none,statin,True,1,none
+1587,none,thyroxine,True,7,none
+1588,none,painkiller,False,6,none
+1589,none,thyroxine,True,5,none
+1590,none,painkiller,True,5,none
+1591,none,metformin,True,5,none
+1592,none,statin,True,5,none
+1593,knee pain,none,True,3,none
+1594,none,painkiller,True,4,none
+1595,thyroid,thyroxine,False,7,recovered
+1596,none,inhaler,True,5,none
+1597,none,thyroxine,True,0,acute
+1598,none,statin,True,6,none
+1599,asthma,painkiller,True,3,none
+1600,thyroid,thyroxine,True,0,none
+1601,asthma,metformin,True,7,none
+1602,hypertension,inhaler,True,7,none
+1603,none,metformin,False,1,none
+1604,hypertension,none,True,0,none
+1605,back pain,none,True,6,acute
+1606,hypertension,none,True,0,none
+1607,back pain,none,True,4,none
+1608,none,statin,True,1,healing
+1609,thyroid,statin,True,0,none
+1610,diabetes,statin,True,2,none
+1611,asthma,metformin,False,3,healing
+1612,diabetes,metformin,True,5,none
+1613,none,thyroxine,True,5,none
+1614,diabetes,inhaler,True,0,none
+1615,back pain,metformin,True,0,none
+1616,none,thyroxine,True,3,healing
+1617,back pain,none,True,0,none
+1618,none,none,True,1,none
+1619,none,metformin,True,0,none
+1620,none,statin,True,1,none
+1621,thyroid,thyroxine,True,6,none
+1622,none,painkiller,True,1,none
+1623,diabetes,inhaler,True,1,none
+1624,none,thyroxine,True,5,none
+1625,none,statin,False,3,none
+1626,none,painkiller,True,6,none
+1627,none,statin,True,1,none
+1628,none,metformin,True,0,none
+1629,none,statin,True,4,none
+1630,none,statin,True,1,none
+1631,shoulder dislocation,inhaler,True,0,none
+1632,asthma,statin,True,0,none
+1633,none,painkiller,False,7,healing
+1634,none,none,True,2,none
+1635,none,statin,True,0,none
+1636,hypertension,none,True,2,healing
+1637,back pain,inhaler,True,0,none
+1638,knee pain,painkiller,True,1,recovered
+1639,none,metformin,True,5,acute
+1640,none,none,True,2,none
+1641,back pain,metformin,True,2,none
+1642,none,painkiller,True,6,none
+1643,none,painkiller,True,2,none
+1644,none,painkiller,True,1,none
+1645,thyroid,painkiller,True,4,none
+1646,none,metformin,True,1,recovered
+1647,hypertension,none,True,6,none
+1648,none,thyroxine,True,7,none
+1649,none,statin,True,4,none
+1650,none,inhaler,True,1,none
+1651,none,painkiller,True,7,none
+1652,none,metformin,True,0,none
+1653,none,thyroxine,True,1,acute
+1654,none,metformin,True,4,none
+1655,shoulder dislocation,thyroxine,True,3,none
+1656,none,inhaler,True,6,none
+1657,thyroid,thyroxine,True,0,acute
+1658,none,inhaler,True,2,none
+1659,none,statin,True,1,none
+1660,diabetes,painkiller,True,5,none
+1661,none,painkiller,True,0,acute
+1662,none,painkiller,True,4,none
+1663,none,thyroxine,True,7,acute
+1664,hypertension,painkiller,True,2,acute
+1665,knee pain,metformin,True,4,none
+1666,back pain,statin,True,0,none
+1667,none,metformin,True,0,healing
+1668,none,metformin,True,0,acute
+1669,none,statin,True,0,recovered
+1670,asthma,statin,True,4,none
+1671,back pain,inhaler,True,3,none
+1672,none,thyroxine,True,0,none
+1673,asthma,inhaler,True,7,acute
+1674,asthma,none,True,6,none
+1675,asthma,none,False,2,none
+1676,diabetes,inhaler,False,7,none
+1677,none,inhaler,True,4,none
+1678,diabetes,thyroxine,True,1,none
+1679,none,statin,False,1,healing
+1680,diabetes,none,True,4,healing
+1681,none,statin,False,4,acute
+1682,knee pain,metformin,True,0,none
+1683,thyroid,metformin,False,6,none
+1684,diabetes,statin,True,4,none
+1685,none,metformin,False,2,none
+1686,thyroid,none,True,7,none
+1687,thyroid,none,True,1,recovered
+1688,diabetes,metformin,True,2,healing
+1689,shoulder dislocation,none,True,6,none
+1690,none,metformin,True,5,none
+1691,diabetes,thyroxine,True,6,none
+1692,none,thyroxine,True,2,none
+1693,none,statin,True,0,none
+1694,hypertension,metformin,True,5,none
+1695,asthma,thyroxine,False,6,healing
+1696,none,thyroxine,True,7,none
+1697,asthma,none,True,4,none
+1698,none,statin,True,5,none
+1699,hypertension,statin,True,7,none
+1700,asthma,thyroxine,True,1,none
+1701,none,thyroxine,True,1,none
+1702,none,statin,True,1,none
+1703,none,painkiller,True,2,none
+1704,hypertension,none,True,5,none
+1705,none,inhaler,True,1,none
+1706,none,none,True,1,none
+1707,none,inhaler,True,2,none
+1708,thyroid,statin,True,0,healing
+1709,none,statin,True,2,none
+1710,none,statin,False,6,none
+1711,none,metformin,True,2,none
+1712,none,metformin,True,5,none
+1713,none,metformin,True,0,none
+1714,none,statin,False,3,none
+1715,none,thyroxine,True,5,none
+1716,none,statin,True,7,recovered
+1717,none,inhaler,True,3,none
+1718,none,none,True,4,none
+1719,none,painkiller,False,4,none
+1720,diabetes,inhaler,True,6,none
+1721,hypertension,none,True,7,none
+1722,none,inhaler,True,2,none
+1723,none,none,True,7,none
+1724,hypertension,painkiller,True,6,none
+1725,knee pain,thyroxine,True,4,none
+1726,hypertension,none,True,3,acute
+1727,none,statin,True,7,none
+1728,none,inhaler,False,4,none
+1729,none,metformin,False,7,recovered
+1730,none,thyroxine,True,6,acute
+1731,none,painkiller,True,6,none
+1732,hypertension,inhaler,True,3,none
+1733,none,thyroxine,True,3,none
+1734,none,metformin,True,2,recovered
+1735,asthma,metformin,True,4,none
+1736,none,metformin,True,4,none
+1737,none,metformin,True,6,none
+1738,asthma,metformin,True,0,none
+1739,back pain,statin,True,0,none
+1740,thyroid,none,True,3,none
+1741,none,metformin,True,5,none
+1742,none,inhaler,True,2,none
+1743,hypertension,inhaler,True,1,none
+1744,diabetes,metformin,True,6,healing
+1745,hypertension,thyroxine,False,4,none
+1746,none,metformin,True,4,none
+1747,thyroid,painkiller,True,3,acute
+1748,thyroid,statin,True,3,none
+1749,none,painkiller,True,4,healing
+1750,none,none,True,3,healing
+1751,hypertension,inhaler,False,7,none
+1752,none,metformin,True,2,none
+1753,diabetes,none,True,7,none
+1754,none,none,True,4,none
+1755,none,metformin,True,4,none
+1756,thyroid,none,True,0,none
+1757,hypertension,inhaler,True,7,healing
+1758,none,metformin,False,3,none
+1759,diabetes,thyroxine,True,5,none
+1760,diabetes,metformin,True,0,none
+1761,none,inhaler,True,3,none
+1762,back pain,metformin,True,1,recovered
+1763,none,metformin,True,4,none
+1764,back pain,metformin,True,0,none
+1765,none,statin,False,4,none
+1766,hypertension,statin,False,6,none
+1767,none,inhaler,True,0,healing
+1768,bone fracture,none,True,0,healing
+1769,none,metformin,False,1,none
+1770,none,metformin,True,4,none
+1771,thyroid,painkiller,True,2,none
+1772,none,statin,True,3,none
+1773,knee pain,thyroxine,True,4,none
+1774,none,painkiller,True,3,none
+1775,none,statin,True,2,healing
+1776,diabetes,none,False,5,none
+1777,none,painkiller,True,5,none
+1778,thyroid,metformin,True,7,none
+1779,hypertension,metformin,True,7,none
+1780,none,inhaler,False,7,none
+1781,none,thyroxine,False,2,none
+1782,none,inhaler,False,3,none
+1783,hypertension,thyroxine,False,3,none
+1784,none,painkiller,True,3,none
+1785,none,painkiller,False,2,none
+1786,back pain,thyroxine,True,2,none
+1787,none,painkiller,True,2,none
+1788,thyroid,thyroxine,True,6,none
+1789,shoulder dislocation,thyroxine,True,6,healing
+1790,thyroid,inhaler,True,4,acute
+1791,none,metformin,True,3,none
+1792,thyroid,metformin,True,6,none
+1793,none,painkiller,False,4,none
+1794,none,inhaler,True,7,none
+1795,bone fracture,painkiller,True,1,none
+1796,none,statin,True,2,none
+1797,hypertension,painkiller,True,5,none
+1798,none,none,True,4,none
+1799,none,thyroxine,True,2,none
+1800,hypertension,inhaler,False,7,none
+1801,back pain,thyroxine,True,0,healing
+1802,none,thyroxine,True,3,none
+1803,none,thyroxine,True,6,healing
+1804,none,inhaler,True,6,none
+1805,none,metformin,True,2,none
+1806,none,statin,True,7,none
+1807,none,statin,True,6,none
+1808,none,painkiller,True,3,none
+1809,none,inhaler,True,4,healing
+1810,none,none,True,0,none
+1811,none,statin,True,3,none
+1812,back pain,statin,False,7,healing
+1813,none,thyroxine,True,7,none
+1814,none,inhaler,True,1,healing
+1815,thyroid,painkiller,False,2,acute
+1816,none,painkiller,True,3,none
+1817,thyroid,metformin,True,5,none
+1818,none,inhaler,True,5,none
+1819,none,inhaler,True,1,recovered
+1820,none,statin,True,3,none
+1821,none,thyroxine,True,4,none
+1822,none,inhaler,True,5,none
+1823,none,metformin,True,6,none
+1824,hypertension,thyroxine,True,7,none
+1825,none,thyroxine,False,2,acute
+1826,diabetes,metformin,True,2,healing
+1827,diabetes,metformin,True,1,none
+1828,diabetes,painkiller,False,5,recovered
+1829,none,metformin,True,5,none
+1830,none,inhaler,True,7,none
+1831,diabetes,painkiller,True,6,none
+1832,knee pain,thyroxine,True,0,none
+1833,hypertension,painkiller,True,5,recovered
+1834,none,thyroxine,True,0,none
+1835,none,none,False,1,none
+1836,hypertension,none,True,3,none
+1837,bone fracture,none,True,7,none
+1838,none,painkiller,True,0,recovered
+1839,none,inhaler,True,6,none
+1840,back pain,painkiller,True,2,none
+1841,none,inhaler,True,1,none
+1842,hypertension,metformin,False,1,none
+1843,diabetes,inhaler,True,2,none
+1844,diabetes,thyroxine,True,0,none
+1845,hypertension,thyroxine,True,4,recovered
+1846,none,painkiller,True,6,none
+1847,none,statin,False,1,none
+1848,diabetes,statin,False,5,none
+1849,thyroid,inhaler,True,3,healing
+1850,none,painkiller,False,1,none
+1851,none,painkiller,True,6,none
+1852,none,statin,True,5,none
+1853,hypertension,inhaler,False,5,healing
+1854,none,metformin,True,4,none
+1855,none,metformin,True,7,none
+1856,none,statin,True,2,none
+1857,thyroid,inhaler,True,5,none
+1858,none,statin,True,6,none
+1859,none,thyroxine,False,7,healing
+1860,none,inhaler,True,0,healing
+1861,none,none,True,7,none
+1862,none,thyroxine,True,2,none
+1863,diabetes,inhaler,True,2,healing
+1864,diabetes,statin,True,0,none
+1865,asthma,painkiller,True,2,none
+1866,none,statin,True,5,none
+1867,none,statin,True,2,none
+1868,thyroid,inhaler,True,1,healing
+1869,none,statin,True,3,none
+1870,diabetes,inhaler,True,0,none
+1871,knee pain,inhaler,False,1,none
+1872,none,statin,True,5,none
+1873,none,metformin,True,4,healing
+1874,none,metformin,True,1,none
+1875,none,thyroxine,True,1,none
+1876,thyroid,inhaler,True,2,none
+1877,none,statin,True,7,none
+1878,none,painkiller,True,3,none
+1879,knee pain,statin,True,1,none
+1880,none,statin,True,4,none
+1881,knee pain,metformin,True,2,none
+1882,none,none,True,6,recovered
+1883,knee pain,painkiller,True,1,none
+1884,none,inhaler,True,6,healing
+1885,none,thyroxine,True,4,none
+1886,none,thyroxine,True,0,none
+1887,none,thyroxine,True,5,recovered
+1888,none,inhaler,False,1,none
+1889,none,inhaler,True,0,none
+1890,diabetes,thyroxine,True,0,none
+1891,thyroid,thyroxine,True,7,none
+1892,thyroid,statin,True,4,none
+1893,diabetes,painkiller,True,2,acute
+1894,none,none,False,3,none
+1895,none,metformin,True,3,none
+1896,none,inhaler,True,1,none
+1897,none,none,True,5,none
+1898,diabetes,thyroxine,True,4,none
+1899,asthma,painkiller,True,0,none
+1900,asthma,thyroxine,True,1,none
+1901,knee pain,thyroxine,True,2,none
+1902,hypertension,thyroxine,True,5,none
+1903,bone fracture,statin,True,5,none
+1904,none,inhaler,True,3,healing
+1905,knee pain,thyroxine,True,5,acute
+1906,none,thyroxine,True,7,none
+1907,none,inhaler,False,3,none
+1908,hypertension,metformin,True,0,none
+1909,none,statin,True,7,none
+1910,none,statin,True,5,none
+1911,none,none,False,1,none
+1912,asthma,statin,False,5,none
+1913,knee pain,none,True,1,acute
+1914,none,metformin,True,3,none
+1915,shoulder dislocation,inhaler,True,7,none
+1916,asthma,thyroxine,True,6,none
+1917,none,painkiller,True,2,healing
+1918,hypertension,none,True,4,none
+1919,shoulder dislocation,painkiller,True,5,none
+1920,thyroid,painkiller,True,0,recovered
+1921,none,statin,True,3,healing
+1922,none,painkiller,True,3,none
+1923,asthma,thyroxine,True,1,acute
+1924,none,metformin,True,0,none
+1925,none,inhaler,True,3,healing
+1926,none,none,True,3,none
+1927,hypertension,statin,True,7,none
+1928,none,painkiller,True,5,none
+1929,diabetes,painkiller,True,6,none
+1930,diabetes,thyroxine,True,6,none
+1931,none,thyroxine,True,3,none
+1932,none,thyroxine,True,5,none
+1933,back pain,inhaler,True,0,none
+1934,diabetes,none,True,7,none
+1935,asthma,inhaler,False,5,none
+1936,none,painkiller,False,3,recovered
+1937,none,statin,True,3,none
+1938,hypertension,none,True,5,none
+1939,asthma,metformin,True,1,none
+1940,none,metformin,True,7,none
+1941,none,painkiller,True,2,healing
+1942,none,inhaler,True,4,none
+1943,none,inhaler,True,6,none
+1944,shoulder dislocation,painkiller,True,5,none
+1945,none,inhaler,True,0,none
+1946,none,metformin,True,4,none
+1947,asthma,metformin,True,3,none
+1948,hypertension,none,True,2,healing
+1949,none,painkiller,True,1,healing
+1950,diabetes,none,True,1,recovered
+1951,none,inhaler,True,0,none
+1952,back pain,painkiller,True,6,none
+1953,none,thyroxine,False,2,none
+1954,none,none,True,5,none
+1955,none,metformin,True,6,none
+1956,diabetes,statin,False,0,none
+1957,none,thyroxine,True,1,none
+1958,none,painkiller,True,3,none
+1959,none,metformin,False,7,none
+1960,none,thyroxine,True,0,none
+1961,none,statin,True,2,none
+1962,none,painkiller,True,5,none
+1963,none,inhaler,True,0,healing
+1964,none,thyroxine,True,5,none
+1965,none,statin,True,1,none
+1966,diabetes,statin,True,0,none
+1967,none,thyroxine,True,3,none
+1968,none,painkiller,True,5,none
+1969,asthma,thyroxine,True,1,none
+1970,shoulder dislocation,thyroxine,True,5,none
+1971,none,thyroxine,True,0,none
+1972,none,inhaler,True,4,none
+1973,hypertension,metformin,True,7,none
+1974,none,none,True,5,healing
+1975,none,inhaler,True,4,acute
+1976,none,thyroxine,True,1,none
+1977,shoulder dislocation,statin,True,3,none
+1978,hypertension,painkiller,True,6,none
+1979,none,inhaler,True,6,none
+1980,back pain,none,True,2,none
+1981,none,painkiller,True,3,none
+1982,none,none,True,0,none
+1983,hypertension,inhaler,True,1,none
+1984,none,statin,False,4,none
+1985,none,statin,True,2,recovered
+1986,none,painkiller,True,6,none
+1987,none,statin,True,1,acute
+1988,diabetes,metformin,True,1,acute
+1989,none,statin,True,7,none
+1990,diabetes,none,True,1,none
+1991,none,painkiller,True,0,acute
+1992,none,thyroxine,True,4,none
+1993,none,thyroxine,True,5,none
+1994,bone fracture,none,True,4,healing
+1995,hypertension,statin,True,4,none
+1996,asthma,thyroxine,True,6,none
+1997,none,painkiller,True,2,none
+1998,shoulder dislocation,none,True,5,none
+1999,none,statin,True,5,none
+2000,hypertension,metformin,True,5,acute
+2001,asthma,thyroxine,False,6,none
+2002,hypertension,painkiller,True,0,none
+2003,knee pain,statin,True,3,acute
+2004,hypertension,painkiller,True,4,acute
+2005,thyroid,statin,False,3,none
+2006,none,painkiller,True,6,none
+2007,none,thyroxine,True,7,none
+2008,none,statin,True,1,none
+2009,thyroid,painkiller,True,5,none
+2010,none,inhaler,True,1,acute
+2011,hypertension,inhaler,True,1,acute
+2012,none,metformin,True,4,acute
+2013,asthma,none,False,5,none
+2014,none,inhaler,True,7,none
+2015,hypertension,inhaler,True,6,none
+2016,none,metformin,True,1,acute
+2017,none,inhaler,True,0,none
+2018,diabetes,inhaler,False,5,none
+2019,none,painkiller,True,1,healing
+2020,thyroid,thyroxine,False,4,none
+2021,none,metformin,False,6,none
+2022,asthma,statin,True,0,healing
+2023,none,statin,True,7,none
+2024,none,none,True,4,healing
+2025,none,none,True,7,none
+2026,asthma,inhaler,True,1,none
+2027,diabetes,inhaler,True,0,none
+2028,none,statin,True,1,healing
+2029,back pain,metformin,True,0,none
+2030,none,thyroxine,True,3,none
+2031,none,painkiller,True,0,none
+2032,none,none,True,3,none
+2033,none,inhaler,False,1,none
+2034,none,none,True,0,none
+2035,none,statin,True,4,healing
+2036,none,metformin,True,5,none
+2037,thyroid,statin,False,0,healing
+2038,none,thyroxine,True,7,none
+2039,none,metformin,True,0,none
+2040,none,thyroxine,True,5,none
+2041,none,thyroxine,True,0,none
+2042,none,metformin,True,2,none
+2043,none,thyroxine,True,4,none
+2044,hypertension,none,True,0,none
+2045,none,inhaler,False,0,none
+2046,none,metformin,True,1,none
+2047,none,statin,True,5,none
+2048,asthma,statin,True,7,none
+2049,none,inhaler,False,6,none
+2050,none,statin,True,5,none
+2051,diabetes,inhaler,True,6,none
+2052,none,none,True,4,none
+2053,thyroid,statin,False,0,none
+2054,none,statin,True,0,healing
+2055,asthma,none,True,0,none
+2056,none,statin,True,6,none
+2057,hypertension,statin,True,3,healing
+2058,none,none,True,2,recovered
+2059,none,painkiller,True,4,none
+2060,hypertension,none,True,3,recovered
+2061,none,painkiller,True,7,none
+2062,none,none,True,0,none
+2063,hypertension,painkiller,True,7,healing
+2064,none,statin,True,5,none
+2065,hypertension,inhaler,True,4,none
+2066,none,painkiller,True,3,none
+2067,diabetes,inhaler,False,2,none
+2068,none,metformin,True,3,none
+2069,none,metformin,True,6,acute
+2070,none,statin,True,1,none
+2071,none,statin,True,0,none
+2072,none,inhaler,True,3,healing
+2073,none,thyroxine,True,5,none
+2074,back pain,metformin,True,2,healing
+2075,knee pain,inhaler,True,5,none
+2076,none,statin,True,5,healing
+2077,none,metformin,True,6,healing
+2078,knee pain,metformin,True,0,none
+2079,diabetes,painkiller,False,1,healing
+2080,none,metformin,True,5,none
+2081,none,statin,True,6,none
+2082,hypertension,inhaler,True,6,none
+2083,none,thyroxine,True,1,none
+2084,none,statin,True,3,acute
+2085,none,metformin,True,6,none
+2086,none,painkiller,True,0,none
+2087,none,painkiller,True,3,none
+2088,none,none,True,7,none
+2089,knee pain,inhaler,True,1,none
+2090,asthma,statin,True,4,none
+2091,none,metformin,True,3,none
+2092,none,thyroxine,True,6,none
+2093,diabetes,painkiller,True,4,healing
+2094,none,metformin,True,0,none
+2095,none,metformin,True,1,none
+2096,diabetes,statin,True,7,none
+2097,none,painkiller,True,6,none
+2098,none,thyroxine,True,3,none
+2099,thyroid,painkiller,True,3,healing
+2100,none,none,True,6,none
+2101,diabetes,painkiller,True,3,healing
+2102,none,painkiller,True,0,none
+2103,bone fracture,statin,True,5,none
+2104,diabetes,painkiller,True,5,healing
+2105,back pain,inhaler,True,0,healing
+2106,hypertension,thyroxine,True,7,none
+2107,none,none,True,7,none
+2108,knee pain,none,True,5,none
+2109,hypertension,thyroxine,True,5,none
+2110,none,inhaler,True,6,none
+2111,none,metformin,True,2,none
+2112,none,statin,True,6,none
+2113,none,inhaler,True,6,none
+2114,none,painkiller,True,5,none
+2115,thyroid,none,True,3,none
+2116,none,painkiller,False,0,none
+2117,none,inhaler,True,1,none
+2118,thyroid,metformin,True,0,none
+2119,none,painkiller,True,0,none
+2120,none,inhaler,True,7,none
+2121,none,inhaler,True,3,none
+2122,hypertension,painkiller,True,4,none
+2123,none,none,True,1,none
+2124,back pain,inhaler,True,4,none
+2125,hypertension,painkiller,True,7,none
+2126,none,statin,True,2,none
+2127,knee pain,thyroxine,True,3,none
+2128,none,painkiller,True,7,healing
+2129,none,none,True,5,none
+2130,none,thyroxine,True,4,none
+2131,none,inhaler,True,0,none
+2132,back pain,metformin,True,0,healing
+2133,diabetes,painkiller,True,2,none
+2134,knee pain,painkiller,True,6,none
+2135,shoulder dislocation,none,True,6,healing
+2136,none,inhaler,True,6,none
+2137,asthma,inhaler,True,2,none
+2138,none,metformin,True,7,none
+2139,shoulder dislocation,inhaler,True,1,none
+2140,none,statin,True,1,none
+2141,none,metformin,True,3,none
+2142,none,none,True,2,recovered
+2143,none,none,True,3,none
+2144,none,thyroxine,True,7,none
+2145,none,statin,False,7,none
+2146,none,painkiller,True,4,healing
+2147,none,statin,True,1,none
+2148,none,none,True,7,none
+2149,none,inhaler,True,6,none
+2150,none,painkiller,True,3,none
+2151,none,statin,True,6,healing
+2152,none,statin,False,2,none
+2153,none,inhaler,True,4,none
+2154,none,metformin,False,1,none
+2155,none,inhaler,True,3,none
+2156,thyroid,thyroxine,True,5,none
+2157,asthma,thyroxine,True,2,none
+2158,back pain,painkiller,True,7,none
+2159,none,none,True,7,none
+2160,none,metformin,True,3,none
+2161,shoulder dislocation,statin,True,1,none
+2162,none,painkiller,False,7,none
+2163,none,none,True,4,none
+2164,thyroid,none,True,0,none
+2165,none,painkiller,True,5,none
+2166,diabetes,painkiller,True,7,healing
+2167,none,statin,True,4,none
+2168,none,statin,True,7,none
+2169,none,inhaler,True,6,healing
+2170,none,thyroxine,True,6,none
+2171,knee pain,statin,False,7,none
+2172,diabetes,inhaler,True,3,healing
+2173,none,thyroxine,True,3,none
+2174,hypertension,metformin,True,6,none
+2175,diabetes,metformin,True,0,none
+2176,diabetes,metformin,True,6,none
+2177,none,statin,True,3,recovered
+2178,knee pain,thyroxine,True,5,healing
+2179,back pain,painkiller,True,4,none
+2180,none,thyroxine,True,1,none
+2181,knee pain,metformin,True,6,recovered
+2182,diabetes,none,True,4,none
+2183,knee pain,thyroxine,True,4,none
+2184,none,thyroxine,True,5,none
+2185,hypertension,inhaler,True,5,none
+2186,none,metformin,True,5,none
+2187,diabetes,none,True,5,none
+2188,hypertension,inhaler,True,4,none
+2189,none,none,False,6,none
+2190,diabetes,painkiller,True,1,none
+2191,none,none,True,3,none
+2192,asthma,painkiller,True,4,none
+2193,thyroid,none,True,1,none
+2194,asthma,statin,True,3,none
+2195,none,thyroxine,True,6,none
+2196,shoulder dislocation,thyroxine,True,6,none
+2197,hypertension,inhaler,False,1,none
+2198,none,painkiller,True,7,none
+2199,none,none,True,1,none
+2200,shoulder dislocation,none,True,4,none
+2201,hypertension,thyroxine,True,0,none
+2202,none,painkiller,True,4,none
+2203,none,none,True,1,none
+2204,none,none,True,1,none
+2205,back pain,none,True,1,none
+2206,none,metformin,False,6,none
+2207,none,metformin,True,2,none
+2208,asthma,metformin,True,7,none
+2209,none,painkiller,True,5,none
+2210,none,painkiller,True,4,healing
+2211,asthma,inhaler,False,0,healing
+2212,knee pain,none,True,5,none
+2213,none,metformin,True,3,none
+2214,thyroid,metformin,True,0,healing
+2215,none,statin,True,7,none
+2216,none,inhaler,True,5,none
+2217,none,metformin,True,6,none
+2218,none,metformin,True,0,none
+2219,none,metformin,False,7,none
+2220,none,statin,True,2,none
+2221,none,statin,True,7,none
+2222,diabetes,inhaler,True,6,none
+2223,diabetes,none,True,1,recovered
+2224,asthma,none,False,6,none
+2225,none,painkiller,True,0,none
+2226,none,inhaler,True,5,none
+2227,none,painkiller,True,1,none
+2228,none,none,True,4,healing
+2229,asthma,thyroxine,True,6,none
+2230,none,painkiller,True,1,acute
+2231,back pain,none,True,5,recovered
+2232,none,statin,True,1,recovered
+2233,none,statin,True,7,none
+2234,none,metformin,True,4,healing
+2235,none,statin,True,4,none
+2236,hypertension,thyroxine,True,5,none
+2237,none,thyroxine,True,5,none
+2238,diabetes,thyroxine,True,0,none
+2239,none,metformin,True,2,none
+2240,thyroid,none,True,5,none
+2241,none,metformin,True,3,healing
+2242,none,statin,True,4,none
+2243,none,thyroxine,True,6,none
+2244,none,metformin,True,6,none
+2245,diabetes,painkiller,True,4,none
+2246,asthma,metformin,True,3,none
+2247,diabetes,thyroxine,True,1,healing
+2248,none,inhaler,False,4,none
+2249,bone fracture,thyroxine,True,3,none
+2250,none,inhaler,True,0,none
+2251,none,thyroxine,True,6,none
+2252,bone fracture,none,True,5,healing
+2253,shoulder dislocation,inhaler,True,2,none
+2254,hypertension,inhaler,True,4,healing
+2255,none,painkiller,True,3,none
+2256,none,metformin,True,4,none
+2257,none,inhaler,True,1,none
+2258,asthma,statin,True,4,none
+2259,none,metformin,True,4,healing
+2260,diabetes,metformin,True,6,none
+2261,none,painkiller,True,1,none
+2262,thyroid,none,True,4,healing
+2263,none,metformin,False,5,none
+2264,shoulder dislocation,metformin,False,1,none
+2265,diabetes,statin,True,7,none
+2266,none,metformin,True,3,none
+2267,none,inhaler,True,2,none
+2268,none,painkiller,True,2,healing
+2269,none,painkiller,True,3,none
+2270,knee pain,none,True,0,none
+2271,none,painkiller,True,0,healing
+2272,thyroid,painkiller,True,5,none
+2273,none,statin,False,2,none
+2274,none,painkiller,True,3,none
+2275,none,thyroxine,True,4,none
+2276,diabetes,thyroxine,True,3,none
+2277,none,thyroxine,True,1,none
+2278,none,statin,True,3,healing
+2279,none,thyroxine,True,5,none
+2280,none,inhaler,True,6,none
+2281,none,thyroxine,True,0,recovered
+2282,thyroid,thyroxine,True,4,none
+2283,none,none,True,4,none
+2284,none,thyroxine,True,2,none
+2285,none,thyroxine,True,1,none
+2286,none,metformin,True,4,none
+2287,diabetes,inhaler,True,2,none
+2288,thyroid,statin,True,4,none
+2289,asthma,none,True,0,acute
+2290,asthma,statin,True,6,none
+2291,none,thyroxine,True,4,none
+2292,shoulder dislocation,metformin,True,0,none
+2293,none,thyroxine,False,7,recovered
+2294,thyroid,thyroxine,True,7,recovered
+2295,none,painkiller,True,5,recovered
+2296,none,painkiller,True,6,healing
+2297,none,none,True,3,none
+2298,none,none,True,7,none
+2299,none,statin,True,0,recovered
+2300,none,thyroxine,True,7,none
+2301,hypertension,painkiller,False,5,none
+2302,diabetes,statin,True,0,none
+2303,none,thyroxine,True,0,none
+2304,none,none,True,5,none
+2305,asthma,metformin,True,4,none
+2306,none,painkiller,True,5,none
+2307,none,painkiller,False,1,none
+2308,shoulder dislocation,statin,True,5,none
+2309,none,statin,True,7,healing
+2310,none,inhaler,True,0,none
+2311,diabetes,painkiller,True,6,healing
+2312,asthma,inhaler,True,7,none
+2313,none,metformin,True,2,healing
+2314,diabetes,painkiller,True,4,none
+2315,none,inhaler,True,1,none
+2316,none,metformin,True,6,none
+2317,none,thyroxine,True,7,none
+2318,none,inhaler,True,1,none
+2319,none,inhaler,True,6,none
+2320,none,statin,True,4,none
+2321,thyroid,metformin,True,2,healing
+2322,none,statin,True,3,none
+2323,none,inhaler,True,4,none
+2324,none,painkiller,True,1,none
+2325,hypertension,thyroxine,True,3,none
+2326,hypertension,none,True,1,none
+2327,hypertension,metformin,True,0,none
+2328,none,metformin,True,6,none
+2329,none,thyroxine,True,3,none
+2330,asthma,thyroxine,True,5,none
+2331,diabetes,metformin,True,4,none
+2332,none,metformin,True,4,none
+2333,none,thyroxine,True,2,none
+2334,thyroid,painkiller,True,3,none
+2335,none,thyroxine,True,2,none
+2336,knee pain,thyroxine,True,4,none
+2337,none,inhaler,True,2,none
+2338,none,painkiller,True,3,acute
+2339,none,metformin,True,4,none
+2340,none,metformin,True,1,none
+2341,hypertension,thyroxine,True,4,none
+2342,asthma,statin,True,6,none
+2343,none,none,False,2,acute
+2344,none,metformin,True,6,none
+2345,none,inhaler,True,2,none
+2346,back pain,none,True,4,none
+2347,none,statin,True,7,none
+2348,none,painkiller,True,0,none
+2349,none,inhaler,True,7,healing
+2350,none,thyroxine,True,0,none
+2351,thyroid,statin,True,0,acute
+2352,none,thyroxine,True,7,none
+2353,none,inhaler,True,6,acute
+2354,none,inhaler,True,7,none
+2355,none,thyroxine,True,7,none
+2356,none,none,False,1,none
+2357,none,metformin,True,1,none
+2358,thyroid,metformin,True,6,acute
+2359,thyroid,painkiller,True,1,healing
+2360,asthma,inhaler,True,4,none
+2361,diabetes,statin,True,5,none
+2362,none,thyroxine,True,7,none
+2363,none,statin,True,4,none
+2364,diabetes,thyroxine,True,3,none
+2365,hypertension,statin,True,0,none
+2366,hypertension,painkiller,True,3,healing
+2367,diabetes,thyroxine,False,0,none
+2368,knee pain,inhaler,True,2,none
+2369,hypertension,none,True,7,none
+2370,none,metformin,False,3,none
+2371,none,statin,True,4,none
+2372,none,painkiller,True,7,none
+2373,diabetes,metformin,True,2,none
+2374,none,statin,True,3,none
+2375,none,inhaler,True,2,acute
+2376,bone fracture,painkiller,True,5,none
+2377,none,inhaler,True,5,none
+2378,none,statin,True,5,none
+2379,none,statin,True,2,acute
+2380,thyroid,statin,True,2,none
+2381,asthma,painkiller,True,4,none
+2382,hypertension,inhaler,True,7,none
+2383,none,none,True,2,healing
+2384,back pain,none,True,4,none
+2385,none,statin,True,1,none
+2386,none,thyroxine,True,7,none
+2387,none,none,True,2,healing
+2388,none,inhaler,True,0,none
+2389,none,inhaler,True,4,none
+2390,back pain,painkiller,True,6,none
+2391,none,inhaler,True,1,none
+2392,thyroid,metformin,True,4,none
+2393,asthma,metformin,True,6,healing
+2394,none,inhaler,True,2,none
+2395,back pain,none,True,4,none
+2396,hypertension,metformin,True,7,none
+2397,hypertension,thyroxine,True,3,acute
+2398,none,statin,True,3,none
+2399,diabetes,metformin,True,0,none
+2400,none,metformin,True,4,none
+2401,none,none,True,2,acute
+2402,none,none,True,2,healing
+2403,none,thyroxine,True,6,none
+2404,asthma,painkiller,True,5,none
+2405,diabetes,thyroxine,True,5,none
+2406,none,painkiller,True,3,none
+2407,asthma,thyroxine,True,6,none
+2408,none,thyroxine,True,4,none
+2409,none,metformin,True,6,none
+2410,none,thyroxine,True,2,acute
+2411,asthma,painkiller,True,7,none
+2412,diabetes,thyroxine,True,1,healing
+2413,none,inhaler,True,2,none
+2414,none,metformin,True,4,healing
+2415,none,metformin,True,3,none
+2416,asthma,metformin,False,1,none
+2417,back pain,statin,True,2,none
+2418,none,thyroxine,True,5,none
+2419,none,painkiller,True,0,healing
+2420,none,thyroxine,True,0,acute
+2421,bone fracture,thyroxine,True,6,none
+2422,back pain,none,True,7,none
+2423,bone fracture,none,True,7,none
+2424,diabetes,none,True,7,none
+2425,none,statin,True,3,none
+2426,knee pain,thyroxine,True,7,none
+2427,knee pain,metformin,True,6,recovered
+2428,none,metformin,True,1,none
+2429,asthma,inhaler,True,0,none
+2430,knee pain,painkiller,True,6,healing
+2431,knee pain,none,True,0,none
+2432,diabetes,statin,True,2,none
+2433,none,inhaler,True,6,healing
+2434,asthma,statin,True,4,healing
+2435,none,metformin,True,6,healing
+2436,none,painkiller,True,6,healing
+2437,none,thyroxine,True,2,none
+2438,none,metformin,True,6,none
+2439,none,metformin,True,2,none
+2440,none,none,True,3,none
+2441,none,metformin,True,2,none
+2442,hypertension,statin,True,6,healing
+2443,hypertension,thyroxine,True,6,none
+2444,asthma,none,False,5,none
+2445,hypertension,inhaler,True,6,none
+2446,diabetes,metformin,True,6,none
+2447,none,none,True,1,none
+2448,none,none,False,1,none
+2449,none,none,False,4,healing
+2450,thyroid,statin,True,0,none
+2451,none,inhaler,True,0,none
+2452,none,none,True,4,none
+2453,asthma,statin,True,5,recovered
+2454,none,inhaler,True,4,none
+2455,none,thyroxine,False,2,none
+2456,none,statin,True,5,none
+2457,none,none,True,7,none
+2458,none,metformin,True,6,none
+2459,shoulder dislocation,statin,True,3,recovered
+2460,none,thyroxine,True,0,none
+2461,hypertension,inhaler,True,0,none
+2462,hypertension,thyroxine,True,6,none
+2463,none,inhaler,True,4,none
+2464,shoulder dislocation,statin,True,4,none
+2465,shoulder dislocation,inhaler,True,0,none
+2466,asthma,none,True,0,none
+2467,none,painkiller,True,7,none
+2468,knee pain,statin,False,2,none
+2469,none,metformin,True,0,healing
+2470,hypertension,thyroxine,True,7,none
+2471,none,thyroxine,False,5,none
+2472,none,statin,True,6,none
+2473,knee pain,metformin,True,6,none
+2474,back pain,statin,True,5,none
+2475,knee pain,none,True,4,none
+2476,none,painkiller,True,6,none
+2477,none,painkiller,True,1,healing
+2478,back pain,none,True,5,acute
+2479,none,metformin,True,7,recovered
+2480,hypertension,statin,True,5,none
+2481,none,metformin,True,6,none
+2482,none,metformin,False,1,none
+2483,knee pain,none,True,1,none
+2484,none,none,True,5,healing
+2485,hypertension,metformin,True,2,none
+2486,none,metformin,True,1,healing
+2487,none,inhaler,True,3,none
+2488,none,none,True,6,none
+2489,hypertension,metformin,True,7,none
+2490,shoulder dislocation,inhaler,True,3,acute
+2491,thyroid,painkiller,True,2,none
+2492,diabetes,painkiller,True,1,none
+2493,diabetes,painkiller,True,4,none
+2494,thyroid,metformin,True,2,none
+2495,none,inhaler,True,5,none
+2496,none,metformin,True,6,none
+2497,knee pain,painkiller,True,5,none
+2498,diabetes,painkiller,True,5,none
+2499,none,painkiller,True,0,none
+2500,asthma,statin,True,6,none
+2501,none,none,True,6,healing
+2502,thyroid,painkiller,True,2,none
+2503,asthma,metformin,True,3,none
+2504,thyroid,thyroxine,True,6,none
+2505,none,painkiller,True,7,acute
+2506,shoulder dislocation,thyroxine,True,7,recovered
+2507,hypertension,inhaler,True,5,none
+2508,asthma,none,True,7,none
+2509,none,inhaler,True,6,acute
+2510,none,none,True,4,none
+2511,none,thyroxine,True,6,none
+2512,none,painkiller,True,1,none
+2513,none,thyroxine,True,5,none
+2514,none,painkiller,True,3,none
+2515,none,inhaler,True,1,none
+2516,hypertension,painkiller,True,5,none
+2517,none,painkiller,True,7,none
+2518,none,statin,False,7,none
+2519,none,thyroxine,True,1,none
+2520,thyroid,none,False,2,none
+2521,none,metformin,True,2,none
+2522,none,metformin,True,3,healing
+2523,hypertension,metformin,True,1,none
+2524,hypertension,thyroxine,True,5,healing
+2525,none,statin,True,2,none
+2526,none,thyroxine,False,3,none
+2527,none,none,False,5,healing
+2528,none,painkiller,True,1,none
+2529,none,thyroxine,True,0,none
+2530,none,thyroxine,True,0,none
+2531,none,thyroxine,True,3,recovered
+2532,none,thyroxine,True,0,none
+2533,asthma,none,True,4,none
+2534,none,thyroxine,True,5,recovered
+2535,thyroid,statin,True,5,none
+2536,back pain,inhaler,True,3,recovered
+2537,knee pain,none,True,3,acute
+2538,none,statin,True,7,none
+2539,none,metformin,True,1,none
+2540,none,metformin,True,5,none
+2541,thyroid,none,True,4,none
+2542,none,inhaler,True,6,none
+2543,none,thyroxine,True,5,healing
+2544,none,none,True,3,none
+2545,none,thyroxine,True,7,none
+2546,thyroid,thyroxine,True,5,none
+2547,none,metformin,True,6,none
+2548,hypertension,inhaler,False,2,none
+2549,none,thyroxine,True,7,none
+2550,none,none,True,7,none
+2551,none,metformin,True,3,healing
+2552,hypertension,thyroxine,True,6,none
+2553,thyroid,painkiller,True,7,none
+2554,asthma,painkiller,True,7,none
+2555,none,painkiller,True,4,none
+2556,knee pain,metformin,True,5,none
+2557,none,metformin,True,3,none
+2558,none,none,True,0,none
+2559,hypertension,none,True,4,none
+2560,none,statin,True,2,none
+2561,none,thyroxine,False,6,none
+2562,none,painkiller,True,4,none
+2563,hypertension,metformin,True,3,recovered
+2564,none,statin,True,7,none
+2565,none,none,True,2,none
+2566,none,inhaler,False,2,none
+2567,diabetes,metformin,True,2,none
+2568,none,inhaler,True,0,none
+2569,shoulder dislocation,inhaler,False,4,recovered
+2570,diabetes,painkiller,True,5,none
+2571,none,metformin,True,3,none
+2572,hypertension,statin,True,6,none
+2573,none,statin,True,0,none
+2574,thyroid,metformin,False,2,healing
+2575,none,painkiller,True,5,none
+2576,none,thyroxine,True,7,none
+2577,diabetes,inhaler,True,3,none
+2578,none,statin,True,1,none
+2579,none,metformin,True,7,none
+2580,thyroid,none,True,3,none
+2581,asthma,none,True,1,none
+2582,none,metformin,True,1,none
+2583,thyroid,thyroxine,True,5,none
+2584,none,none,True,2,none
+2585,none,thyroxine,True,7,none
+2586,hypertension,metformin,True,1,healing
+2587,none,metformin,True,0,none
+2588,hypertension,inhaler,True,6,none
+2589,none,metformin,True,2,none
+2590,thyroid,thyroxine,False,7,none
+2591,none,statin,True,7,none
+2592,none,none,True,5,healing
+2593,none,none,True,1,none
+2594,diabetes,inhaler,True,6,none
+2595,none,statin,True,4,none
+2596,none,thyroxine,True,6,none
+2597,none,thyroxine,False,5,none
+2598,none,inhaler,True,5,none
+2599,diabetes,metformin,False,7,healing
+2600,knee pain,statin,True,0,none
+2601,none,none,True,4,none
+2602,none,statin,True,3,acute
+2603,none,inhaler,True,0,none
+2604,none,metformin,True,5,none
+2605,none,painkiller,True,4,none
+2606,diabetes,statin,True,4,none
+2607,none,metformin,True,5,none
+2608,knee pain,statin,True,7,none
+2609,none,none,True,2,healing
+2610,none,thyroxine,True,3,none
+2611,back pain,statin,True,0,none
+2612,none,thyroxine,True,0,none
+2613,asthma,thyroxine,True,5,none
+2614,none,thyroxine,True,5,none
+2615,diabetes,inhaler,True,0,none
+2616,none,none,True,1,none
+2617,none,thyroxine,True,0,none
+2618,none,none,True,1,none
+2619,hypertension,statin,True,2,recovered
+2620,hypertension,painkiller,True,7,healing
+2621,shoulder dislocation,none,True,1,none
+2622,hypertension,metformin,True,7,none
+2623,none,thyroxine,True,3,none
+2624,none,statin,True,6,none
+2625,asthma,thyroxine,True,5,none
+2626,knee pain,thyroxine,True,1,none
+2627,hypertension,statin,True,5,none
+2628,none,statin,True,3,none
+2629,thyroid,inhaler,True,3,none
+2630,none,inhaler,True,3,none
+2631,none,inhaler,True,3,none
+2632,none,none,True,6,none
+2633,none,metformin,True,6,none
+2634,diabetes,metformin,True,0,healing
+2635,none,none,True,5,none
+2636,none,inhaler,True,3,none
+2637,none,metformin,True,4,none
+2638,hypertension,inhaler,True,2,recovered
+2639,none,statin,True,4,none
+2640,none,none,True,0,none
+2641,none,inhaler,True,3,recovered
+2642,none,none,True,1,none
+2643,diabetes,thyroxine,True,5,none
+2644,none,none,True,6,none
+2645,none,none,True,0,none
+2646,asthma,inhaler,True,2,none
+2647,none,none,False,7,none
+2648,knee pain,painkiller,True,1,none
+2649,diabetes,painkiller,True,6,none
+2650,none,thyroxine,True,1,none
+2651,none,statin,True,3,none
+2652,back pain,painkiller,True,2,recovered
+2653,hypertension,metformin,False,5,none
+2654,hypertension,statin,True,5,none
+2655,hypertension,none,True,6,healing
+2656,none,painkiller,True,2,none
+2657,none,thyroxine,True,1,none
+2658,none,thyroxine,True,2,none
+2659,diabetes,statin,True,7,none
+2660,knee pain,inhaler,True,4,none
+2661,none,metformin,True,3,healing
+2662,none,none,False,7,none
+2663,bone fracture,none,True,3,none
+2664,none,statin,True,4,none
+2665,none,thyroxine,True,4,none
+2666,none,thyroxine,True,2,none
+2667,none,inhaler,True,1,none
+2668,none,metformin,True,2,none
+2669,none,none,True,4,none
+2670,none,statin,True,3,recovered
+2671,diabetes,inhaler,True,3,none
+2672,asthma,metformin,True,3,none
+2673,knee pain,none,True,2,none
+2674,back pain,metformin,False,5,none
+2675,thyroid,none,True,7,none
+2676,none,painkiller,True,4,none
+2677,none,metformin,True,6,recovered
+2678,none,metformin,True,1,acute
+2679,none,painkiller,True,5,none
+2680,none,statin,True,6,none
+2681,hypertension,inhaler,True,2,none
+2682,diabetes,thyroxine,False,5,none
+2683,none,metformin,True,3,none
+2684,hypertension,statin,True,5,none
+2685,none,painkiller,True,4,none
+2686,none,thyroxine,True,1,recovered
+2687,none,inhaler,True,6,none
+2688,bone fracture,inhaler,True,0,none
+2689,knee pain,metformin,False,2,healing
+2690,none,painkiller,True,7,none
+2691,knee pain,painkiller,True,7,none
+2692,none,none,True,0,none
+2693,none,inhaler,True,6,none
+2694,none,statin,True,4,none
+2695,diabetes,metformin,True,0,recovered
+2696,none,inhaler,True,3,none
+2697,none,metformin,True,2,healing
+2698,none,none,True,1,acute
+2699,none,inhaler,True,3,none
+2700,none,metformin,True,4,healing
+2701,asthma,statin,True,2,none
+2702,none,inhaler,True,4,none
+2703,shoulder dislocation,none,True,4,none
+2704,bone fracture,thyroxine,False,4,none
+2705,none,thyroxine,True,2,none
+2706,none,metformin,True,3,none
+2707,hypertension,inhaler,True,5,none
+2708,none,inhaler,True,4,none
+2709,none,none,True,1,none
+2710,none,thyroxine,True,3,none
+2711,diabetes,painkiller,True,4,none
+2712,none,statin,True,2,none
+2713,none,painkiller,True,4,recovered
+2714,none,thyroxine,True,4,none
+2715,back pain,inhaler,True,0,acute
+2716,hypertension,statin,True,0,none
+2717,none,statin,True,3,recovered
+2718,none,none,True,7,recovered
+2719,none,painkiller,True,6,none
+2720,diabetes,metformin,True,0,recovered
+2721,none,metformin,True,2,none
+2722,hypertension,none,True,0,none
+2723,thyroid,inhaler,False,2,acute
+2724,none,inhaler,True,4,none
+2725,asthma,metformin,True,3,none
+2726,diabetes,thyroxine,True,0,none
+2727,asthma,none,True,0,none
+2728,back pain,thyroxine,True,3,none
+2729,none,none,True,2,healing
+2730,none,none,False,5,none
+2731,none,metformin,True,7,none
+2732,none,metformin,True,2,none
+2733,none,painkiller,True,0,none
+2734,thyroid,thyroxine,True,5,none
+2735,none,inhaler,True,2,none
+2736,none,statin,True,2,recovered
+2737,hypertension,painkiller,True,0,none
+2738,asthma,thyroxine,True,0,none
+2739,diabetes,none,True,6,healing
+2740,none,statin,True,0,healing
+2741,none,statin,True,1,none
+2742,none,painkiller,True,0,none
+2743,shoulder dislocation,statin,True,5,healing
+2744,bone fracture,painkiller,True,1,recovered
+2745,none,statin,True,4,none
+2746,hypertension,painkiller,True,2,none
+2747,asthma,painkiller,True,1,none
+2748,none,statin,True,4,none
+2749,diabetes,thyroxine,True,7,healing
+2750,none,metformin,True,5,none
+2751,none,metformin,True,2,none
+2752,knee pain,none,False,2,healing
+2753,hypertension,inhaler,True,2,none
+2754,asthma,thyroxine,True,7,none
+2755,none,statin,True,5,none
+2756,none,metformin,True,7,none
+2757,none,none,True,7,none
+2758,knee pain,statin,True,3,none
+2759,none,none,True,3,none
+2760,none,statin,True,1,none
+2761,none,painkiller,True,1,none
+2762,none,statin,True,2,recovered
+2763,none,metformin,True,7,none
+2764,thyroid,metformin,True,7,recovered
+2765,none,statin,True,4,none
+2766,thyroid,metformin,True,1,recovered
+2767,none,thyroxine,False,0,recovered
+2768,none,statin,True,5,none
+2769,none,metformin,True,7,acute
+2770,diabetes,none,True,0,none
+2771,diabetes,none,True,1,none
+2772,hypertension,none,True,4,none
+2773,asthma,inhaler,True,0,none
+2774,none,none,True,2,none
+2775,none,painkiller,True,2,none
+2776,none,none,True,3,none
+2777,none,thyroxine,True,3,none
+2778,none,thyroxine,True,3,none
+2779,none,inhaler,True,5,none
+2780,none,thyroxine,False,7,acute
+2781,none,metformin,True,4,healing
+2782,none,none,True,2,none
+2783,asthma,metformin,False,4,none
+2784,none,inhaler,True,0,none
+2785,none,metformin,False,6,acute
+2786,back pain,painkiller,False,2,recovered
+2787,thyroid,metformin,True,3,none
+2788,knee pain,metformin,True,5,none
+2789,none,painkiller,True,7,none
+2790,hypertension,thyroxine,False,3,none
+2791,none,none,True,5,acute
+2792,none,painkiller,True,0,none
+2793,hypertension,metformin,True,7,healing
+2794,none,statin,True,2,none
+2795,none,none,True,7,none
+2796,asthma,none,True,7,none
+2797,diabetes,statin,True,4,healing
+2798,thyroid,inhaler,True,7,none
+2799,back pain,inhaler,True,4,none
+2800,diabetes,none,False,7,healing
+2801,none,thyroxine,True,0,none
+2802,none,painkiller,True,5,healing
+2803,none,inhaler,True,2,none
+2804,none,inhaler,True,4,none
+2805,diabetes,metformin,True,6,none
+2806,none,metformin,True,3,none
+2807,asthma,inhaler,True,3,none
+2808,diabetes,thyroxine,True,4,none
+2809,none,metformin,True,5,healing
+2810,none,painkiller,True,2,none
+2811,none,thyroxine,True,4,none
+2812,none,painkiller,True,0,healing
+2813,none,painkiller,True,2,none
+2814,asthma,none,True,4,none
+2815,none,painkiller,True,6,healing
+2816,none,painkiller,True,3,none
+2817,none,thyroxine,True,2,acute
+2818,none,metformin,True,1,none
+2819,diabetes,painkiller,True,2,none
+2820,asthma,statin,False,3,none
+2821,none,thyroxine,True,6,none
+2822,bone fracture,inhaler,False,2,none
+2823,none,painkiller,False,0,none
+2824,none,painkiller,True,6,none
+2825,none,thyroxine,True,3,none
+2826,none,thyroxine,True,3,none
+2827,none,thyroxine,True,5,none
+2828,diabetes,inhaler,True,6,none
+2829,none,painkiller,True,0,healing
+2830,thyroid,thyroxine,True,7,none
+2831,none,statin,True,1,none
+2832,knee pain,inhaler,True,2,none
+2833,diabetes,statin,True,0,none
+2834,none,statin,True,2,healing
+2835,none,statin,True,2,none
+2836,asthma,inhaler,False,1,acute
+2837,none,metformin,False,7,none
+2838,none,inhaler,True,2,none
+2839,thyroid,thyroxine,True,6,none
+2840,shoulder dislocation,painkiller,True,5,acute
+2841,asthma,statin,True,0,none
+2842,diabetes,thyroxine,False,6,none
+2843,none,statin,True,7,healing
+2844,none,statin,True,2,recovered
+2845,hypertension,painkiller,True,2,none
+2846,none,thyroxine,True,7,none
+2847,none,none,True,1,none
+2848,diabetes,statin,True,2,healing
+2849,none,painkiller,True,7,recovered
+2850,hypertension,none,True,3,none
+2851,none,inhaler,True,4,recovered
+2852,none,statin,True,5,none
+2853,hypertension,statin,False,3,none
+2854,asthma,painkiller,True,6,none
+2855,none,inhaler,False,1,none
+2856,knee pain,thyroxine,True,7,recovered
+2857,none,thyroxine,True,5,none
+2858,none,none,True,2,acute
+2859,none,inhaler,True,0,none
+2860,none,statin,True,2,none
+2861,none,none,True,5,none
+2862,diabetes,thyroxine,True,2,none
+2863,diabetes,statin,True,7,healing
+2864,knee pain,painkiller,True,1,none
+2865,thyroid,thyroxine,True,6,none
+2866,shoulder dislocation,none,True,2,none
+2867,hypertension,thyroxine,True,6,none
+2868,none,painkiller,True,0,none
+2869,none,thyroxine,True,0,none
+2870,none,inhaler,True,4,recovered
+2871,none,painkiller,True,4,acute
+2872,diabetes,none,True,2,none
+2873,hypertension,statin,True,0,none
+2874,none,thyroxine,True,2,none
+2875,knee pain,thyroxine,True,3,none
+2876,none,metformin,True,7,healing
+2877,none,none,True,7,none
+2878,none,none,True,1,none
+2879,none,statin,False,7,none
+2880,none,inhaler,True,1,recovered
+2881,knee pain,statin,True,0,none
+2882,asthma,painkiller,True,7,none
+2883,none,none,True,3,none
+2884,none,thyroxine,False,7,none
+2885,hypertension,inhaler,True,0,none
+2886,thyroid,inhaler,True,3,healing
+2887,none,none,True,7,acute
+2888,none,none,True,6,recovered
+2889,knee pain,statin,True,6,none
+2890,asthma,metformin,True,5,none
+2891,knee pain,none,True,6,none
+2892,none,none,True,0,none
+2893,diabetes,statin,True,4,acute
+2894,none,none,True,7,none
+2895,hypertension,painkiller,True,2,none
+2896,none,statin,True,1,none
+2897,diabetes,painkiller,False,1,none
+2898,none,none,True,5,none
+2899,hypertension,thyroxine,True,3,none
+2900,diabetes,none,True,4,none
+2901,thyroid,metformin,True,3,none
+2902,diabetes,inhaler,True,4,none
+2903,none,statin,True,3,none
+2904,asthma,metformin,True,0,none
+2905,none,painkiller,True,5,healing
+2906,hypertension,statin,True,0,none
+2907,diabetes,metformin,True,6,none
+2908,none,statin,True,6,none
+2909,shoulder dislocation,painkiller,True,1,none
+2910,none,statin,False,5,none
+2911,none,painkiller,True,3,healing
+2912,none,inhaler,True,6,none
+2913,none,none,True,5,none
+2914,none,statin,True,7,none
+2915,none,statin,True,3,recovered
+2916,none,painkiller,True,6,none
+2917,asthma,inhaler,True,0,none
+2918,none,painkiller,True,7,none
+2919,none,painkiller,True,6,none
+2920,none,statin,True,7,none
+2921,knee pain,statin,False,3,none
+2922,knee pain,thyroxine,True,1,none
+2923,none,thyroxine,True,5,healing
+2924,asthma,painkiller,True,1,none
+2925,hypertension,thyroxine,False,6,none
+2926,none,inhaler,True,3,none
+2927,none,painkiller,True,6,none
+2928,diabetes,statin,False,7,healing
+2929,none,inhaler,True,7,recovered
+2930,knee pain,painkiller,True,1,none
+2931,shoulder dislocation,inhaler,True,1,healing
+2932,none,metformin,True,3,none
+2933,none,none,True,3,recovered
+2934,none,metformin,True,0,healing
+2935,thyroid,painkiller,True,0,none
+2936,diabetes,painkiller,True,7,none
+2937,hypertension,painkiller,True,6,none
+2938,hypertension,none,True,4,none
+2939,none,metformin,True,7,none
+2940,back pain,statin,False,3,none
+2941,none,inhaler,True,4,none
+2942,none,metformin,False,3,none
+2943,none,metformin,False,6,none
+2944,none,statin,True,4,healing
+2945,none,inhaler,True,2,acute
+2946,none,none,True,3,recovered
+2947,none,metformin,True,1,healing
+2948,none,none,True,7,none
+2949,none,thyroxine,True,4,none
+2950,none,painkiller,True,2,none
+2951,thyroid,metformin,True,7,none
+2952,hypertension,inhaler,True,2,none
+2953,none,thyroxine,True,6,none
+2954,none,thyroxine,True,0,none
+2955,back pain,metformin,True,2,none
+2956,none,metformin,True,6,none
+2957,none,painkiller,True,4,none
+2958,back pain,thyroxine,True,2,acute
+2959,none,metformin,True,7,none
+2960,diabetes,painkiller,True,7,none
+2961,none,inhaler,True,2,none
+2962,thyroid,inhaler,False,0,none
+2963,none,thyroxine,True,0,none
+2964,bone fracture,metformin,True,3,none
+2965,asthma,painkiller,True,5,none
+2966,none,painkiller,True,1,none
+2967,asthma,thyroxine,True,2,none
+2968,knee pain,inhaler,True,1,none
+2969,none,metformin,True,6,none
+2970,knee pain,painkiller,True,2,recovered
+2971,none,inhaler,True,5,none
+2972,none,painkiller,True,7,none
+2973,none,metformin,True,7,none
+2974,knee pain,statin,True,0,none
+2975,shoulder dislocation,inhaler,True,4,healing
+2976,knee pain,none,True,7,none
+2977,none,painkiller,True,5,none
+2978,back pain,painkiller,False,3,none
+2979,none,metformin,True,7,none
+2980,none,statin,True,7,acute
+2981,none,statin,True,2,healing
+2982,bone fracture,statin,True,4,none
+2983,hypertension,inhaler,True,6,none
+2984,none,painkiller,True,0,none
+2985,hypertension,none,True,5,none
+2986,none,statin,False,3,none
+2987,none,painkiller,True,1,healing
+2988,none,thyroxine,True,7,none
+2989,none,metformin,True,3,none
+2990,none,metformin,False,1,healing
+2991,diabetes,painkiller,True,2,none
+2992,none,none,True,5,none
+2993,none,painkiller,True,1,none
+2994,diabetes,none,True,1,none
+2995,none,inhaler,True,6,none
+2996,none,thyroxine,True,7,acute
+2997,none,metformin,True,3,none
+2998,none,statin,True,2,none
+2999,none,statin,True,6,none
+3000,none,metformin,True,0,none
+3001,none,thyroxine,True,7,none
+3002,none,thyroxine,True,3,none
+3003,diabetes,painkiller,True,2,healing
+3004,none,statin,True,7,none
+3005,none,metformin,True,7,healing
+3006,diabetes,statin,True,5,none
+3007,diabetes,inhaler,True,4,none
+3008,none,metformin,False,6,acute
+3009,asthma,thyroxine,True,7,none
+3010,diabetes,statin,True,6,acute
+3011,none,none,True,6,none
+3012,knee pain,none,True,7,recovered
+3013,none,inhaler,True,0,acute
+3014,none,none,True,5,recovered
+3015,diabetes,inhaler,True,1,healing
+3016,thyroid,inhaler,True,4,none
+3017,none,thyroxine,True,1,healing
+3018,none,thyroxine,True,2,none
+3019,none,metformin,True,0,none
+3020,none,statin,True,5,acute
+3021,none,painkiller,True,0,none
+3022,thyroid,none,True,3,none
+3023,none,statin,True,7,healing
+3024,none,statin,True,7,none
+3025,none,inhaler,True,2,none
+3026,none,none,False,1,none
+3027,none,thyroxine,True,1,acute
+3028,none,statin,True,6,healing
+3029,shoulder dislocation,inhaler,True,5,none
+3030,none,thyroxine,True,1,none
+3031,none,inhaler,True,1,healing
+3032,none,statin,True,6,none
+3033,none,painkiller,True,0,none
+3034,none,statin,True,0,none
+3035,thyroid,statin,True,1,recovered
+3036,thyroid,none,False,3,none
+3037,none,none,True,4,none
+3038,asthma,painkiller,False,7,none
+3039,diabetes,statin,False,2,none
+3040,none,none,True,1,none
+3041,none,inhaler,True,2,none
+3042,none,inhaler,True,1,acute
+3043,none,painkiller,True,5,acute
+3044,none,painkiller,True,5,none
+3045,asthma,metformin,True,3,none
+3046,none,thyroxine,True,4,none
+3047,none,inhaler,True,1,none
+3048,none,thyroxine,True,6,none
+3049,none,metformin,True,1,none
+3050,hypertension,metformin,True,7,none
+3051,asthma,painkiller,True,4,none
+3052,asthma,thyroxine,True,1,none
+3053,thyroid,statin,True,0,recovered
+3054,none,thyroxine,True,3,healing
+3055,thyroid,inhaler,True,0,none
+3056,none,thyroxine,True,5,none
+3057,none,inhaler,True,3,none
+3058,none,inhaler,True,0,none
+3059,none,inhaler,False,5,none
+3060,none,statin,True,7,none
+3061,hypertension,statin,True,0,recovered
+3062,hypertension,metformin,True,5,none
+3063,none,none,True,1,healing
+3064,none,statin,True,3,none
+3065,hypertension,statin,True,3,none
+3066,none,metformin,True,1,none
+3067,diabetes,metformin,False,5,none
+3068,none,metformin,True,3,recovered
+3069,thyroid,thyroxine,True,3,none
+3070,none,inhaler,True,1,none
+3071,none,statin,True,7,none
+3072,hypertension,painkiller,True,2,acute
+3073,none,inhaler,True,4,healing
+3074,none,none,True,5,none
+3075,thyroid,metformin,True,6,healing
+3076,none,none,False,5,none
+3077,none,painkiller,True,0,none
+3078,asthma,painkiller,True,3,none
+3079,none,painkiller,True,6,none
+3080,back pain,metformin,True,7,none
+3081,none,metformin,False,6,none
+3082,diabetes,none,True,4,none
+3083,none,inhaler,True,1,none
+3084,none,painkiller,False,3,none
+3085,diabetes,none,True,6,none
+3086,none,thyroxine,True,6,none
+3087,diabetes,statin,True,6,none
+3088,none,statin,True,4,none
+3089,none,inhaler,True,5,none
+3090,none,inhaler,True,5,none
+3091,asthma,inhaler,False,0,none
+3092,hypertension,none,True,7,none
+3093,none,none,True,5,none
+3094,diabetes,painkiller,True,4,none
+3095,none,none,True,6,acute
+3096,hypertension,metformin,True,2,none
+3097,none,none,True,3,none
+3098,none,statin,False,6,none
+3099,none,statin,True,0,none
+3100,none,metformin,True,0,recovered
+3101,thyroid,none,True,6,healing
+3102,hypertension,none,True,0,none
+3103,hypertension,thyroxine,True,6,none
+3104,none,thyroxine,True,2,none
+3105,hypertension,statin,True,7,none
+3106,none,inhaler,True,4,none
+3107,diabetes,painkiller,True,0,none
+3108,none,statin,True,2,none
+3109,none,painkiller,True,3,none
+3110,knee pain,metformin,True,3,none
+3111,none,none,True,6,none
+3112,asthma,thyroxine,True,1,none
+3113,none,painkiller,True,7,healing
+3114,diabetes,statin,True,2,none
+3115,none,painkiller,True,0,none
+3116,none,metformin,True,5,acute
+3117,none,inhaler,True,2,none
+3118,thyroid,statin,True,2,none
+3119,none,none,True,6,none
+3120,none,none,True,4,none
+3121,hypertension,thyroxine,True,1,none
+3122,none,metformin,True,2,none
+3123,thyroid,inhaler,True,7,none
+3124,none,inhaler,True,0,none
+3125,none,metformin,True,5,none
+3126,none,thyroxine,True,7,acute
+3127,thyroid,none,True,6,healing
+3128,hypertension,inhaler,True,1,acute
+3129,hypertension,metformin,True,7,none
+3130,diabetes,thyroxine,True,3,recovered
+3131,back pain,none,True,2,none
+3132,thyroid,metformin,True,5,none
+3133,knee pain,thyroxine,True,4,none
+3134,none,statin,True,6,none
+3135,none,metformin,True,0,none
+3136,none,inhaler,True,5,none
+3137,thyroid,metformin,True,7,none
+3138,thyroid,none,False,2,healing
+3139,hypertension,metformin,True,6,none
+3140,none,painkiller,True,4,none
+3141,none,none,False,7,none
+3142,diabetes,thyroxine,True,6,none
+3143,none,statin,True,3,none
+3144,hypertension,none,True,2,none
+3145,none,thyroxine,True,4,none
+3146,none,thyroxine,True,5,none
+3147,back pain,statin,True,0,none
+3148,none,inhaler,False,0,none
+3149,knee pain,inhaler,True,3,none
+3150,none,metformin,False,1,healing
+3151,none,inhaler,True,7,none
+3152,thyroid,metformin,True,6,none
+3153,asthma,none,True,6,none
+3154,thyroid,painkiller,True,7,healing
+3155,hypertension,painkiller,True,5,none
+3156,diabetes,painkiller,True,7,none
+3157,knee pain,painkiller,True,2,none
+3158,none,none,True,5,healing
+3159,none,metformin,True,4,none
+3160,none,statin,False,6,none
+3161,thyroid,statin,True,6,none
+3162,none,inhaler,True,3,none
+3163,none,none,True,3,none
+3164,none,none,True,5,none
+3165,none,painkiller,True,5,none
+3166,asthma,statin,True,4,none
+3167,asthma,thyroxine,True,1,none
+3168,thyroid,statin,True,5,none
+3169,asthma,statin,True,7,recovered
+3170,none,thyroxine,True,1,none
+3171,diabetes,inhaler,True,3,none
+3172,none,metformin,True,3,none
+3173,diabetes,inhaler,True,3,none
+3174,none,painkiller,True,6,none
+3175,none,thyroxine,True,7,acute
+3176,none,thyroxine,True,3,none
+3177,knee pain,inhaler,True,7,none
+3178,none,painkiller,True,3,recovered
+3179,hypertension,painkiller,True,2,none
+3180,none,metformin,True,6,none
+3181,none,inhaler,True,6,none
+3182,thyroid,none,True,2,none
+3183,none,none,True,2,none
+3184,none,none,True,0,none
+3185,none,metformin,True,2,none
+3186,none,metformin,True,5,healing
+3187,none,thyroxine,True,2,none
+3188,none,statin,True,5,none
+3189,diabetes,metformin,True,1,none
+3190,knee pain,painkiller,True,3,healing
+3191,none,statin,True,4,none
+3192,hypertension,none,True,5,acute
+3193,hypertension,none,True,1,none
+3194,none,statin,True,0,none
+3195,hypertension,inhaler,True,1,none
+3196,none,thyroxine,True,4,none
+3197,thyroid,thyroxine,True,1,healing
+3198,none,inhaler,True,6,healing
+3199,none,painkiller,True,1,none
+3200,none,statin,True,2,none
+3201,knee pain,statin,True,0,none
+3202,none,metformin,True,6,none
+3203,asthma,none,True,7,none
+3204,knee pain,none,False,6,none
+3205,none,statin,True,5,none
+3206,knee pain,metformin,True,2,none
+3207,diabetes,painkiller,True,4,none
+3208,none,painkiller,True,7,none
+3209,none,metformin,True,0,none
+3210,asthma,thyroxine,True,5,none
+3211,none,thyroxine,True,5,none
+3212,none,statin,True,4,none
+3213,knee pain,painkiller,True,7,none
+3214,knee pain,thyroxine,True,4,none
+3215,none,metformin,True,7,none
+3216,none,inhaler,True,5,none
+3217,knee pain,none,True,1,healing
+3218,asthma,statin,True,7,acute
+3219,diabetes,painkiller,True,1,healing
+3220,none,thyroxine,True,1,healing
+3221,hypertension,thyroxine,True,1,none
+3222,hypertension,metformin,True,0,acute
+3223,none,thyroxine,True,5,none
+3224,asthma,none,True,2,none
+3225,none,statin,True,0,none
+3226,hypertension,thyroxine,True,6,none
+3227,none,inhaler,True,1,none
+3228,none,inhaler,False,7,none
+3229,none,painkiller,True,3,healing
+3230,none,painkiller,True,4,none
+3231,none,statin,True,5,none
+3232,none,inhaler,True,1,none
+3233,hypertension,inhaler,False,1,none
+3234,none,painkiller,True,4,none
+3235,none,thyroxine,True,4,none
+3236,back pain,inhaler,True,2,none
+3237,none,thyroxine,True,0,none
+3238,none,none,True,7,acute
+3239,none,metformin,True,5,none
+3240,back pain,painkiller,True,6,healing
+3241,none,thyroxine,True,4,recovered
+3242,none,metformin,True,6,none
+3243,asthma,thyroxine,True,5,healing
+3244,asthma,thyroxine,True,0,none
+3245,knee pain,statin,True,5,none
+3246,diabetes,thyroxine,False,1,none
+3247,none,inhaler,True,3,acute
+3248,none,inhaler,True,6,none
+3249,none,thyroxine,True,3,none
+3250,diabetes,painkiller,True,7,none
+3251,hypertension,painkiller,True,2,none
+3252,diabetes,painkiller,False,2,none
+3253,none,none,True,2,none
+3254,none,inhaler,True,6,none
+3255,none,metformin,True,3,none
+3256,shoulder dislocation,none,True,4,none
+3257,none,metformin,True,6,none
+3258,asthma,thyroxine,True,4,none
+3259,none,thyroxine,True,4,none
+3260,none,thyroxine,True,1,none
+3261,none,inhaler,True,0,none
+3262,diabetes,painkiller,True,1,none
+3263,hypertension,none,True,7,none
+3264,hypertension,metformin,True,5,none
+3265,asthma,statin,True,2,healing
+3266,none,painkiller,False,2,healing
+3267,hypertension,none,True,6,none
+3268,hypertension,metformin,True,4,recovered
+3269,hypertension,statin,True,6,none
+3270,hypertension,none,True,1,none
+3271,none,none,True,6,none
+3272,knee pain,painkiller,True,6,healing
+3273,shoulder dislocation,thyroxine,True,1,none
+3274,diabetes,painkiller,True,4,none
+3275,none,none,True,0,recovered
+3276,none,painkiller,True,0,none
+3277,none,painkiller,True,1,none
+3278,none,painkiller,True,7,none
+3279,shoulder dislocation,metformin,True,1,none
+3280,none,thyroxine,True,0,none
+3281,none,none,True,3,none
+3282,back pain,thyroxine,True,3,none
+3283,knee pain,statin,True,2,none
+3284,none,metformin,True,1,none
+3285,none,statin,True,0,healing
+3286,none,metformin,True,4,none
+3287,thyroid,inhaler,True,4,none
+3288,knee pain,statin,True,3,none
+3289,none,inhaler,True,0,recovered
+3290,none,painkiller,True,3,none
+3291,hypertension,thyroxine,True,6,none
+3292,none,statin,True,3,none
+3293,none,none,True,6,none
+3294,knee pain,painkiller,True,1,none
+3295,none,metformin,True,1,none
+3296,diabetes,none,True,7,recovered
+3297,none,none,True,0,recovered
+3298,thyroid,painkiller,True,2,none
+3299,diabetes,thyroxine,True,1,recovered
+3300,none,thyroxine,True,2,recovered
+3301,none,none,True,3,none
+3302,none,painkiller,True,5,none
+3303,diabetes,none,True,3,none
+3304,none,none,True,7,none
+3305,none,metformin,True,0,none
+3306,none,thyroxine,True,0,acute
+3307,none,statin,True,5,healing
+3308,none,thyroxine,True,3,none
+3309,diabetes,none,True,2,none
+3310,hypertension,statin,False,2,none
+3311,none,painkiller,True,3,none
+3312,thyroid,painkiller,True,7,none
+3313,none,statin,True,4,none
+3314,asthma,statin,False,4,none
+3315,asthma,thyroxine,True,2,none
+3316,thyroid,none,True,6,none
+3317,thyroid,painkiller,True,7,none
+3318,hypertension,painkiller,True,4,none
+3319,diabetes,painkiller,True,5,none
+3320,asthma,none,True,5,none
+3321,none,inhaler,True,6,none
+3322,none,metformin,True,6,recovered
+3323,none,thyroxine,False,1,none
+3324,none,painkiller,False,0,healing
+3325,asthma,inhaler,True,0,acute
+3326,back pain,inhaler,True,4,none
+3327,hypertension,painkiller,True,7,healing
+3328,knee pain,inhaler,True,3,recovered
+3329,none,thyroxine,True,1,none
+3330,thyroid,metformin,True,4,none
+3331,none,statin,False,5,recovered
+3332,knee pain,metformin,True,7,none
+3333,asthma,metformin,True,3,acute
+3334,shoulder dislocation,painkiller,True,5,none
+3335,thyroid,painkiller,True,3,none
+3336,none,none,True,7,none
+3337,none,inhaler,True,2,healing
+3338,thyroid,inhaler,True,1,none
+3339,none,statin,True,1,none
+3340,thyroid,none,True,2,none
+3341,none,statin,True,3,none
+3342,none,painkiller,True,3,none
+3343,none,thyroxine,True,6,none
+3344,hypertension,none,True,5,none
+3345,none,inhaler,False,7,none
+3346,diabetes,statin,True,6,none
+3347,none,none,True,4,healing
+3348,none,none,True,0,none
+3349,asthma,metformin,True,5,none
+3350,none,none,True,2,acute
+3351,none,none,True,6,acute
+3352,diabetes,inhaler,True,4,none
+3353,knee pain,thyroxine,True,1,none
+3354,none,statin,True,1,none
+3355,hypertension,thyroxine,True,7,acute
+3356,back pain,none,True,1,none
+3357,hypertension,inhaler,True,0,none
+3358,knee pain,inhaler,False,2,none
+3359,back pain,inhaler,True,5,none
+3360,knee pain,inhaler,True,6,none
+3361,diabetes,metformin,True,0,none
+3362,none,none,True,3,none
+3363,none,metformin,True,3,none
+3364,none,metformin,True,1,acute
+3365,none,none,True,2,none
+3366,none,inhaler,True,6,none
+3367,none,statin,True,4,recovered
+3368,none,inhaler,True,3,none
+3369,none,inhaler,True,4,none
+3370,none,metformin,True,5,recovered
+3371,none,thyroxine,True,4,none
+3372,none,inhaler,False,6,recovered
+3373,thyroid,none,False,5,none
+3374,asthma,none,True,5,none
+3375,knee pain,none,True,3,none
+3376,diabetes,metformin,True,4,none
+3377,none,statin,True,4,acute
+3378,diabetes,statin,True,5,none
+3379,diabetes,statin,True,5,acute
+3380,none,inhaler,True,4,recovered
+3381,asthma,inhaler,True,0,none
+3382,none,thyroxine,True,7,none
+3383,hypertension,thyroxine,True,6,none
+3384,none,thyroxine,True,5,none
+3385,asthma,metformin,True,2,none
+3386,none,statin,True,1,none
+3387,none,inhaler,True,0,none
+3388,none,thyroxine,True,4,none
+3389,back pain,metformin,True,0,healing
+3390,none,painkiller,True,6,none
+3391,diabetes,thyroxine,False,6,none
+3392,none,inhaler,True,6,none
+3393,none,thyroxine,True,6,none
+3394,none,metformin,True,0,none
+3395,hypertension,painkiller,True,2,none
+3396,thyroid,painkiller,True,2,none
+3397,hypertension,metformin,True,4,healing
+3398,none,thyroxine,False,7,none
+3399,none,inhaler,True,6,none
+3400,none,metformin,True,5,none
+3401,asthma,statin,False,0,none
+3402,none,metformin,True,7,none
+3403,none,none,True,2,none
+3404,diabetes,thyroxine,True,6,none
+3405,back pain,statin,True,2,none
+3406,none,inhaler,False,0,none
+3407,hypertension,statin,True,2,none
+3408,none,painkiller,False,3,none
+3409,none,painkiller,True,7,acute
+3410,thyroid,metformin,True,7,none
+3411,none,metformin,True,6,none
+3412,none,none,True,2,none
+3413,knee pain,painkiller,True,4,none
+3414,none,statin,True,4,none
+3415,diabetes,metformin,True,1,none
+3416,none,inhaler,True,7,none
+3417,none,inhaler,False,6,none
+3418,none,painkiller,True,1,healing
+3419,none,statin,True,0,acute
+3420,none,statin,True,5,none
+3421,hypertension,none,True,4,none
+3422,none,statin,True,1,none
+3423,none,inhaler,True,0,none
+3424,none,statin,True,1,none
+3425,diabetes,metformin,True,2,none
+3426,hypertension,metformin,True,7,none
+3427,knee pain,painkiller,True,3,none
+3428,bone fracture,painkiller,True,7,none
+3429,back pain,statin,True,1,none
+3430,asthma,thyroxine,True,2,none
+3431,diabetes,statin,True,6,acute
+3432,none,none,True,7,none
+3433,none,inhaler,True,7,none
+3434,hypertension,inhaler,True,3,none
+3435,none,statin,True,7,healing
+3436,none,thyroxine,True,1,none
+3437,none,inhaler,True,4,none
+3438,knee pain,thyroxine,True,3,none
+3439,none,inhaler,True,6,none
+3440,none,metformin,True,5,none
+3441,hypertension,none,True,5,none
+3442,none,inhaler,True,7,healing
+3443,thyroid,statin,True,2,none
+3444,hypertension,metformin,True,4,none
+3445,none,thyroxine,True,2,none
+3446,diabetes,none,True,7,none
+3447,none,thyroxine,True,7,none
+3448,asthma,thyroxine,True,5,none
+3449,none,inhaler,False,1,none
+3450,none,metformin,False,2,healing
+3451,none,none,True,0,none
+3452,asthma,metformin,True,2,acute
+3453,diabetes,metformin,True,2,none
+3454,thyroid,painkiller,True,6,healing
+3455,hypertension,inhaler,True,4,none
+3456,asthma,thyroxine,True,2,none
+3457,none,metformin,True,7,recovered
+3458,hypertension,thyroxine,True,3,none
+3459,none,metformin,True,2,none
+3460,knee pain,none,True,5,recovered
+3461,diabetes,statin,True,1,none
+3462,thyroid,statin,True,0,none
+3463,asthma,statin,True,7,recovered
+3464,none,inhaler,True,0,none
+3465,none,inhaler,True,5,none
+3466,asthma,thyroxine,True,2,none
+3467,none,inhaler,True,0,none
+3468,none,statin,True,4,healing
+3469,none,inhaler,True,0,none
+3470,none,statin,True,1,none
+3471,none,metformin,True,2,none
+3472,asthma,painkiller,True,0,none
+3473,none,statin,True,7,healing
+3474,none,statin,True,5,none
+3475,hypertension,none,False,1,none
+3476,none,painkiller,True,5,none
+3477,diabetes,none,True,0,none
+3478,none,none,True,1,healing
+3479,none,none,True,5,acute
+3480,none,statin,True,2,none
+3481,diabetes,thyroxine,True,1,none
+3482,none,none,True,0,none
+3483,back pain,inhaler,True,1,none
+3484,knee pain,inhaler,True,2,healing
+3485,asthma,inhaler,True,1,none
+3486,none,statin,True,4,acute
+3487,none,metformin,True,7,none
+3488,none,painkiller,True,5,none
+3489,none,painkiller,True,0,none
+3490,bone fracture,metformin,True,5,recovered
+3491,none,none,True,1,none
+3492,none,inhaler,True,4,none
+3493,knee pain,painkiller,True,5,none
+3494,none,none,True,4,none
+3495,none,statin,True,3,none
+3496,shoulder dislocation,inhaler,True,1,none
+3497,none,none,False,3,healing
+3498,diabetes,thyroxine,True,4,none
+3499,none,statin,True,5,none
+3500,hypertension,painkiller,True,5,none
+3501,none,painkiller,True,5,none
+3502,diabetes,statin,True,2,healing
+3503,none,statin,True,1,none
+3504,none,thyroxine,True,6,none
+3505,none,painkiller,True,3,recovered
+3506,none,metformin,True,0,none
+3507,asthma,painkiller,True,6,none
+3508,diabetes,metformin,False,5,healing
+3509,none,thyroxine,True,5,none
+3510,none,painkiller,True,6,none
+3511,knee pain,metformin,True,6,none
+3512,hypertension,thyroxine,True,2,none
+3513,none,none,True,3,none
+3514,asthma,thyroxine,True,1,acute
+3515,hypertension,metformin,False,0,healing
+3516,none,thyroxine,True,2,none
+3517,none,thyroxine,True,4,none
+3518,back pain,inhaler,False,6,none
+3519,none,thyroxine,True,6,none
+3520,hypertension,metformin,True,3,none
+3521,none,statin,True,2,none
+3522,none,none,True,4,none
+3523,none,thyroxine,True,5,none
+3524,none,metformin,False,1,none
+3525,asthma,painkiller,False,7,none
+3526,asthma,painkiller,True,5,none
+3527,diabetes,metformin,True,1,none
+3528,none,inhaler,True,6,none
+3529,none,painkiller,True,7,healing
+3530,none,metformin,True,4,none
+3531,diabetes,statin,True,2,healing
+3532,diabetes,metformin,True,3,none
+3533,hypertension,statin,True,7,none
+3534,asthma,painkiller,True,1,none
+3535,none,none,True,1,none
+3536,none,thyroxine,True,7,none
+3537,none,none,True,6,none
+3538,none,thyroxine,True,2,none
+3539,none,painkiller,True,5,healing
+3540,hypertension,none,False,6,none
+3541,none,statin,True,1,none
+3542,none,thyroxine,True,0,none
+3543,none,thyroxine,True,4,healing
+3544,none,none,True,3,none
+3545,diabetes,inhaler,True,2,none
+3546,hypertension,painkiller,True,0,healing
+3547,none,inhaler,False,1,none
+3548,none,none,True,1,acute
+3549,none,metformin,True,7,recovered
+3550,asthma,none,True,0,none
+3551,knee pain,painkiller,True,1,none
+3552,none,statin,True,7,none
+3553,none,statin,True,4,none
+3554,none,metformin,True,6,healing
+3555,hypertension,painkiller,True,1,none
+3556,none,inhaler,True,3,none
+3557,shoulder dislocation,statin,True,4,none
+3558,hypertension,painkiller,True,7,none
+3559,none,statin,True,2,none
+3560,none,thyroxine,True,6,none
+3561,shoulder dislocation,painkiller,False,4,none
+3562,diabetes,thyroxine,True,2,none
+3563,none,metformin,False,2,none
+3564,none,statin,True,4,none
+3565,none,none,True,3,none
+3566,thyroid,inhaler,True,7,acute
+3567,hypertension,metformin,True,6,none
+3568,asthma,none,True,1,none
+3569,none,none,True,5,none
+3570,knee pain,metformin,True,4,healing
+3571,none,metformin,True,2,recovered
+3572,none,statin,True,4,none
+3573,none,inhaler,True,2,none
+3574,none,painkiller,True,2,none
+3575,back pain,statin,False,0,recovered
+3576,none,painkiller,True,5,none
+3577,none,painkiller,True,6,none
+3578,knee pain,none,False,3,none
+3579,diabetes,painkiller,False,6,none
+3580,none,statin,True,5,none
+3581,none,statin,True,7,none
+3582,asthma,inhaler,True,3,none
+3583,none,thyroxine,True,7,none
+3584,none,inhaler,False,5,healing
+3585,none,statin,True,7,none
+3586,none,thyroxine,True,2,none
+3587,none,painkiller,False,6,none
+3588,asthma,none,True,2,none
+3589,asthma,inhaler,True,1,none
+3590,asthma,metformin,True,2,none
+3591,diabetes,none,True,2,none
+3592,diabetes,thyroxine,True,6,none
+3593,hypertension,none,True,5,none
+3594,thyroid,metformin,True,3,acute
+3595,none,metformin,True,2,none
+3596,none,inhaler,True,1,none
+3597,diabetes,painkiller,False,7,none
+3598,none,inhaler,True,7,acute
+3599,asthma,statin,True,0,none
+3600,back pain,statin,True,6,healing
+3601,none,none,True,7,none
+3602,hypertension,metformin,False,0,none
+3603,none,none,True,7,none
+3604,asthma,thyroxine,True,5,none
+3605,none,thyroxine,True,6,none
+3606,hypertension,statin,True,7,none
+3607,none,painkiller,False,1,none
+3608,asthma,none,True,5,none
+3609,none,thyroxine,True,6,healing
+3610,diabetes,statin,False,7,none
+3611,hypertension,none,True,2,none
+3612,hypertension,metformin,True,1,none
+3613,none,thyroxine,True,0,none
+3614,diabetes,painkiller,True,7,none
+3615,asthma,thyroxine,True,7,none
+3616,none,metformin,True,6,none
+3617,none,statin,True,7,none
+3618,none,thyroxine,True,5,recovered
+3619,knee pain,metformin,True,3,none
+3620,diabetes,statin,True,2,acute
+3621,diabetes,inhaler,False,2,none
+3622,knee pain,statin,True,5,none
+3623,none,thyroxine,True,5,none
+3624,hypertension,statin,False,4,none
+3625,diabetes,painkiller,True,2,none
+3626,bone fracture,thyroxine,True,4,none
+3627,none,statin,True,4,none
+3628,none,inhaler,True,3,healing
+3629,none,statin,True,4,none
+3630,none,inhaler,True,4,none
+3631,none,thyroxine,True,4,recovered
+3632,none,statin,False,4,none
+3633,none,metformin,True,4,none
+3634,back pain,painkiller,True,1,none
+3635,back pain,inhaler,True,4,none
+3636,none,none,True,5,none
+3637,asthma,inhaler,True,1,none
+3638,thyroid,statin,True,7,none
+3639,none,inhaler,True,1,none
+3640,none,statin,True,1,none
+3641,none,thyroxine,True,5,none
+3642,none,thyroxine,True,2,none
+3643,asthma,painkiller,True,1,none
+3644,none,metformin,True,6,none
+3645,diabetes,none,True,2,none
+3646,none,painkiller,False,7,healing
+3647,none,thyroxine,False,1,none
+3648,none,metformin,True,1,none
+3649,none,none,True,1,none
+3650,thyroid,metformin,False,3,none
+3651,asthma,thyroxine,True,2,none
+3652,none,painkiller,True,2,acute
+3653,none,none,False,3,none
+3654,diabetes,thyroxine,True,4,none
+3655,none,statin,True,1,healing
+3656,hypertension,painkiller,True,0,healing
+3657,none,none,False,2,none
+3658,hypertension,metformin,True,2,none
+3659,none,statin,True,6,none
+3660,back pain,metformin,True,0,none
+3661,none,thyroxine,True,0,none
+3662,none,thyroxine,True,5,healing
+3663,none,statin,True,0,none
+3664,bone fracture,statin,True,7,none
+3665,none,none,True,3,none
+3666,thyroid,metformin,True,1,none
+3667,none,inhaler,True,1,none
+3668,none,thyroxine,False,0,none
+3669,asthma,inhaler,True,4,none
+3670,thyroid,inhaler,True,1,none
+3671,asthma,statin,True,4,none
+3672,none,metformin,False,1,healing
+3673,thyroid,inhaler,True,6,none
+3674,none,metformin,True,6,none
+3675,none,statin,True,5,healing
+3676,none,painkiller,False,6,none
+3677,none,painkiller,True,4,none
+3678,none,painkiller,False,3,none
+3679,none,painkiller,True,1,none
+3680,bone fracture,inhaler,True,1,none
+3681,hypertension,inhaler,True,2,none
+3682,none,thyroxine,True,1,none
+3683,asthma,inhaler,True,2,none
+3684,none,none,True,5,none
+3685,none,statin,True,0,none
+3686,none,none,True,2,none
+3687,none,painkiller,False,7,healing
+3688,none,inhaler,True,0,none
+3689,diabetes,inhaler,True,1,none
+3690,none,none,True,2,none
+3691,asthma,thyroxine,False,0,none
+3692,knee pain,thyroxine,False,5,healing
+3693,none,none,True,2,none
+3694,asthma,none,True,0,none
+3695,none,statin,False,2,none
+3696,none,thyroxine,True,5,none
+3697,asthma,painkiller,True,0,none
+3698,none,metformin,True,5,none
+3699,none,painkiller,False,4,none
+3700,none,inhaler,True,1,none
+3701,thyroid,inhaler,True,1,none
+3702,none,none,True,2,none
+3703,none,painkiller,True,6,none
+3704,asthma,metformin,False,0,none
+3705,none,thyroxine,True,4,none
+3706,none,thyroxine,True,1,none
+3707,none,thyroxine,True,2,none
+3708,none,painkiller,True,1,recovered
+3709,hypertension,none,True,5,none
+3710,none,none,False,4,healing
+3711,none,inhaler,True,7,acute
+3712,none,painkiller,True,1,none
+3713,none,inhaler,True,5,none
+3714,diabetes,thyroxine,True,6,none
+3715,thyroid,inhaler,True,7,recovered
+3716,asthma,inhaler,True,7,none
+3717,none,thyroxine,True,5,none
+3718,none,none,True,5,none
+3719,none,inhaler,True,3,none
+3720,thyroid,none,True,5,none
+3721,none,metformin,True,7,none
+3722,thyroid,none,True,4,none
+3723,none,statin,True,6,none
+3724,none,statin,True,0,none
+3725,knee pain,thyroxine,True,4,recovered
+3726,none,statin,False,2,healing
+3727,none,metformin,True,0,acute
+3728,none,none,True,1,none
+3729,none,none,True,4,acute
+3730,hypertension,painkiller,True,0,none
+3731,back pain,inhaler,True,1,none
+3732,hypertension,inhaler,True,5,none
+3733,none,inhaler,True,4,recovered
+3734,diabetes,none,True,0,none
+3735,none,none,True,5,none
+3736,hypertension,painkiller,True,2,none
+3737,none,inhaler,True,5,none
+3738,none,painkiller,True,6,recovered
+3739,diabetes,none,True,1,none
+3740,none,metformin,True,1,healing
+3741,none,inhaler,True,2,none
+3742,thyroid,statin,True,2,none
+3743,none,inhaler,False,2,none
+3744,none,statin,True,0,none
+3745,hypertension,thyroxine,True,2,none
+3746,asthma,statin,True,5,none
+3747,none,painkiller,True,5,none
+3748,none,metformin,False,3,healing
+3749,diabetes,none,True,5,healing
+3750,none,painkiller,False,7,none
+3751,hypertension,painkiller,True,0,none
+3752,none,metformin,True,2,none
+3753,none,thyroxine,True,2,none
+3754,diabetes,painkiller,True,3,healing
+3755,none,metformin,True,4,none
+3756,none,metformin,True,7,none
+3757,none,thyroxine,True,2,none
+3758,none,metformin,True,1,acute
+3759,none,thyroxine,True,2,none
+3760,none,none,True,0,acute
+3761,none,inhaler,False,0,none
+3762,back pain,none,True,7,none
+3763,diabetes,none,False,2,none
+3764,back pain,none,True,0,acute
+3765,none,metformin,True,6,none
+3766,none,none,True,6,none
+3767,none,thyroxine,True,7,none
+3768,none,thyroxine,True,5,none
+3769,none,painkiller,True,6,acute
+3770,hypertension,painkiller,True,6,none
+3771,none,thyroxine,True,1,none
+3772,none,painkiller,True,7,none
+3773,none,thyroxine,True,5,none
+3774,none,painkiller,True,2,none
+3775,none,none,True,7,none
+3776,none,statin,True,1,none
+3777,none,painkiller,True,3,none
+3778,hypertension,inhaler,True,4,none
+3779,none,statin,True,3,none
+3780,none,metformin,True,2,none
+3781,none,none,True,4,healing
+3782,none,statin,True,2,none
+3783,asthma,none,True,7,acute
+3784,none,thyroxine,True,5,none
+3785,thyroid,metformin,True,7,none
+3786,none,statin,True,7,none
+3787,diabetes,inhaler,True,5,none
+3788,knee pain,thyroxine,True,7,none
+3789,knee pain,painkiller,True,5,none
+3790,none,thyroxine,True,6,none
+3791,none,painkiller,True,4,none
+3792,hypertension,painkiller,False,2,none
+3793,none,metformin,True,4,none
+3794,asthma,painkiller,False,1,none
+3795,diabetes,thyroxine,True,0,recovered
+3796,asthma,thyroxine,False,2,acute
+3797,none,painkiller,True,3,none
+3798,none,statin,True,3,none
+3799,none,thyroxine,True,2,none
+3800,diabetes,metformin,True,1,none
+3801,none,painkiller,True,2,none
+3802,none,none,True,7,none
+3803,thyroid,metformin,True,4,none
+3804,asthma,metformin,True,0,healing
+3805,none,none,True,1,none
+3806,none,statin,True,5,none
+3807,none,inhaler,True,0,none
+3808,none,painkiller,False,3,recovered
+3809,none,painkiller,True,0,none
+3810,hypertension,inhaler,True,6,none
+3811,diabetes,metformin,True,0,acute
+3812,shoulder dislocation,statin,True,2,acute
+3813,none,statin,True,6,none
+3814,bone fracture,statin,True,7,healing
+3815,none,statin,True,6,none
+3816,hypertension,metformin,True,6,none
+3817,bone fracture,painkiller,True,5,none
+3818,hypertension,thyroxine,True,6,none
+3819,none,painkiller,True,6,none
+3820,none,inhaler,True,6,acute
+3821,thyroid,inhaler,True,6,healing
+3822,back pain,painkiller,True,3,none
+3823,none,none,True,0,recovered
+3824,asthma,metformin,False,4,none
+3825,back pain,inhaler,True,0,none
+3826,none,metformin,True,2,none
+3827,none,painkiller,True,1,none
+3828,bone fracture,metformin,True,1,none
+3829,none,painkiller,True,6,recovered
+3830,hypertension,statin,True,7,none
+3831,hypertension,none,True,1,none
+3832,none,metformin,True,7,recovered
+3833,asthma,painkiller,True,4,acute
+3834,none,inhaler,True,0,none
+3835,none,inhaler,True,5,none
+3836,hypertension,none,True,5,none
+3837,none,metformin,True,6,none
+3838,none,statin,True,3,recovered
+3839,none,none,True,0,healing
+3840,none,metformin,False,1,none
+3841,none,none,False,7,recovered
+3842,none,statin,True,1,none
+3843,thyroid,thyroxine,True,6,none
+3844,none,thyroxine,True,3,none
+3845,none,thyroxine,True,0,none
+3846,asthma,statin,True,1,none
+3847,none,statin,True,3,none
+3848,hypertension,none,True,2,none
+3849,diabetes,painkiller,True,7,healing
+3850,none,inhaler,True,6,healing
+3851,none,statin,True,1,none
+3852,none,statin,True,2,none
+3853,bone fracture,thyroxine,True,0,none
+3854,diabetes,thyroxine,True,7,none
+3855,none,painkiller,True,4,acute
+3856,none,thyroxine,True,5,none
+3857,hypertension,inhaler,True,0,healing
+3858,none,thyroxine,True,4,none
+3859,none,thyroxine,True,3,none
+3860,none,painkiller,True,4,recovered
+3861,asthma,inhaler,True,3,none
+3862,knee pain,thyroxine,True,1,none
+3863,none,none,True,0,none
+3864,none,none,True,3,none
+3865,none,metformin,True,6,none
+3866,none,none,True,7,none
+3867,none,inhaler,True,0,none
+3868,none,thyroxine,True,0,none
+3869,none,metformin,True,3,none
+3870,none,statin,True,3,none
+3871,none,painkiller,True,7,acute
+3872,hypertension,painkiller,True,4,none
+3873,none,statin,True,1,none
+3874,thyroid,none,True,1,none
+3875,none,metformin,True,2,none
+3876,none,statin,True,4,none
+3877,none,statin,True,4,none
+3878,asthma,statin,True,0,none
+3879,none,none,True,7,none
+3880,none,none,False,0,recovered
+3881,none,metformin,True,3,none
+3882,shoulder dislocation,none,True,6,none
+3883,back pain,none,True,2,none
+3884,hypertension,inhaler,True,0,none
+3885,none,none,True,4,none
+3886,asthma,metformin,True,2,none
+3887,hypertension,none,True,4,recovered
+3888,diabetes,painkiller,True,4,none
+3889,thyroid,painkiller,True,4,none
+3890,none,none,True,1,none
+3891,knee pain,inhaler,True,4,none
+3892,knee pain,painkiller,True,1,none
+3893,none,metformin,True,7,none
+3894,diabetes,painkiller,True,0,none
+3895,none,statin,True,4,healing
+3896,hypertension,inhaler,True,5,none
+3897,none,none,True,3,none
+3898,none,thyroxine,True,5,none
+3899,none,inhaler,True,3,healing
+3900,hypertension,inhaler,True,5,none
+3901,back pain,metformin,True,1,none
+3902,none,statin,False,6,none
+3903,none,statin,False,1,none
+3904,asthma,statin,True,2,recovered
+3905,none,inhaler,True,4,none
+3906,bone fracture,thyroxine,True,4,none
+3907,hypertension,metformin,True,6,none
+3908,knee pain,thyroxine,True,4,none
+3909,thyroid,statin,False,4,none
+3910,asthma,inhaler,True,7,none
+3911,none,statin,True,2,acute
+3912,none,thyroxine,True,0,recovered
+3913,none,statin,False,1,healing
+3914,thyroid,none,True,1,none
+3915,diabetes,metformin,True,3,acute
+3916,none,thyroxine,True,5,none
+3917,none,none,True,6,healing
+3918,none,statin,True,4,none
+3919,diabetes,metformin,True,1,none
+3920,none,metformin,True,7,healing
+3921,none,metformin,True,3,none
+3922,none,inhaler,True,6,none
+3923,none,metformin,True,2,none
+3924,none,none,True,3,none
+3925,none,thyroxine,True,5,none
+3926,back pain,none,True,4,none
+3927,none,statin,True,3,none
+3928,hypertension,inhaler,True,4,healing
+3929,none,inhaler,True,7,none
+3930,hypertension,statin,True,2,none
+3931,none,thyroxine,True,2,none
+3932,none,inhaler,True,7,healing
+3933,none,statin,True,2,none
+3934,none,statin,True,5,acute
+3935,none,statin,True,3,healing
+3936,none,statin,True,4,none
+3937,none,metformin,True,1,acute
+3938,none,thyroxine,True,4,none
+3939,hypertension,painkiller,True,3,none
+3940,thyroid,statin,False,2,none
+3941,none,metformin,True,0,none
+3942,none,metformin,True,1,none
+3943,none,none,False,6,none
+3944,none,painkiller,False,4,none
+3945,none,statin,True,5,none
+3946,none,metformin,True,6,none
+3947,knee pain,painkiller,True,4,none
+3948,diabetes,none,True,0,none
+3949,back pain,none,True,5,none
+3950,none,statin,True,2,none
+3951,thyroid,inhaler,True,7,none
+3952,asthma,metformin,True,0,none
+3953,thyroid,inhaler,True,2,none
+3954,none,none,True,6,healing
+3955,hypertension,inhaler,True,5,none
+3956,none,inhaler,True,6,none
+3957,none,statin,True,6,healing
+3958,none,none,True,4,none
+3959,asthma,thyroxine,True,5,none
+3960,back pain,metformin,True,2,none
+3961,thyroid,statin,True,1,none
+3962,thyroid,statin,True,3,healing
+3963,none,thyroxine,False,3,none
+3964,diabetes,statin,True,2,none
+3965,none,none,True,4,none
+3966,none,statin,True,4,acute
+3967,knee pain,statin,True,5,recovered
+3968,knee pain,thyroxine,True,5,healing
+3969,diabetes,metformin,True,2,none
+3970,thyroid,painkiller,True,6,none
+3971,none,metformin,True,7,none
+3972,none,inhaler,True,7,none
+3973,thyroid,none,True,0,none
+3974,none,thyroxine,True,7,none
+3975,none,metformin,True,0,none
+3976,none,thyroxine,False,0,none
+3977,none,painkiller,True,4,acute
+3978,none,inhaler,True,2,none
+3979,none,metformin,True,6,none
+3980,back pain,thyroxine,True,7,none
+3981,thyroid,painkiller,True,2,acute
+3982,none,none,True,4,none
+3983,diabetes,none,True,2,none
+3984,none,inhaler,True,1,none
+3985,diabetes,metformin,True,7,none
+3986,none,metformin,True,0,none
+3987,diabetes,none,True,6,none
+3988,hypertension,painkiller,True,2,none
+3989,none,inhaler,False,4,healing
+3990,thyroid,statin,True,7,none
+3991,none,none,True,2,recovered
+3992,asthma,none,True,5,none
+3993,none,thyroxine,True,5,none
+3994,hypertension,inhaler,True,4,none
+3995,none,statin,True,2,none
+3996,thyroid,painkiller,True,3,none
+3997,back pain,inhaler,True,1,acute
+3998,none,inhaler,True,3,none
+3999,diabetes,none,True,2,recovered
+4000,none,none,False,5,healing
+4001,thyroid,none,True,7,healing
+4002,none,thyroxine,True,5,none
+4003,none,statin,True,7,none
+4004,none,painkiller,True,5,none
+4005,diabetes,painkiller,True,4,none
+4006,none,statin,True,2,none
+4007,hypertension,inhaler,True,4,healing
+4008,none,painkiller,True,5,none
+4009,none,painkiller,True,7,none
+4010,none,painkiller,True,0,healing
+4011,none,none,True,0,none
+4012,thyroid,painkiller,True,2,healing
+4013,none,inhaler,True,0,none
+4014,knee pain,none,True,2,none
+4015,none,inhaler,True,5,none
+4016,hypertension,inhaler,True,0,none
+4017,none,thyroxine,True,5,none
+4018,none,painkiller,True,1,none
+4019,none,thyroxine,True,3,none
+4020,none,painkiller,True,0,healing
+4021,none,inhaler,True,7,none
+4022,none,none,True,1,acute
+4023,none,inhaler,True,3,none
+4024,none,none,True,4,none
+4025,shoulder dislocation,metformin,True,3,recovered
+4026,hypertension,statin,True,6,none
+4027,thyroid,inhaler,True,3,none
+4028,none,metformin,True,1,acute
+4029,none,inhaler,True,2,none
+4030,none,thyroxine,True,5,recovered
+4031,thyroid,statin,False,7,none
+4032,hypertension,inhaler,True,6,none
+4033,hypertension,painkiller,True,1,recovered
+4034,none,thyroxine,True,6,none
+4035,shoulder dislocation,thyroxine,True,3,none
+4036,none,metformin,True,3,none
+4037,none,painkiller,True,1,none
+4038,none,thyroxine,True,0,none
+4039,none,painkiller,True,3,none
+4040,none,metformin,True,5,none
+4041,diabetes,none,True,3,healing
+4042,none,none,False,5,none
+4043,none,none,True,4,none
+4044,none,none,True,6,none
+4045,none,inhaler,True,2,none
+4046,none,painkiller,True,5,none
+4047,none,metformin,True,1,none
+4048,none,none,True,3,none
+4049,none,thyroxine,True,0,none
+4050,bone fracture,painkiller,True,7,none
+4051,asthma,metformin,True,0,none
+4052,none,painkiller,True,4,acute
+4053,hypertension,painkiller,False,6,none
+4054,none,painkiller,True,0,none
+4055,none,inhaler,True,1,none
+4056,asthma,none,True,0,none
+4057,none,metformin,True,4,none
+4058,thyroid,statin,True,5,healing
+4059,none,none,True,6,acute
+4060,diabetes,metformin,True,6,none
+4061,none,none,True,4,healing
+4062,hypertension,statin,True,0,none
+4063,none,thyroxine,True,7,acute
+4064,none,thyroxine,True,5,none
+4065,asthma,statin,True,6,none
+4066,thyroid,metformin,False,3,none
+4067,knee pain,inhaler,True,0,none
+4068,none,none,True,4,none
+4069,asthma,inhaler,True,3,acute
+4070,thyroid,none,True,4,none
+4071,none,inhaler,True,5,none
+4072,none,none,True,3,none
+4073,none,thyroxine,True,0,none
+4074,none,none,True,7,recovered
+4075,thyroid,none,True,5,none
+4076,none,statin,True,2,none
+4077,none,statin,True,1,none
+4078,none,none,True,6,none
+4079,hypertension,none,True,3,none
+4080,none,metformin,True,7,none
+4081,none,thyroxine,True,5,none
+4082,diabetes,none,True,4,none
+4083,diabetes,none,True,7,none
+4084,none,thyroxine,True,4,recovered
+4085,back pain,metformin,True,2,none
+4086,asthma,painkiller,True,4,none
+4087,diabetes,statin,True,4,none
+4088,diabetes,statin,True,4,none
+4089,none,thyroxine,True,6,none
+4090,none,none,True,3,none
+4091,thyroid,painkiller,True,3,none
+4092,none,statin,True,5,none
+4093,asthma,none,False,1,none
+4094,none,inhaler,True,6,none
+4095,none,none,True,2,none
+4096,none,statin,True,0,none
+4097,hypertension,none,True,7,recovered
+4098,hypertension,painkiller,True,5,none
+4099,none,none,True,2,none
+4100,none,painkiller,True,1,recovered
+4101,none,metformin,True,3,none
+4102,asthma,metformin,True,3,acute
+4103,none,painkiller,True,6,none
+4104,none,none,True,2,none
+4105,none,thyroxine,True,0,none
+4106,none,thyroxine,True,3,acute
+4107,back pain,thyroxine,True,5,none
+4108,none,thyroxine,True,5,none
+4109,none,statin,True,6,none
+4110,hypertension,thyroxine,True,3,none
+4111,hypertension,statin,True,2,none
+4112,knee pain,thyroxine,True,6,none
+4113,none,painkiller,True,2,none
+4114,none,none,True,7,none
+4115,none,painkiller,True,0,recovered
+4116,none,thyroxine,True,0,none
+4117,asthma,none,True,2,none
+4118,thyroid,painkiller,True,0,none
+4119,thyroid,none,True,1,healing
+4120,none,painkiller,True,5,none
+4121,hypertension,metformin,True,2,none
+4122,none,painkiller,True,4,none
+4123,none,painkiller,True,0,none
+4124,knee pain,inhaler,True,2,none
+4125,none,painkiller,True,4,none
+4126,none,inhaler,True,1,none
+4127,hypertension,painkiller,True,1,recovered
+4128,asthma,none,True,3,none
+4129,asthma,painkiller,True,5,none
+4130,none,inhaler,True,5,healing
+4131,none,inhaler,True,6,none
+4132,knee pain,thyroxine,False,4,none
+4133,none,inhaler,True,4,none
+4134,none,inhaler,True,7,none
+4135,none,inhaler,True,5,healing
+4136,back pain,painkiller,True,4,none
+4137,none,metformin,True,1,none
+4138,hypertension,inhaler,True,6,none
+4139,diabetes,thyroxine,True,6,none
+4140,hypertension,statin,True,6,none
+4141,none,metformin,True,3,recovered
+4142,none,thyroxine,True,1,none
+4143,thyroid,none,True,7,none
+4144,hypertension,thyroxine,False,5,none
+4145,none,statin,True,2,recovered
+4146,none,metformin,True,4,none
+4147,none,statin,False,4,none
+4148,none,painkiller,True,3,none
+4149,none,none,True,3,none
+4150,none,none,True,4,none
+4151,thyroid,painkiller,True,1,none
+4152,none,none,True,5,recovered
+4153,none,painkiller,True,7,none
+4154,none,painkiller,True,5,none
+4155,none,painkiller,True,7,none
+4156,diabetes,thyroxine,True,3,none
+4157,none,thyroxine,True,4,none
+4158,diabetes,inhaler,True,2,none
+4159,none,none,True,3,none
+4160,none,statin,True,0,none
+4161,none,none,True,6,recovered
+4162,none,metformin,True,2,acute
+4163,asthma,thyroxine,True,5,recovered
+4164,none,none,True,4,healing
+4165,asthma,inhaler,True,3,acute
+4166,none,none,True,6,none
+4167,none,inhaler,True,3,none
+4168,thyroid,thyroxine,True,1,none
+4169,back pain,thyroxine,True,5,none
+4170,none,inhaler,True,4,healing
+4171,none,painkiller,True,5,none
+4172,diabetes,metformin,True,0,none
+4173,bone fracture,painkiller,True,5,healing
+4174,thyroid,painkiller,True,4,none
+4175,none,thyroxine,True,5,none
+4176,hypertension,inhaler,True,6,none
+4177,hypertension,thyroxine,True,7,none
+4178,hypertension,none,True,3,none
+4179,none,statin,True,3,none
+4180,none,metformin,True,0,none
+4181,hypertension,statin,False,2,none
+4182,diabetes,metformin,False,4,none
+4183,none,none,True,4,healing
+4184,none,inhaler,True,4,none
+4185,none,painkiller,True,1,none
+4186,none,inhaler,True,6,none
+4187,none,inhaler,True,5,none
+4188,none,none,True,0,none
+4189,asthma,painkiller,False,6,none
+4190,hypertension,statin,True,7,none
+4191,hypertension,thyroxine,True,2,none
+4192,knee pain,painkiller,False,4,none
+4193,none,painkiller,True,5,acute
+4194,none,inhaler,True,2,none
+4195,none,thyroxine,False,2,none
+4196,none,statin,True,2,none
+4197,none,thyroxine,True,7,recovered
+4198,asthma,thyroxine,True,3,healing
+4199,none,painkiller,True,5,none
+4200,none,thyroxine,True,6,none
+4201,none,none,True,7,none
+4202,none,statin,True,4,none
+4203,diabetes,thyroxine,True,5,healing
+4204,none,inhaler,True,4,none
+4205,hypertension,inhaler,True,6,acute
+4206,none,painkiller,False,4,none
+4207,none,statin,True,0,none
+4208,none,painkiller,True,7,healing
+4209,none,none,True,1,none
+4210,asthma,thyroxine,True,1,none
+4211,none,none,True,5,acute
+4212,knee pain,statin,True,6,recovered
+4213,thyroid,metformin,True,1,none
+4214,none,inhaler,True,1,none
+4215,none,thyroxine,True,3,none
+4216,none,thyroxine,True,7,none
+4217,none,statin,True,0,none
+4218,hypertension,statin,True,7,acute
+4219,none,painkiller,True,0,recovered
+4220,none,painkiller,True,3,acute
+4221,hypertension,painkiller,True,7,none
+4222,hypertension,none,True,4,none
+4223,none,painkiller,True,3,none
+4224,thyroid,inhaler,True,1,none
+4225,hypertension,none,True,5,none
+4226,knee pain,statin,True,6,none
+4227,diabetes,inhaler,True,0,none
+4228,none,statin,True,6,none
+4229,none,painkiller,True,5,none
+4230,none,none,False,3,none
+4231,none,painkiller,True,6,none
+4232,none,none,True,1,none
+4233,none,none,False,1,none
+4234,diabetes,metformin,True,2,none
+4235,none,none,True,7,none
+4236,none,thyroxine,True,4,none
+4237,none,none,True,6,none
+4238,none,painkiller,True,7,none
+4239,hypertension,statin,True,4,none
+4240,thyroid,painkiller,True,4,none
+4241,none,none,True,5,none
+4242,none,statin,True,6,none
+4243,none,statin,True,0,none
+4244,none,painkiller,True,5,none
+4245,none,inhaler,True,0,none
+4246,asthma,metformin,True,0,none
+4247,none,statin,True,0,none
+4248,none,statin,True,1,none
+4249,hypertension,thyroxine,True,4,none
+4250,none,none,False,5,none
+4251,back pain,metformin,True,5,none
+4252,thyroid,metformin,True,0,none
+4253,diabetes,painkiller,True,4,none
+4254,none,inhaler,True,1,none
+4255,none,statin,True,0,none
+4256,none,statin,True,2,none
+4257,none,thyroxine,True,3,none
+4258,none,metformin,True,0,none
+4259,none,none,False,0,none
+4260,hypertension,inhaler,False,7,healing
+4261,none,inhaler,True,2,none
+4262,hypertension,inhaler,True,5,none
+4263,none,inhaler,True,7,none
+4264,knee pain,painkiller,True,1,none
+4265,asthma,metformin,True,3,none
+4266,none,statin,True,5,acute
+4267,hypertension,metformin,True,1,none
+4268,hypertension,painkiller,True,6,none
+4269,thyroid,none,True,5,healing
+4270,hypertension,inhaler,True,2,none
+4271,none,painkiller,True,6,none
+4272,none,metformin,True,0,none
+4273,hypertension,none,True,5,none
+4274,knee pain,thyroxine,True,3,none
+4275,knee pain,inhaler,True,1,none
+4276,none,painkiller,True,0,none
+4277,thyroid,statin,True,4,none
+4278,none,statin,True,5,none
+4279,none,statin,False,2,none
+4280,none,none,True,7,none
+4281,hypertension,metformin,True,7,healing
+4282,hypertension,inhaler,False,1,none
+4283,none,inhaler,True,4,healing
+4284,asthma,painkiller,False,5,none
+4285,none,inhaler,True,1,none
+4286,hypertension,inhaler,True,1,none
+4287,none,thyroxine,True,6,none
+4288,none,painkiller,True,6,healing
+4289,none,inhaler,False,4,none
+4290,hypertension,thyroxine,True,2,none
+4291,asthma,metformin,False,2,none
+4292,none,statin,True,4,none
+4293,none,thyroxine,True,2,none
+4294,none,statin,True,3,none
+4295,hypertension,statin,True,3,healing
+4296,none,none,True,0,none
+4297,none,thyroxine,True,4,healing
+4298,asthma,inhaler,False,6,none
+4299,none,painkiller,True,3,healing
+4300,hypertension,none,True,1,none
+4301,none,inhaler,True,6,healing
+4302,none,painkiller,True,7,none
+4303,thyroid,statin,False,5,none
+4304,none,none,True,2,recovered
+4305,asthma,inhaler,True,6,healing
+4306,none,inhaler,False,6,none
+4307,knee pain,metformin,False,7,none
+4308,none,none,True,5,none
+4309,asthma,none,True,7,none
+4310,none,statin,True,3,none
+4311,none,painkiller,True,3,acute
+4312,hypertension,statin,False,7,none
+4313,hypertension,none,True,5,none
+4314,diabetes,metformin,True,4,none
+4315,none,metformin,True,7,none
+4316,hypertension,painkiller,True,5,none
+4317,none,statin,True,1,none
+4318,none,thyroxine,True,7,none
+4319,none,inhaler,True,5,none
+4320,none,statin,True,6,healing
+4321,thyroid,metformin,True,3,none
+4322,thyroid,none,True,1,none
+4323,none,metformin,True,2,none
+4324,none,none,True,6,none
+4325,none,statin,True,2,none
+4326,none,inhaler,True,2,acute
+4327,none,painkiller,True,5,recovered
+4328,diabetes,inhaler,True,6,none
+4329,thyroid,statin,True,5,none
+4330,none,inhaler,True,7,none
+4331,knee pain,inhaler,True,7,none
+4332,thyroid,painkiller,True,0,none
+4333,none,thyroxine,True,4,none
+4334,none,thyroxine,False,2,none
+4335,none,thyroxine,True,0,none
+4336,none,none,True,0,none
+4337,none,thyroxine,True,4,none
+4338,hypertension,statin,True,2,none
+4339,asthma,painkiller,True,4,none
+4340,back pain,thyroxine,True,6,none
+4341,asthma,painkiller,True,5,none
+4342,knee pain,statin,True,4,none
+4343,none,thyroxine,True,6,healing
+4344,none,inhaler,True,7,healing
+4345,none,thyroxine,False,3,none
+4346,none,statin,True,5,none
+4347,hypertension,statin,False,4,none
+4348,none,painkiller,True,0,none
+4349,none,statin,True,2,none
+4350,thyroid,thyroxine,True,4,none
+4351,shoulder dislocation,none,True,0,none
+4352,none,statin,True,2,none
+4353,none,painkiller,True,1,none
+4354,none,none,False,5,none
+4355,none,thyroxine,True,0,none
+4356,asthma,painkiller,True,6,none
+4357,hypertension,none,False,5,none
+4358,none,none,True,1,none
+4359,none,statin,True,5,none
+4360,none,painkiller,True,5,none
+4361,back pain,thyroxine,False,6,none
+4362,none,statin,True,5,none
+4363,knee pain,inhaler,False,7,recovered
+4364,none,metformin,True,1,healing
+4365,none,none,True,7,none
+4366,none,thyroxine,True,3,none
+4367,knee pain,none,False,1,none
+4368,none,thyroxine,True,0,none
+4369,thyroid,statin,True,5,none
+4370,none,metformin,True,4,none
+4371,none,metformin,True,5,none
+4372,none,metformin,True,2,none
+4373,hypertension,metformin,True,6,none
+4374,thyroid,none,True,3,none
+4375,none,thyroxine,True,2,none
+4376,none,inhaler,True,0,healing
+4377,hypertension,thyroxine,True,4,none
+4378,none,none,True,7,none
+4379,none,painkiller,True,1,none
+4380,none,statin,True,6,none
+4381,asthma,inhaler,True,1,none
+4382,asthma,inhaler,True,5,none
+4383,none,painkiller,True,6,none
+4384,none,inhaler,True,5,none
+4385,none,none,True,0,none
+4386,none,metformin,True,7,none
+4387,none,painkiller,True,0,none
+4388,none,metformin,True,6,none
+4389,thyroid,metformin,True,2,none
+4390,thyroid,thyroxine,True,6,none
+4391,none,metformin,True,2,none
+4392,diabetes,inhaler,True,5,none
+4393,diabetes,metformin,True,5,none
+4394,none,painkiller,True,7,none
+4395,none,painkiller,True,6,healing
+4396,none,inhaler,True,2,none
+4397,diabetes,inhaler,True,5,none
+4398,none,thyroxine,True,1,none
+4399,hypertension,painkiller,True,0,none
+4400,thyroid,metformin,True,3,none
+4401,hypertension,statin,True,1,none
+4402,shoulder dislocation,metformin,True,3,none
+4403,hypertension,statin,False,2,none
+4404,none,painkiller,True,2,none
+4405,thyroid,thyroxine,True,0,healing
+4406,none,none,True,4,none
+4407,shoulder dislocation,thyroxine,True,4,recovered
+4408,none,thyroxine,False,5,recovered
+4409,back pain,statin,True,7,none
+4410,none,thyroxine,True,5,none
+4411,none,inhaler,False,6,none
+4412,none,thyroxine,True,2,none
+4413,none,painkiller,True,4,none
+4414,diabetes,thyroxine,True,4,none
+4415,none,statin,True,7,none
+4416,hypertension,painkiller,False,5,none
+4417,hypertension,thyroxine,True,2,none
+4418,diabetes,thyroxine,True,6,none
+4419,thyroid,painkiller,True,0,acute
+4420,none,painkiller,True,1,none
+4421,none,painkiller,True,6,none
+4422,none,metformin,True,6,none
+4423,none,painkiller,True,5,none
+4424,none,inhaler,False,4,none
+4425,back pain,inhaler,True,3,healing
+4426,none,inhaler,True,4,none
+4427,none,thyroxine,True,1,none
+4428,asthma,inhaler,True,1,none
+4429,knee pain,metformin,True,1,none
+4430,shoulder dislocation,none,True,6,none
+4431,thyroid,none,True,1,none
+4432,none,metformin,True,3,none
+4433,none,none,True,0,recovered
+4434,hypertension,none,True,6,none
+4435,none,statin,True,1,none
+4436,none,thyroxine,True,1,none
+4437,knee pain,statin,True,5,none
+4438,none,statin,True,3,healing
+4439,none,metformin,True,7,none
+4440,hypertension,none,True,4,none
+4441,none,metformin,False,4,none
+4442,none,inhaler,True,7,none
+4443,knee pain,statin,True,3,recovered
+4444,asthma,none,False,7,none
+4445,none,thyroxine,False,4,none
+4446,none,statin,True,2,none
+4447,hypertension,none,True,0,recovered
+4448,none,inhaler,True,5,none
+4449,asthma,metformin,True,4,none
+4450,diabetes,none,True,3,none
+4451,diabetes,none,True,2,none
+4452,knee pain,statin,True,0,none
+4453,asthma,none,True,6,none
+4454,none,inhaler,False,1,none
+4455,thyroid,thyroxine,True,6,healing
+4456,none,inhaler,True,4,none
+4457,knee pain,none,True,5,none
+4458,thyroid,thyroxine,True,0,none
+4459,none,inhaler,True,7,none
+4460,asthma,thyroxine,True,0,none
+4461,none,painkiller,True,7,none
+4462,shoulder dislocation,statin,False,5,none
+4463,none,none,True,1,none
+4464,none,thyroxine,True,0,none
+4465,none,metformin,True,5,healing
+4466,none,statin,False,4,none
+4467,hypertension,none,True,6,none
+4468,none,statin,True,2,none
+4469,none,metformin,True,4,recovered
+4470,none,none,True,6,none
+4471,thyroid,statin,True,7,none
+4472,none,statin,True,3,none
+4473,none,thyroxine,True,0,none
+4474,none,thyroxine,True,1,none
+4475,hypertension,statin,True,6,none
+4476,thyroid,thyroxine,True,7,healing
+4477,hypertension,none,True,5,none
+4478,none,thyroxine,True,3,none
+4479,hypertension,none,True,7,none
+4480,none,none,True,0,healing
+4481,none,none,True,0,recovered
+4482,none,none,True,2,none
+4483,none,statin,True,7,none
+4484,none,inhaler,True,7,none
+4485,diabetes,inhaler,False,1,none
+4486,back pain,none,True,4,none
+4487,none,inhaler,True,0,none
+4488,none,none,True,3,none
+4489,none,inhaler,True,5,none
+4490,none,painkiller,True,1,none
+4491,back pain,metformin,True,4,none
+4492,bone fracture,thyroxine,True,5,none
+4493,none,inhaler,True,3,none
+4494,none,none,True,6,none
+4495,hypertension,thyroxine,True,1,none
+4496,none,thyroxine,True,2,none
+4497,hypertension,statin,True,3,none
+4498,asthma,statin,False,1,acute
+4499,thyroid,inhaler,True,7,none
+4500,diabetes,statin,True,4,none
+4501,none,none,True,0,acute
+4502,none,statin,True,5,none
+4503,back pain,metformin,True,1,none
+4504,none,inhaler,True,3,none
+4505,none,thyroxine,True,4,none
+4506,none,painkiller,True,5,none
+4507,none,thyroxine,True,0,none
+4508,none,metformin,True,4,none
+4509,none,none,True,0,none
+4510,thyroid,thyroxine,True,2,recovered
+4511,none,metformin,True,7,none
+4512,hypertension,statin,True,2,none
+4513,back pain,inhaler,True,6,none
+4514,back pain,metformin,True,4,none
+4515,hypertension,metformin,True,0,none
+4516,none,statin,True,5,none
+4517,none,none,True,6,none
+4518,diabetes,painkiller,True,0,none
+4519,shoulder dislocation,painkiller,True,1,none
+4520,none,statin,True,7,none
+4521,asthma,statin,False,1,none
+4522,none,thyroxine,True,6,none
+4523,none,painkiller,True,2,none
+4524,none,metformin,True,2,none
+4525,none,metformin,True,0,none
+4526,hypertension,statin,True,0,none
+4527,none,statin,True,3,none
+4528,none,metformin,True,6,none
+4529,none,metformin,True,1,none
+4530,none,metformin,True,0,acute
+4531,diabetes,none,True,0,healing
+4532,none,statin,True,2,none
+4533,back pain,statin,True,4,healing
+4534,none,thyroxine,True,2,healing
+4535,diabetes,thyroxine,True,7,none
+4536,none,inhaler,True,0,none
+4537,none,metformin,False,1,acute
+4538,none,metformin,True,4,none
+4539,none,inhaler,True,3,none
+4540,none,statin,True,6,none
+4541,none,metformin,False,5,healing
+4542,thyroid,thyroxine,True,7,none
+4543,knee pain,none,True,5,none
+4544,none,painkiller,True,2,none
+4545,asthma,statin,True,3,none
+4546,none,none,True,1,none
+4547,asthma,none,True,4,none
+4548,hypertension,inhaler,True,5,none
+4549,none,none,True,7,none
+4550,hypertension,metformin,True,1,none
+4551,none,inhaler,True,5,none
+4552,hypertension,thyroxine,True,4,none
+4553,none,none,True,3,none
+4554,asthma,metformin,True,3,none
+4555,none,metformin,False,1,recovered
+4556,none,thyroxine,False,4,none
+4557,none,inhaler,True,5,none
+4558,hypertension,inhaler,True,6,none
+4559,none,inhaler,True,7,healing
+4560,none,thyroxine,True,3,none
+4561,none,thyroxine,True,4,none
+4562,none,thyroxine,True,3,none
+4563,none,inhaler,True,0,none
+4564,none,none,True,3,healing
+4565,none,thyroxine,True,0,none
+4566,none,thyroxine,True,1,none
+4567,thyroid,inhaler,True,0,none
+4568,hypertension,thyroxine,True,6,none
+4569,hypertension,none,True,6,none
+4570,none,inhaler,True,1,healing
+4571,asthma,thyroxine,True,0,none
+4572,none,thyroxine,True,1,none
+4573,none,statin,False,6,none
+4574,none,statin,True,3,none
+4575,none,metformin,True,5,none
+4576,none,metformin,True,6,none
+4577,none,thyroxine,True,2,none
+4578,diabetes,statin,True,5,none
+4579,none,metformin,True,2,recovered
+4580,none,inhaler,True,6,none
+4581,diabetes,statin,False,2,none
+4582,none,none,True,0,none
+4583,diabetes,none,True,2,none
+4584,none,none,True,1,none
+4585,none,none,True,7,acute
+4586,hypertension,statin,False,0,recovered
+4587,thyroid,inhaler,True,7,none
+4588,diabetes,none,True,0,none
+4589,none,inhaler,True,5,none
+4590,diabetes,metformin,True,3,none
+4591,none,metformin,True,6,healing
+4592,asthma,thyroxine,True,1,none
+4593,asthma,statin,True,1,none
+4594,shoulder dislocation,none,True,7,none
+4595,none,inhaler,True,6,none
+4596,none,inhaler,True,3,none
+4597,none,painkiller,True,6,none
+4598,hypertension,statin,True,4,acute
+4599,hypertension,metformin,True,3,none
+4600,none,statin,True,4,healing
+4601,none,inhaler,True,2,none
+4602,hypertension,statin,True,2,none
+4603,hypertension,painkiller,True,5,healing
+4604,none,metformin,True,6,acute
+4605,knee pain,metformin,True,7,none
+4606,none,painkiller,True,7,acute
+4607,shoulder dislocation,none,True,2,none
+4608,none,none,True,2,none
+4609,none,painkiller,True,7,none
+4610,none,none,True,3,none
+4611,diabetes,metformin,True,2,healing
+4612,none,inhaler,True,6,none
+4613,none,none,True,3,none
+4614,back pain,statin,True,5,none
+4615,thyroid,inhaler,True,6,none
+4616,none,painkiller,True,1,none
+4617,none,thyroxine,False,7,none
+4618,none,none,True,1,none
+4619,none,thyroxine,True,0,none
+4620,none,none,True,1,healing
+4621,none,inhaler,True,4,none
+4622,hypertension,thyroxine,True,6,none
+4623,none,metformin,True,4,none
+4624,none,none,True,7,none
+4625,knee pain,painkiller,True,2,healing
+4626,diabetes,painkiller,True,6,none
+4627,none,statin,True,0,acute
+4628,none,thyroxine,True,7,none
+4629,hypertension,painkiller,True,3,none
+4630,asthma,statin,True,3,none
+4631,thyroid,thyroxine,True,7,recovered
+4632,none,inhaler,True,5,none
+4633,none,statin,True,7,healing
+4634,diabetes,none,True,3,none
+4635,none,metformin,True,2,none
+4636,thyroid,inhaler,True,0,none
+4637,none,thyroxine,True,5,none
+4638,hypertension,none,True,1,none
+4639,hypertension,thyroxine,False,6,recovered
+4640,none,statin,True,5,none
+4641,none,statin,True,1,none
+4642,diabetes,metformin,True,2,none
+4643,none,statin,False,7,acute
+4644,none,inhaler,True,5,none
+4645,none,thyroxine,True,4,none
+4646,back pain,thyroxine,True,7,none
+4647,none,inhaler,True,7,none
+4648,none,statin,True,3,none
+4649,none,statin,True,5,none
+4650,hypertension,inhaler,True,4,none
+4651,back pain,metformin,True,1,none
+4652,none,none,True,2,none
+4653,back pain,none,True,5,none
+4654,thyroid,statin,True,4,healing
+4655,hypertension,painkiller,True,1,none
+4656,diabetes,none,True,2,none
+4657,thyroid,none,True,7,none
+4658,asthma,painkiller,True,5,none
+4659,none,none,True,3,none
+4660,asthma,statin,True,5,none
+4661,none,thyroxine,True,0,none
+4662,thyroid,statin,True,7,none
+4663,none,statin,True,1,healing
+4664,none,painkiller,False,0,none
+4665,diabetes,metformin,True,2,none
+4666,none,metformin,True,7,healing
+4667,asthma,statin,True,7,healing
+4668,knee pain,inhaler,True,1,none
+4669,none,inhaler,True,3,none
+4670,none,metformin,True,6,none
+4671,hypertension,painkiller,True,3,healing
+4672,hypertension,metformin,True,7,none
+4673,none,thyroxine,True,2,none
+4674,asthma,metformin,True,0,none
+4675,thyroid,painkiller,True,7,none
+4676,none,none,True,5,none
+4677,diabetes,statin,True,4,none
+4678,hypertension,statin,True,3,healing
+4679,none,painkiller,True,0,none
+4680,back pain,statin,True,7,healing
+4681,none,painkiller,False,0,none
+4682,hypertension,thyroxine,True,1,acute
+4683,none,thyroxine,True,4,none
+4684,none,none,True,2,none
+4685,none,statin,True,7,none
+4686,none,none,True,3,none
+4687,asthma,metformin,True,5,none
+4688,none,statin,True,6,none
+4689,hypertension,none,True,4,none
+4690,back pain,thyroxine,True,0,none
+4691,none,painkiller,True,6,none
+4692,thyroid,thyroxine,True,6,none
+4693,none,thyroxine,True,4,none
+4694,none,painkiller,True,1,none
+4695,hypertension,none,True,1,none
+4696,knee pain,none,True,0,none
+4697,none,none,True,0,none
+4698,asthma,inhaler,True,2,none
+4699,none,statin,True,3,none
+4700,hypertension,inhaler,True,3,none
+4701,hypertension,inhaler,False,6,none
+4702,none,painkiller,True,4,recovered
+4703,back pain,metformin,True,3,none
+4704,back pain,metformin,True,0,none
+4705,none,thyroxine,True,4,none
+4706,none,painkiller,True,3,none
+4707,asthma,inhaler,True,2,none
+4708,thyroid,metformin,True,0,healing
+4709,none,inhaler,True,0,none
+4710,none,statin,True,3,none
+4711,thyroid,inhaler,True,2,none
+4712,none,thyroxine,True,7,none
+4713,none,none,True,6,none
+4714,none,thyroxine,True,5,none
+4715,none,inhaler,True,2,recovered
+4716,none,painkiller,True,5,none
+4717,hypertension,inhaler,True,1,healing
+4718,none,none,True,0,none
+4719,diabetes,thyroxine,False,0,none
+4720,none,thyroxine,True,3,healing
+4721,none,inhaler,True,3,none
+4722,diabetes,statin,True,2,healing
+4723,none,painkiller,True,0,none
+4724,none,painkiller,True,3,recovered
+4725,back pain,metformin,True,2,none
+4726,none,inhaler,True,0,none
+4727,none,inhaler,True,5,none
+4728,none,painkiller,True,1,none
+4729,none,metformin,True,0,healing
+4730,asthma,none,True,6,none
+4731,none,inhaler,True,1,none
+4732,none,statin,True,0,healing
+4733,none,none,True,2,healing
+4734,diabetes,none,True,0,healing
+4735,diabetes,none,True,3,recovered
+4736,none,inhaler,True,7,none
+4737,none,painkiller,True,2,recovered
+4738,diabetes,none,True,6,none
+4739,none,thyroxine,True,1,none
+4740,hypertension,inhaler,True,0,none
+4741,back pain,inhaler,True,5,none
+4742,hypertension,metformin,True,1,none
+4743,none,painkiller,False,3,none
+4744,none,none,True,5,none
+4745,none,inhaler,False,2,none
+4746,none,painkiller,True,1,none
+4747,hypertension,statin,True,7,none
+4748,hypertension,statin,True,5,none
+4749,thyroid,painkiller,False,4,none
+4750,none,inhaler,True,5,none
+4751,diabetes,inhaler,True,0,recovered
+4752,none,statin,True,1,healing
+4753,none,statin,True,6,none
+4754,none,thyroxine,True,6,none
+4755,none,statin,True,4,healing
+4756,none,thyroxine,False,4,none
+4757,none,inhaler,True,3,none
+4758,hypertension,none,True,1,none
+4759,none,painkiller,True,7,none
+4760,none,painkiller,True,3,none
+4761,asthma,painkiller,True,6,none
+4762,none,none,True,7,healing
+4763,none,metformin,True,6,none
+4764,thyroid,painkiller,True,7,none
+4765,hypertension,thyroxine,False,0,none
+4766,none,statin,True,7,healing
+4767,none,thyroxine,True,5,healing
+4768,none,metformin,True,2,none
+4769,none,metformin,True,4,none
+4770,asthma,thyroxine,True,1,healing
+4771,none,statin,True,0,none
+4772,none,inhaler,True,1,acute
+4773,hypertension,inhaler,True,6,none
+4774,none,inhaler,True,4,none
+4775,none,painkiller,False,2,healing
+4776,none,metformin,True,0,none
+4777,none,painkiller,True,4,none
+4778,bone fracture,thyroxine,True,6,healing
+4779,none,metformin,True,0,none
+4780,none,statin,True,7,none
+4781,none,painkiller,True,5,none
+4782,knee pain,none,True,5,none
+4783,hypertension,metformin,True,7,none
+4784,none,statin,True,1,none
+4785,knee pain,statin,True,4,none
+4786,knee pain,statin,True,4,acute
+4787,none,none,True,4,none
+4788,none,inhaler,True,2,none
+4789,back pain,thyroxine,True,4,none
+4790,none,metformin,True,0,none
+4791,none,none,True,6,healing
+4792,none,statin,True,4,none
+4793,none,none,True,6,none
+4794,hypertension,metformin,True,6,none
+4795,none,thyroxine,True,2,healing
+4796,none,metformin,True,2,none
+4797,none,painkiller,True,6,none
+4798,none,none,True,5,none
+4799,none,painkiller,True,1,none
+4800,thyroid,statin,True,0,none
+4801,none,painkiller,True,3,none
+4802,hypertension,statin,True,0,none
+4803,none,inhaler,True,7,none
+4804,hypertension,inhaler,True,3,none
+4805,none,thyroxine,True,7,none
+4806,none,thyroxine,True,0,healing
+4807,thyroid,painkiller,True,4,healing
+4808,none,painkiller,True,3,none
+4809,hypertension,inhaler,True,0,none
+4810,thyroid,inhaler,True,6,recovered
+4811,diabetes,metformin,True,5,acute
+4812,shoulder dislocation,metformin,True,5,none
+4813,none,painkiller,True,5,none
+4814,knee pain,statin,True,7,none
+4815,hypertension,painkiller,True,6,none
+4816,none,statin,True,5,none
+4817,none,inhaler,True,6,none
+4818,asthma,metformin,True,1,none
+4819,none,inhaler,True,2,none
+4820,hypertension,inhaler,True,0,none
+4821,none,thyroxine,True,0,none
+4822,asthma,inhaler,True,2,none
+4823,none,statin,True,6,none
+4824,none,thyroxine,True,3,none
+4825,none,metformin,True,6,none
+4826,thyroid,statin,True,3,none
+4827,none,none,True,5,healing
+4828,none,metformin,True,4,none
+4829,none,painkiller,True,5,none
+4830,none,none,False,7,none
+4831,none,statin,False,4,none
+4832,asthma,metformin,True,5,none
+4833,none,none,True,5,none
+4834,none,none,True,6,none
+4835,diabetes,metformin,False,4,healing
+4836,back pain,inhaler,True,1,acute
+4837,thyroid,statin,True,2,none
+4838,none,statin,True,6,recovered
+4839,none,thyroxine,True,6,none
+4840,knee pain,metformin,True,3,none
+4841,asthma,statin,True,7,none
+4842,none,none,True,6,none
+4843,thyroid,metformin,True,1,none
+4844,hypertension,painkiller,True,5,healing
+4845,shoulder dislocation,none,False,4,none
+4846,thyroid,metformin,True,5,none
+4847,none,none,True,2,none
+4848,knee pain,none,True,4,healing
+4849,none,metformin,True,0,none
+4850,diabetes,thyroxine,True,5,none
+4851,none,none,True,4,none
+4852,knee pain,metformin,True,5,none
+4853,none,inhaler,True,2,none
+4854,back pain,painkiller,False,6,none
+4855,none,inhaler,True,5,none
+4856,diabetes,painkiller,True,3,none
+4857,none,thyroxine,True,2,none
+4858,asthma,metformin,True,3,none
+4859,none,painkiller,True,5,healing
+4860,knee pain,thyroxine,True,5,none
+4861,diabetes,painkiller,True,2,none
+4862,asthma,none,True,2,recovered
+4863,none,painkiller,True,3,none
+4864,none,painkiller,True,7,none
+4865,thyroid,inhaler,True,0,none
+4866,none,thyroxine,True,2,none
+4867,thyroid,none,True,2,recovered
+4868,none,inhaler,True,5,healing
+4869,none,thyroxine,True,1,healing
+4870,knee pain,none,True,7,none
+4871,thyroid,painkiller,True,6,none
+4872,none,statin,True,7,none
+4873,none,inhaler,True,4,none
+4874,knee pain,none,True,1,none
+4875,none,statin,True,5,none
+4876,none,thyroxine,False,6,none
+4877,hypertension,statin,False,6,none
+4878,none,painkiller,True,2,none
+4879,none,inhaler,True,2,none
+4880,none,metformin,True,2,none
+4881,thyroid,thyroxine,True,0,acute
+4882,back pain,statin,True,1,healing
+4883,none,none,True,4,none
+4884,none,metformin,True,0,healing
+4885,diabetes,metformin,True,3,none
+4886,none,thyroxine,True,6,none
+4887,back pain,statin,False,5,healing
+4888,none,inhaler,True,2,none
+4889,none,statin,False,0,none
+4890,hypertension,statin,True,5,none
+4891,none,thyroxine,True,5,healing
+4892,none,thyroxine,True,3,none
+4893,none,none,True,7,acute
+4894,none,inhaler,True,7,none
+4895,thyroid,thyroxine,True,2,healing
+4896,diabetes,none,True,0,none
+4897,none,painkiller,True,7,none
+4898,none,metformin,True,7,none
+4899,none,none,False,2,none
+4900,diabetes,inhaler,True,1,none
+4901,hypertension,none,True,2,none
+4902,thyroid,painkiller,False,5,recovered
+4903,none,none,True,6,none
+4904,hypertension,thyroxine,True,7,none
+4905,asthma,inhaler,True,4,none
+4906,back pain,none,True,4,none
+4907,none,statin,True,2,none
+4908,none,none,True,7,none
+4909,none,metformin,True,0,none
+4910,none,metformin,True,6,none
+4911,none,none,True,5,none
+4912,thyroid,painkiller,True,3,none
+4913,back pain,none,True,3,none
+4914,none,statin,True,7,healing
+4915,diabetes,none,True,4,none
+4916,none,thyroxine,True,4,none
+4917,knee pain,inhaler,True,7,none
+4918,none,painkiller,True,0,none
+4919,bone fracture,statin,True,1,none
+4920,none,none,True,4,none
+4921,none,painkiller,True,4,none
+4922,hypertension,thyroxine,True,7,none
+4923,none,painkiller,True,7,none
+4924,none,none,True,6,none
+4925,hypertension,statin,True,2,healing
+4926,diabetes,statin,True,1,none
+4927,back pain,metformin,True,1,none
+4928,none,metformin,True,6,none
+4929,diabetes,none,True,4,none
+4930,thyroid,inhaler,True,2,none
+4931,thyroid,thyroxine,True,6,recovered
+4932,none,metformin,True,5,acute
+4933,none,metformin,True,5,none
+4934,none,inhaler,True,0,none
+4935,none,painkiller,True,7,none
+4936,thyroid,statin,True,3,none
+4937,asthma,none,False,6,none
+4938,asthma,none,True,4,none
+4939,none,thyroxine,True,3,none
+4940,none,inhaler,True,3,none
+4941,none,painkiller,True,5,none
+4942,hypertension,inhaler,True,3,healing
+4943,none,inhaler,False,5,none
+4944,none,statin,True,7,none
+4945,none,inhaler,True,5,healing
+4946,none,statin,True,4,healing
+4947,none,none,True,0,none
+4948,back pain,statin,True,6,none
+4949,none,none,True,1,none
+4950,thyroid,thyroxine,True,2,none
+4951,bone fracture,inhaler,True,1,none
+4952,none,thyroxine,True,2,acute
+4953,back pain,inhaler,True,1,none
+4954,none,painkiller,True,6,none
+4955,shoulder dislocation,thyroxine,True,4,none
+4956,thyroid,metformin,False,4,acute
+4957,knee pain,metformin,True,3,none
+4958,none,statin,True,2,none
+4959,thyroid,painkiller,True,5,healing
+4960,back pain,thyroxine,True,0,none
+4961,asthma,inhaler,True,6,none
+4962,none,none,True,4,healing
+4963,none,statin,True,6,none
+4964,none,painkiller,True,2,none
+4965,diabetes,statin,True,4,none
+4966,none,painkiller,True,7,none
+4967,back pain,metformin,False,0,recovered
+4968,none,painkiller,False,2,none
+4969,none,thyroxine,True,6,none
+4970,none,thyroxine,True,6,none
+4971,diabetes,painkiller,True,6,none
+4972,none,statin,True,3,none
+4973,none,metformin,True,2,none
+4974,none,none,True,0,none
+4975,hypertension,metformin,True,5,none
+4976,diabetes,thyroxine,True,3,none
+4977,none,none,True,6,none
+4978,none,statin,False,5,none
+4979,none,none,True,5,none
+4980,none,statin,True,7,none
+4981,hypertension,metformin,True,7,acute
+4982,hypertension,none,True,5,recovered
+4983,none,inhaler,True,6,healing
+4984,none,thyroxine,True,7,healing
+4985,none,statin,False,4,none
+4986,hypertension,none,True,5,none
+4987,none,none,False,7,none
+4988,none,painkiller,True,3,acute
+4989,none,inhaler,True,6,acute
+4990,none,painkiller,True,4,none
+4991,thyroid,painkiller,True,7,none
+4992,none,painkiller,True,0,healing
+4993,hypertension,metformin,True,5,none
+4994,knee pain,inhaler,False,1,none
+4995,none,none,True,1,none
+4996,none,thyroxine,True,7,none
+4997,none,none,True,0,none
+4998,thyroid,none,True,4,none
+4999,bone fracture,none,False,3,healing
+5000,diabetes,painkiller,True,4,none

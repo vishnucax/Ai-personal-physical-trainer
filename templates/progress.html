@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>📈 Progress Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>📈 AI Progress Dashboard</h1>
+    <canvas id="stepsChart" height="120"></canvas>
+    <canvas id="sleepChart" height="120"></canvas>
+    <canvas id="weightChart" height="120"></canvas>
+</div>
+
+<script>
+const data = {{ records | tojson }};
+const labels = data.map(r => r.date);
+
+new Chart(document.getElementById("stepsChart"), {
+    type: "line",
+    data: {
+        labels: labels,
+        datasets: [{
+            label: "Steps",
+            data: data.map(r => r.steps),
+            borderColor: "lime",
+            fill: false
+        }]
+    }
+});
+new Chart(document.getElementById("sleepChart"), {
+    type: "bar",
+    data: {
+        labels: labels,
+        datasets: [{
+            label: "Sleep (hrs)",
+            data: data.map(r => r.sleep_hrs),
+            backgroundColor: "skyblue"
+        }]
+    }
+});
+new Chart(document.getElementById("weightChart"), {
+    type: "line",
+    data: {
+        labels: labels,
+        datasets: [{
+            label: "Weight Change (kg)",
+            data: data.map(r => r.weight_change),
+            borderColor: "orange",
+            fill: false
+        }]
+    }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>📊 Weekly Summary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container text-center">
+    <h1>📊 AI Weekly Summary</h1>
+    <div class="card">
+        <p>🏃 Average Steps: {{ summary.avg_steps }}</p>
+        <p>🛌 Average Sleep: {{ summary.avg_sleep }} hrs</p>
+        <p>⚖️ Avg Weight Change: {{ summary.avg_weight }} kg</p>
+        <p>🔥 Avg Calorie Adjustment: {{ summary.avg_calorie }} kcal</p>
+    </div>
+</div>
+</body>
+</html>
